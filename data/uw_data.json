@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T01:00:41",
+  "generated_at": "2026-11-30T01:05:33",
   "schema_version": "1.0",
   "total_attempts": 20,
   "date_from": "2026-11-10",
@@ -5535,5 +5535,607 @@
    "next_review": "2026-12-03"
   }
  ],
- "benchmarks": []
+ "benchmarks": [],
+ "affirmations": [
+  {
+   "t": "Every question you answer brings you one step closer to becoming a physician.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Study with purpose, practice with patience, and progress with confidence.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Small daily efforts build extraordinary physicians.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Consistency will take you where motivation cannot.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Your future is shaped by what you study today.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "One page, one question, one step closer.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Discipline today creates opportunities tomorrow.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Every study session is an investment in your future.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Make progress your priority, not perfection.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Show up today for the physician you want to become.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Success is built during the hours nobody sees.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "The secret to progress is continuing to show up.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Study because your dream deserves the effort.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Today's discipline is tomorrow's confidence.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Build habits stronger than your excuses.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Great physicians are built through everyday commitments.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "A productive hour is better than a distracted day.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Focus on the next question, not the entire mountain.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Your commitment matters more than temporary motivation.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Win the day, and the days will build your future.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Make every study session count.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Stay consistent, even when progress feels invisible.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Small victories create remarkable journeys.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Turn your ambition into action.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "You don't need a perfect day to make meaningful progress.",
+   "c": "Discipline and consistency"
+  },
+  {
+   "t": "Every UWorld question is an opportunity to become better.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Master the concept, not just the answer.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Every incorrect answer is an invitation to learn.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Your USMLE journey is a marathon, not a sprint.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Behind every successful exam is a thousand moments of persistence.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Learn the why, and the what becomes easier.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Every question block builds a stronger medical foundation.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Study to understand, not simply to remember.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Trust your preparation more than your fears.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Every First Aid page brings new possibilities.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Make your weaknesses tomorrow's strengths.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Practice with intention and approach exam day with confidence.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Your question bank is a classroom, not a judgment.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Every reviewed explanation strengthens your clinical reasoning.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Think like a physician, even before you become one.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Your practice scores are feedback, not your identity.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "The hardest concepts often become your greatest strengths.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Connect the mechanisms, recognize the patterns, and trust your reasoning.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "The knowledge you build today will serve you beyond exam day.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "One more flashcard is one more opportunity to remember.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Challenge yourself in preparation so you can trust yourself on exam day.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Don't fear difficult questions; learn from them.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Every NBME is an opportunity to refine your strategy.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Prepare for the exam, but learn for the patient.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "Let understanding guide your preparation.",
+   "c": "USMLE preparation"
+  },
+  {
+   "t": "A difficult chapter does not define your entire story.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "You can struggle and still succeed.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Your setbacks are lessons, not limitations.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Progress is still progress, even when it feels slow.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "A bad study day cannot erase months of hard work.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Keep moving, even when confidence feels distant.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Difficult roads can lead to meaningful destinations.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Your persistence is more powerful than your doubts.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Falling behind does not mean you cannot move forward.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Every challenge is a chance to grow.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Let your determination be louder than your fear.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "The journey is difficult because the goal is meaningful.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Your current struggle is not your final destination.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Mistakes are stepping stones toward mastery.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "You are allowed to begin again.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Don't confuse a temporary obstacle with permanent defeat.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Courage is studying despite uncertainty.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Keep going; your story is still being written.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "The days that challenge you can also transform you.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "You have overcome difficult concepts before, and you can do it again.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Never underestimate the power of another attempt.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Growth often feels uncomfortable before it feels rewarding.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "A setback is a reason to adjust, not abandon your dream.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Be patient with yourself while becoming stronger.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Your journey is worth continuing.",
+   "c": "Resilience and perseverance"
+  },
+  {
+   "t": "Somewhere, a future patient may benefit from what you learn today.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Study today to make a difference tomorrow.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Behind every white coat is a story of perseverance.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "The knowledge you gain today may save a life tomorrow.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Your dream of becoming a physician deserves your dedication.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Learn with curiosity, practice with integrity, and serve with compassion.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Medicine begins with knowledge and flourishes with empathy.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Every concept mastered is another tool for helping others.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Become the physician you would trust with your own care.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Your purpose extends far beyond an exam score.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Today's medical student is tomorrow's source of hope.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Remember the reason you chose medicine.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Let your passion for healing fuel your preparation.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Every study hour helps build your clinical judgment.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Medicine is a lifelong journey of learning.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Your future patients deserve your curiosity, compassion, and commitment.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "The white coat represents responsibility, not just achievement.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Learn deeply because every patient has a story.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Your education is the beginning of someone else's healing.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "The physician you become is shaped by the choices you make today.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Study with the heart of a healer and the mind of a scientist.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "The exam is a milestone; your purpose is much greater.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Your medical journey is about more than memorizing facts.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Pursue excellence in knowledge and kindness in practice.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Every lesson brings you closer to making a meaningful difference.",
+   "c": "Becoming a physician"
+  },
+  {
+   "t": "Believe in the progress you cannot yet see.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "You do not need to know everything to keep learning.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Confidence grows through preparation.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Replace self-doubt with deliberate practice.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Your potential is greater than a single practice score.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Give yourself credit for how far you have come.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Focus on becoming better, not appearing perfect.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Trust your ability to learn difficult things.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Your greatest competition is who you were yesterday.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Be ambitious about your goals and patient with your growth.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "You are building knowledge, not proving your worth.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Approach every question with curiosity rather than fear.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Do not let comparison distract you from your own journey.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "You are more than the percentage on your screen.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Your timeline does not diminish your potential.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "You can be uncertain and still move forward.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Let your preparation speak louder than your anxiety.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Every expert was once a beginner facing unfamiliar material.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Choose progress over pressure.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Your ability to improve is more important than where you started.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "The mind grows stronger through meaningful challenges.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Believe in your capacity to adapt and succeed.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "You don't need permission to believe in yourself.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Prepare with humility and perform with confidence.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Your dream is bigger than today's doubts.",
+   "c": "Confidence and mindset"
+  },
+  {
+   "t": "Rest is part of preparation, not the opposite of it.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "A refreshed mind learns more effectively.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Protect your energy as carefully as your study time.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Take care of the person who is becoming a physician.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "One focused session can change the direction of your day.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Study hard, rest well, and return stronger.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Your well-being matters as much as your ambition.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "A sustainable routine is stronger than temporary intensity.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Give your mind the space it needs to grow.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Focus on what you can control today.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Exam day is an opportunity to apply what you have learned.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Read carefully, reason logically, and trust your preparation.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "One question at a time is enough.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Leave the previous question behind and focus on the next.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "You have prepared for this moment, one concept at a time.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Do not let one difficult question define your exam.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Stay present, stay focused, and keep moving.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Trust the foundation you have worked to build.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Approach the exam with determination, not perfectionism.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Your hard work deserves your confidence.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Remember your purpose when the journey feels overwhelming.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Keep your goals high and your daily steps manageable.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "The USMLE is one chapter in a much greater story.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "The dream that brought you here is worth working toward.",
+   "c": "Focus, balance, and exam-day motivation"
+  },
+  {
+   "t": "Your future in medicine begins with the effort you make today.",
+   "c": "Focus, balance, and exam-day motivation"
+  }
+ ]
 }

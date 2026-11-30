@@ -221,3 +221,11 @@ input[type=number]{background:#fff;border:1px solid var(--edge);border-radius:8p
 .rv{padding:10px 0;border-top:1px solid var(--line)}
 .rv:first-of-type{border-top:none}
 @media (max-width:900px){.chks.two{grid-template-columns:minmax(0,1fr)}.sechead input{margin-left:0;width:100%}}
+
+/* home */
+.home .hello{max-width:900px;margin:6vh auto 0;text-align:center;padding:0 8px}
+.home .aff{font-family:var(--serif);font-size:38px;line-height:1.25;letter-spacing:-.01em;margin:14px 0 12px;text-wrap:balance}
+.home .sofar{max-width:900px;margin:5vh auto 7vh;text-align:center;color:var(--mute)}
+.home .sofar .cap{display:block;margin-bottom:4px}
+.home .cols{max-width:1100px;margin:0 auto}
+@media (max-width:900px){.home .aff{font-size:28px}.home .hello{margin-top:3vh}}

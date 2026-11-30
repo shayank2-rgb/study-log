@@ -92,8 +92,8 @@
     if (!items.length) return `<p class="empty">${esc(emptyMsg)}</p>`;
     return '<ul class="list">' + items.map(r => {
       const od = r.next_review ? dayDiff(todayISO, r.next_review) : null;
-      const when = od == null ? '' : od > 0 ? `<span class="bad">${od} d overdue</span>` : od === 0 ? 'due today' : `due ${fmtDate(r.next_review)}`;
-      return `<li><span><b>${esc(r.concept)}</b></span><span class="m">QID ${esc(r.qid)} · ${r.result === 'Correct' ? 'correct' : '<span class="bad">missed</span>'} · ${when}</span>${r.fix ? `<span class="d">${esc(r.fix)}</span>` : ''}</li>`;
+      const when = od == null ? '' : od >= 0 ? 'ready to revisit' : `revisit after ${fmtDate(r.next_review)}`;
+      return `<li><span><b>${esc(r.concept)}</b></span><span class="m">QID ${esc(r.qid)} · ${r.result === 'Correct' ? 'correct' : 'missed'} · ${when}</span>${r.fix ? `<span class="d">${esc(r.fix)}</span>` : ''}</li>`;
     }).join('') + '</ul>';
   }
 
@@ -144,19 +144,20 @@
   const V = {};
 
   V.today = () => {
-    const el = h('div');
-    const reviews = (today.reviews || []).filter(r => r.next_review && r.next_review <= todayISO);
-    el.innerHTML = phead('Today', `${plural((D.meta || {}).total_attempts || 0, 'question')} logged · data to ${fmtDate((D.meta || {}).date_to)} · generated ${esc(((D.meta || {}).generated_at || '').slice(0, 10))}`);
-    const top = today.top || [];
-    const tonight = top.length ? '<ol class="rank">' + top.map((c, i) =>
-      `<li><span class="i">${i + 1}</span><span class="t">${esc(c.name)}</span><span class="m">${sysLink(c.system_key, shortOf(c.system_key))} · priority ${isNum(c.priority) ? c.priority.toFixed(1) : '–'}${c.insufficient ? ` · N ${c.n}` : ''}</span>${c.fix ? `<span class="d"><b>Fix:</b> ${esc(c.fix)}</span>` : ''}${c.trap ? `<span class="d trap">Trap: ${trapLine(c.trap)}</span>` : ''}</li>`).join('') + '</ol>' : '<p class="empty">No ranked concepts yet.</p>';
-    const left = sec('Tonight', 'Highest study priority', `<p class="lede">Ranked by Study_Priority (weakness against expected, exam weight, yield, recency). Concepts with fewer than 3 questions are leads, not proven weaknesses.</p>${tonight}`);
-    const right = h('div');
-    const rf = sec('Rapid Fire', 'Drill what you got wrong', `<p class="lede">${(GAME.items || []).filter(i => (i.decks || []).includes('traps')).length} items built from your wrong picks and missed look-alike pairs.</p><a class="btn primary" href="#rapid" id="rfTraps">Rapid Fire my traps</a>`);
-    right.append(rf,
-      sec('Reviews', `Due or overdue (${reviews.length})`, reviewList(reviews, 'Nothing is due today.')),
-      sec('Should have had it', 'Missed where 60%+ of peers were right', (today.should_have || []).length ? '<ul class="list">' + today.should_have.map(r => `<li><span><b>${esc(r.concept)}</b></span><span class="m">QID ${esc(r.qid)} · peers ${pct(r.peer)} · ${esc(r.error_type || '')}</span>${r.fix ? `<span class="d">${esc(r.fix)}</span>` : ''}</li>`).join('') + '</ul>' : '<p class="empty">None so far.</p>'));
-    const c = h('div', { className: 'cols wide-left' }); c.append(left, right); el.append(c);
+    const el = h('div', { className: 'home' });
+    const aff = D.affirmations || [], o = overview, m = D.meta || {};
+    const now = new Date(), dayNo = Math.floor((now.getTime() - now.getTimezoneOffset() * 60000) / 864e5);
+    const a = aff.length ? aff[((dayNo % aff.length) + aff.length) % aff.length] : null;
+    const dateStr = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+    let html = `<div class="hello"><span class="cap">${esc(dateStr)}</span><p class="aff">${esc(a ? a.t : 'One question at a time is enough.')}</p>${a && a.c ? `<span class="small mute">${esc(a.c)}</span>` : ''}</div>`;
+    const lead = !isNum(o.pct) ? '' : dcls(o.lo, o.hi, o.expected) === 'good' ? 'ahead of peers on the same questions' : dcls(o.lo, o.hi, o.expected) === 'bad' ? 'a little behind peers on the same questions, which is what practice is for' : `peers averaged ${pct(o.expected)} on the same questions`;
+    html += `<div class="sofar"><span class="cap">So far</span><p>${plural(m.total_attempts || 0, 'question')} across ${plural(m.blocks || 0, 'block')}${isNum(o.pct) ? `, ${pct(o.pct)} correct; ${lead}` : ''}. Last block ${fmtDate(m.date_to)}.</p></div>`;
+    el.innerHTML = html;
+    const seen = new Set(), starts = [];
+    (today.top || []).forEach(c => { const k = c.fix || c.name; if (!seen.has(k) && starts.length < 3) { seen.add(k); starts.push(c); } });
+    const left = sec('If you feel like studying', '', starts.length ? '<ul class="list">' + starts.map(c => `<li><span><b>${esc(c.name)}</b></span><span class="m">${sysLink(c.system_key, shortOf(c.system_key))}</span>${c.fix ? `<span class="d">${esc(c.fix)}</span>` : ''}</li>`).join('') + '</ul>' : '<p class="empty">Nothing queued. Log a block and ideas will show up here.</p>');
+    const right = sec('Or something lighter', '', `<div class="bar" style="margin:2px 0 10px"><a class="btn primary" href="#rapid" id="rfTraps">Rapid Fire my traps</a><a class="btn" href="#practice">Practice questions</a><a class="btn" href="#overview">See the numbers</a></div><p class="small mute">${plural(PQ.length, 'practice question')} and ${plural((GAME.items || []).length, 'quick-fire item')} built from your own blocks. Each system tab has the full breakdown whenever you want it.</p>`);
+    const c = h('div', { className: 'cols' }); c.append(left, right); el.append(c);
     const b = $('#rfTraps', el); if (b) b.onclick = () => { gameDeck = 'traps'; };
     return el;
   };
@@ -178,6 +179,7 @@
     el.append(cols2(
       sec('Format', 'Question type', splitList(o.question_types, { showPct: true }) + sayQtype(o.question_types)),
       sec('Pace', 'Time profile', timeBlock(o.time, false))));
+    el.append(sec('Should have had it', 'Missed where 60%+ of peers were right', (today.should_have || []).length ? '<ul class="list">' + today.should_have.map(r => `<li><span><b>${esc(r.concept)}</b></span><span class="m">QID ${esc(r.qid)} · peers ${pct(r.peer)} · ${esc(r.error_type || '')}</span>${r.fix ? `<span class="d">${esc(r.fix)}</span>` : ''}</li>`).join('') + '</ul>' : '<p class="empty">None so far.</p>'));
     return el;
   };
 
@@ -397,7 +399,7 @@
   };
 
   /* ---------- tabs and routing ---------- */
-  const tabs = [{ key: 'today', label: 'Today', view: V.today }, { key: 'overview', label: 'Overview', view: V.overview }, { sep: 1 }]
+  const tabs = [{ key: 'today', label: 'Home', view: V.today }, { key: 'overview', label: 'Overview', view: V.overview }, { sep: 1 }]
     .concat(systems.map(s => ({ key: s.key, label: s.short || s.name, view: () => systemView(s) })))
     .concat([{ sep: 1 }, { key: 'traps', label: 'Traps', view: V.traps }, { key: 'practice', label: 'Practice', view: V.practice }, { key: 'rapid', label: 'Rapid Fire', view: V.rapid }, { key: 'all', label: 'All Questions', view: V.all }])
     .concat(bench.length ? [{ key: 'benchmarks', label: 'Benchmarks', view: V.bench }] : []);
