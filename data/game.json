@@ -1,0 +1,2107 @@
+{
+ "generated_at": "2026-11-30T00:53:14",
+ "systems": {
+  "neuro": {
+   "n": "Behavioral & Neuro",
+   "s": ""
+  },
+  "renal": {
+   "n": "Resp & Renal",
+   "s": ""
+  },
+  "blood": {
+   "n": "Blood & Immune",
+   "s": ""
+  },
+  "msk": {
+   "n": "MSK & Skin",
+   "s": ""
+  },
+  "multi": {
+   "n": "Multisystem",
+   "s": ""
+  },
+  "repro": {
+   "n": "Repro & Endo",
+   "s": ""
+  },
+  "gi": {
+   "n": "GI",
+   "s": ""
+  }
+ },
+ "special": {
+  "traps": {
+   "n": "My traps",
+   "s": "what I got wrong"
+  },
+  "due": {
+   "n": "Due for review",
+   "s": "review date reached"
+  }
+ },
+ "items": [
+  {
+   "id": "G0001",
+   "q": [
+    "Psychosis continues 2+ weeks after the mood episode ends; mood episodes dominate the course",
+    "Schizoaffective disorder",
+    [
+     "Bipolar disorder with psychotic features",
+     "Schizophrenia",
+     "Delusional disorder"
+    ],
+    "Needs psychosis without mood symptoms for at least 2 weeks plus mood episodes for most of the illness.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0001",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0001"
+  },
+  {
+   "id": "G0002",
+   "q": [
+    "Hallucinations appear only during manic episodes",
+    "Bipolar disorder with psychotic features",
+    [
+     "Schizoaffective disorder",
+     "Schizophrenia",
+     "Schizophreniform disorder"
+    ],
+    "Psychosis confined to mood episodes is a mood disorder with psychotic features.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0002",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0001"
+  },
+  {
+   "id": "G0003",
+   "q": [
+    "Six months or more of psychosis; mood symptoms brief relative to the illness",
+    "Schizophrenia",
+    [
+     "Schizoaffective disorder",
+     "Schizophreniform disorder",
+     "Brief psychotic disorder"
+    ],
+    "In schizophrenia mood episodes occupy only a minority of the total illness.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0005",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0002"
+  },
+  {
+   "id": "G0004",
+   "q": [
+    "Schizophrenia-type symptoms lasting 1 to 6 months",
+    "Schizophreniform disorder",
+    [
+     "Schizophrenia",
+     "Brief psychotic disorder",
+     "Schizoaffective disorder"
+    ],
+    "Under 1 month is brief psychotic disorder; 6 months or more is schizophrenia.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0006",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0003"
+  },
+  {
+   "id": "G0005",
+   "q": [
+    "Fixed false belief for 1+ month, no prominent hallucinations, functioning otherwise intact",
+    "Delusional disorder",
+    [
+     "Schizophrenia",
+     "Schizotypal personality disorder",
+     "Schizoaffective disorder"
+    ],
+    "Delusional disorder lacks the other prominent psychotic and negative symptoms of schizophrenia.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0003",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0004"
+  },
+  {
+   "id": "G0006",
+   "q": [
+    "Mood-bound psychosis with depressive episodes and no history of mania",
+    "Major depressive disorder with psychotic features",
+    [
+     "Bipolar disorder with psychotic features",
+     "Schizoaffective disorder",
+     "Schizophrenia"
+    ],
+    "Any manic episode would make it bipolar; psychosis is limited to the depressive episodes.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0004",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0005"
+  },
+  {
+   "id": "G0007",
+   "q": [
+    "Metabolic acidosis with Na minus (Cl + HCO3) of 26",
+    "Anion gap metabolic acidosis",
+    [
+     "Normal anion gap metabolic acidosis",
+     "Respiratory acidosis",
+     "Metabolic alkalosis"
+    ],
+    "A gap above about 12 means unmeasured anions (lactate, ketoacids, toxins, uremia).",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0007",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0006"
+  },
+  {
+   "id": "G0008",
+   "q": [
+    "Metabolic acidosis after severe diarrhea with an anion gap of 10",
+    "Normal anion gap metabolic acidosis",
+    [
+     "Anion gap metabolic acidosis",
+     "Respiratory alkalosis",
+     "Metabolic alkalosis"
+    ],
+    "Bicarbonate loss is matched by chloride retention, so the gap stays normal.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0010",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0006"
+  },
+  {
+   "id": "G0009",
+   "q": [
+    "Expected PaCO2 = 1.5 x HCO3 + 8 (plus or minus 2)",
+    "Winters formula",
+    [
+     "Henderson-Hasselbalch equation",
+     "Anion gap",
+     "A-a gradient"
+    ],
+    "Checks whether respiratory compensation for a metabolic acidosis is appropriate.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0008",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0007"
+  },
+  {
+   "id": "G0010",
+   "q": [
+    "pH 7.50, PaCO2 28, HCO3 22",
+    "Respiratory alkalosis",
+    [
+     "Metabolic alkalosis",
+     "Metabolic acidosis",
+     "Respiratory acidosis"
+    ],
+    "Alkalemia explained by a low PaCO2 is a primary respiratory alkalosis.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0012",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0007"
+  },
+  {
+   "id": "G0011",
+   "q": [
+    "pH 7.28, PaCO2 60, HCO3 27",
+    "Respiratory acidosis",
+    [
+     "Metabolic acidosis",
+     "Metabolic alkalosis",
+     "Respiratory alkalosis"
+    ],
+    "Acidemia explained by a high PaCO2 (hypoventilation).",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0011",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0008"
+  },
+  {
+   "id": "G0012",
+   "q": [
+    "Absent CD18, infections without pus, delayed umbilical cord separation",
+    "Leukocyte adhesion deficiency type 1",
+    [
+     "Severe combined immunodeficiency",
+     "Chronic granulomatous disease",
+     "Chediak-Higashi syndrome"
+    ],
+    "No beta-2 integrins means neutrophils cannot adhere firmly and leave the blood.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0013",
+   "decks": [
+    "blood",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0009"
+  },
+  {
+   "id": "G0013",
+   "q": [
+    "Infant develops disseminated infection after a live vaccine",
+    "Severe combined immunodeficiency",
+    [
+     "Leukocyte adhesion deficiency type 1",
+     "Terminal complement deficiency",
+     "Selective IgA deficiency"
+    ],
+    "Live vaccines are dangerous in T-cell deficiency.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0015",
+   "decks": [
+    "blood",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0009"
+  },
+  {
+   "id": "G0014",
+   "q": [
+    "Recurrent Neisseria meningitidis infections",
+    "Terminal complement (C5-C9) deficiency",
+    [
+     "Leukocyte adhesion deficiency type 1",
+     "C1 esterase inhibitor deficiency",
+     "X-linked agammaglobulinemia"
+    ],
+    "Without the membrane attack complex, Neisseria cannot be lysed.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0016",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0010"
+  },
+  {
+   "id": "G0015",
+   "q": [
+    "Blood count finding typical of leukocyte adhesion deficiency",
+    "Marked neutrophilia",
+    [
+     "Neutropenia",
+     "Lymphopenia",
+     "Thrombocytopenia with small platelets"
+    ],
+    "Neutrophils are made normally but stay trapped in the circulation.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0013",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0010"
+  },
+  {
+   "id": "G0016",
+   "q": [
+    "Boy older than 6 months with recurrent bacterial infections, no B cells, scant tonsils",
+    "X-linked agammaglobulinemia",
+    [
+     "Leukocyte adhesion deficiency type 1",
+     "Common variable immunodeficiency",
+     "Severe combined immunodeficiency"
+    ],
+    "BTK defect blocks B-cell maturation; symptoms begin once maternal IgG wanes.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0017",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0011"
+  },
+  {
+   "id": "G0017",
+   "q": [
+    "Eczema, thrombocytopenia with small platelets, recurrent infections",
+    "Wiskott-Aldrich syndrome",
+    [
+     "Leukocyte adhesion deficiency type 1",
+     "Hyper-IgE syndrome",
+     "Chediak-Higashi syndrome"
+    ],
+    "X-linked WAS protein defect affecting the actin cytoskeleton of blood cells.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0018",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0012"
+  },
+  {
+   "id": "G0018",
+   "q": [
+    "Partial albinism, peripheral neuropathy, giant granules in neutrophils",
+    "Chediak-Higashi syndrome",
+    [
+     "Wiskott-Aldrich syndrome",
+     "Chronic granulomatous disease",
+     "Leukocyte adhesion deficiency type 1"
+    ],
+    "LYST defect impairs lysosomal trafficking and phagosome-lysosome fusion.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0081",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0048"
+  },
+  {
+   "id": "G0019",
+   "q": [
+    "Cerebellar ataxia, telangiectasias, IgA deficiency, raised AFP",
+    "Ataxia-telangiectasia",
+    [
+     "Wiskott-Aldrich syndrome",
+     "Friedreich ataxia",
+     "DiGeorge syndrome"
+    ],
+    "ATM defect: failed repair of double-strand DNA breaks.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0080",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0049"
+  },
+  {
+   "id": "G0020",
+   "q": [
+    "Truncus arteriosus, hypocalcemia, absent thymic shadow",
+    "DiGeorge syndrome",
+    [
+     "Wiskott-Aldrich syndrome",
+     "Severe combined immunodeficiency",
+     "Williams syndrome"
+    ],
+    "22q11.2 deletion: failed development of the 3rd and 4th pharyngeal pouches.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0082",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0050"
+  },
+  {
+   "id": "G0021",
+   "q": [
+    "Child with bloody diarrhea, then schistocytes, low platelets and acute kidney injury",
+    "Hemolytic uremic syndrome",
+    [
+     "Wiskott-Aldrich syndrome",
+     "Immune thrombocytopenia",
+     "IgA vasculitis"
+    ],
+    "Shiga toxin damages endothelium, causing microangiopathic hemolysis.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0083",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0051"
+  },
+  {
+   "id": "G0022",
+   "q": [
+    "Pancytopenia with a hypocellular, fatty bone marrow",
+    "Aplastic anemia",
+    [
+     "Wiskott-Aldrich syndrome",
+     "Myelodysplastic syndrome",
+     "Acute lymphoblastic leukemia"
+    ],
+    "Stem-cell failure; marrow replaced by fat.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0079",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0052"
+  },
+  {
+   "id": "G0023",
+   "q": [
+    "Bone cell in a lacuna, linked to neighbors by gap junctions, senses mechanical load",
+    "Osteocyte",
+    [
+     "Osteoblast",
+     "Osteoclast",
+     "Chondrocyte"
+    ],
+    "Osteocytes are entrapped osteoblasts that coordinate remodeling.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0019",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0013"
+  },
+  {
+   "id": "G0024",
+   "q": [
+    "Bone-surface cell that secretes osteoid",
+    "Osteoblast",
+    [
+     "Osteocyte",
+     "Osteoclast",
+     "Osteoprogenitor cell"
+    ],
+    "Osteoblasts make type I collagen matrix and become osteocytes once buried.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0021",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0013"
+  },
+  {
+   "id": "G0025",
+   "q": [
+    "Multinucleated monocyte-lineage cell that resorbs bone when stimulated by RANKL",
+    "Osteoclast",
+    [
+     "Osteocyte",
+     "Osteoblast",
+     "Chondrocyte"
+    ],
+    "RANKL from osteoblasts and osteocytes drives precursor fusion into osteoclasts.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0022",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0014"
+  },
+  {
+   "id": "G0026",
+   "q": [
+    "Extracellular matrix glycoprotein bound by integrins",
+    "Fibronectin",
+    [
+     "Actin",
+     "Keratin",
+     "Hyaluronic acid"
+    ],
+    "Integrins bind fibronectin, collagen and laminin outside the cell.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0024",
+   "decks": [
+    "multi",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0015"
+  },
+  {
+   "id": "G0027",
+   "q": [
+    "Cytoskeletal filament linked to the cytoplasmic tail of integrins at focal adhesions",
+    "Actin",
+    [
+     "Fibronectin",
+     "Laminin",
+     "Microtubules"
+    ],
+    "Talin and vinculin connect integrins to actin inside the cell.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0025",
+   "decks": [
+    "multi",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0015"
+  },
+  {
+   "id": "G0028",
+   "q": [
+    "Intermediate filament characteristic of epithelial cells",
+    "Keratin",
+    [
+     "Vimentin",
+     "Desmin",
+     "Actin"
+    ],
+    "Cytokeratin marks epithelial origin; vimentin marks mesenchyme, desmin muscle.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0027",
+   "decks": [
+    "multi",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0016"
+  },
+  {
+   "id": "G0029",
+   "q": [
+    "Non-sulfated glycosaminoglycan that holds water in the extracellular matrix",
+    "Hyaluronic acid",
+    [
+     "Fibronectin",
+     "Keratan sulfate",
+     "Laminin"
+    ],
+    "A GAG, not an integrin ligand; gives the matrix turgor.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0026",
+   "decks": [
+    "multi",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0017"
+  },
+  {
+   "id": "G0030",
+   "q": [
+    "The right gonadal vein drains into the",
+    "Inferior vena cava",
+    [
+     "Right renal vein",
+     "Right internal iliac vein",
+     "Right common iliac vein"
+    ],
+    "Only the left gonadal vein ends in a renal vein.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0028",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0018"
+  },
+  {
+   "id": "G0031",
+   "q": [
+    "The left gonadal vein drains into the",
+    "Left renal vein",
+    [
+     "Inferior vena cava",
+     "Left common iliac vein",
+     "Left internal iliac vein"
+    ],
+    "Enters at a right angle, which is why varicoceles are usually left-sided.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0029",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0018"
+  },
+  {
+   "id": "G0032",
+   "q": [
+    "The uterine veins drain into the",
+    "Internal iliac vein",
+    [
+     "Inferior vena cava",
+     "External iliac vein",
+     "Ovarian vein"
+    ],
+    "Pelvic visceral plexuses drain to the internal iliac vein.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0030",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0019"
+  },
+  {
+   "id": "G0033",
+   "q": [
+    "Afebrile woman with breast erythema, peau d'orange and hard axillary nodes",
+    "Inflammatory breast cancer",
+    [
+     "Lactational mastitis",
+     "Fat necrosis",
+     "Paget disease of the breast"
+    ],
+    "Tumor cells plug dermal lymphatics; it is not an infection.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0031",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0020"
+  },
+  {
+   "id": "G0034",
+   "q": [
+    "Breastfeeding woman with fever and a tender, red, swollen breast",
+    "Lactational mastitis",
+    [
+     "Inflammatory breast cancer",
+     "Fibroadenoma",
+     "Intraductal papilloma"
+    ],
+    "Usually Staphylococcus aureus; continue breastfeeding and give antibiotics.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0034",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0020"
+  },
+  {
+   "id": "G0035",
+   "q": [
+    "Mechanism of peau d'orange in inflammatory breast cancer",
+    "Tumor blockage of dermal lymphatics",
+    [
+     "Foreign body reaction",
+     "Bacterial infection of the ducts",
+     "Venous thrombosis"
+    ],
+    "Lymphatic obstruction causes skin edema pitted at hair follicles.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0031",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0021"
+  },
+  {
+   "id": "G0036",
+   "q": [
+    "AIDS patient with colonic ulcers; biopsy cells have large intranuclear inclusions",
+    "Cytomegalovirus",
+    [
+     "Cryptosporidium",
+     "Mycobacterium avium complex",
+     "Clostridioides difficile"
+    ],
+    "CMV colitis: owl's eye inclusions, usually at CD4 below 50.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0036",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0022"
+  },
+  {
+   "id": "G0037",
+   "q": [
+    "AIDS patient with profuse watery diarrhea; modified acid-fast oocysts in stool",
+    "Cryptosporidium",
+    [
+     "Cytomegalovirus",
+     "Giardia lamblia",
+     "Entamoeba histolytica"
+    ],
+    "Attaches to the small-bowel brush border; no ulcers.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0038",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0022"
+  },
+  {
+   "id": "G0038",
+   "q": [
+    "CD4 below 50, fever and weight loss; biopsy shows macrophages packed with acid-fast bacilli",
+    "Mycobacterium avium complex",
+    [
+     "Cytomegalovirus",
+     "Cryptosporidium",
+     "Histoplasma capsulatum"
+    ],
+    "Disseminated MAC; prophylaxis or treatment uses a macrolide.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0037",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0023"
+  },
+  {
+   "id": "G0039",
+   "q": [
+    "Colitis with pseudomembranes after a course of antibiotics",
+    "Clostridioides difficile",
+    [
+     "Cytomegalovirus",
+     "Shigella",
+     "Entamoeba histolytica"
+    ],
+    "Toxins A and B damage colonocytes after normal flora is suppressed.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0040",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0024"
+  },
+  {
+   "id": "G0040",
+   "q": [
+    "AIDS patient with painful swallowing; white plaques with pseudohyphae",
+    "Candida esophagitis",
+    [
+     "CMV esophagitis",
+     "HSV esophagitis",
+     "Eosinophilic esophagitis"
+    ],
+    "Candida in AIDS hits mouth and esophagus; CMV causes linear ulcers, HSV punched-out ulcers.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0039",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0025"
+  },
+  {
+   "id": "G0041",
+   "q": [
+    "HIV polyprotein that is cleaved by the viral protease",
+    "Gag-Pol",
+    [
+     "Env gp160",
+     "Tat",
+     "Rev"
+    ],
+    "Protease inhibitors block this step, leaving immature virions.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0041",
+   "decks": [
+    "blood",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0026"
+  },
+  {
+   "id": "G0042",
+   "q": [
+    "HIV precursor cleaved by a host protease into gp120 and gp41",
+    "gp160 (Env)",
+    [
+     "Gag-Pol polyprotein",
+     "p24 capsid protein",
+     "Reverse transcriptase"
+    ],
+    "Env is processed by host furin, so protease inhibitors do not affect it.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0043",
+   "decks": [
+    "blood",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0026"
+  },
+  {
+   "id": "G0043",
+   "q": [
+    "Antiretroviral class that leaves budded virions immature and noninfectious",
+    "Protease inhibitors",
+    [
+     "Integrase inhibitors",
+     "NRTIs",
+     "CCR5 antagonists"
+    ],
+    "Without Gag-Pol cleavage the core cannot mature.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0041",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0027"
+  },
+  {
+   "id": "G0044",
+   "q": [
+    "Antiretroviral class with names ending in -tegravir",
+    "Integrase strand transfer inhibitors",
+    [
+     "Protease inhibitors",
+     "NNRTIs",
+     "Fusion inhibitors"
+    ],
+    "Block insertion of viral DNA into the host genome.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0044",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0027"
+  },
+  {
+   "id": "G0045",
+   "q": [
+    "HIV enzyme that also has RNase H activity",
+    "Reverse transcriptase",
+    [
+     "Protease",
+     "Integrase",
+     "gp41"
+    ],
+    "RNase H degrades the RNA strand of the RNA-DNA hybrid.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0045",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0028"
+  },
+  {
+   "id": "G0046",
+   "q": [
+    "One tRNA reads codons that differ only at the third base",
+    "Wobble",
+    [
+     "Ambiguity",
+     "Universality",
+     "Frameshift"
+    ],
+    "Relaxed pairing at the third position underlies degeneracy of the code.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0046",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0029"
+  },
+  {
+   "id": "G0047",
+   "q": [
+    "Property: each codon specifies only one amino acid",
+    "Unambiguous",
+    [
+     "Degenerate",
+     "Universal",
+     "Commaless"
+    ],
+    "Degenerate means several codons per amino acid; the reverse never happens.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0047",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0029"
+  },
+  {
+   "id": "G0048",
+   "q": [
+    "Point mutation replacing a purine with another purine",
+    "Transition",
+    [
+     "Transversion",
+     "Frameshift",
+     "Nonsense suppression"
+    ],
+    "Transversion swaps a purine for a pyrimidine or vice versa.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0048",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0030"
+  },
+  {
+   "id": "G0049",
+   "q": [
+    "Part of tRNA where the amino acid is attached",
+    "3' CCA end",
+    [
+     "Anticodon loop",
+     "D loop",
+     "T loop"
+    ],
+    "The amino acid is esterified to the 3' hydroxyl of the terminal adenosine.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0055",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0034"
+  },
+  {
+   "id": "G0050",
+   "q": [
+    "Enzyme that charges a tRNA with its amino acid",
+    "Aminoacyl-tRNA synthetase",
+    [
+     "Peptidyl transferase",
+     "RNA polymerase III",
+     "Poly-A polymerase"
+    ],
+    "Uses ATP; its proofreading sets the fidelity of translation.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0056",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0034"
+  },
+  {
+   "id": "G0051",
+   "q": [
+    "Enzyme that makes the RNA primer for DNA replication",
+    "Primase",
+    [
+     "DNA polymerase I",
+     "DNA polymerase III",
+     "DNA ligase"
+    ],
+    "A DNA-dependent RNA polymerase; DNA polymerases cannot start a strand.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0063",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0039"
+  },
+  {
+   "id": "G0052",
+   "q": [
+    "Prokaryotic enzyme that removes RNA primers with 5' to 3' exonuclease activity",
+    "DNA polymerase I",
+    [
+     "Primase",
+     "DNA polymerase III",
+     "Helicase"
+    ],
+    "It then fills the gap with DNA; ligase seals the nick.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0065",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0039"
+  },
+  {
+   "id": "G0053",
+   "q": [
+    "Main replicative polymerase of bacteria, highly processive",
+    "DNA polymerase III",
+    [
+     "Primase",
+     "DNA polymerase I",
+     "Topoisomerase IV"
+    ],
+    "Elongates leading and lagging strands and proofreads 3' to 5'.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0066",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0040"
+  },
+  {
+   "id": "G0054",
+   "q": [
+    "Enzyme that unwinds the double helix at the replication fork",
+    "Helicase",
+    [
+     "DNA gyrase",
+     "Primase",
+     "DNA ligase"
+    ],
+    "Uses ATP to separate the strands.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0068",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0042"
+  },
+  {
+   "id": "G0055",
+   "q": [
+    "Bacterial enzyme that relieves supercoils ahead of the fork; fluoroquinolone target",
+    "DNA gyrase",
+    [
+     "Helicase",
+     "Primase",
+     "DNA polymerase I"
+    ],
+    "A type II topoisomerase.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0067",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0042"
+  },
+  {
+   "id": "G0056",
+   "q": [
+    "Antigen targeted by anti-Jo-1 antibodies",
+    "Histidyl-tRNA synthetase",
+    [
+     "Signal recognition particle",
+     "Mi-2 helicase",
+     "Topoisomerase I"
+    ],
+    "Anti-Jo-1 is seen in polymyositis and dermatomyositis, often with interstitial lung disease.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0056",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0057"
+  },
+  {
+   "id": "G0057",
+   "q": [
+    "Erectile dysfunction drug class contraindicated with nitrates",
+    "PDE-5 inhibitors",
+    [
+     "Alpha-1 blockers",
+     "5-alpha-reductase inhibitors",
+     "Beta blockers"
+    ],
+    "Both raise cGMP; together they cause severe hypotension.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0050",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0031"
+  },
+  {
+   "id": "G0058",
+   "q": [
+    "Structure that forms the blood-testis barrier",
+    "Tight junctions between Sertoli cells",
+    [
+     "Tunica albuginea",
+     "Leydig cells",
+     "Peritubular myoid cells"
+    ],
+    "Isolates meiotic and postmeiotic germ cells from the immune system.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0051",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0032"
+  },
+  {
+   "id": "G0059",
+   "q": [
+    "Dense fibrous capsule that encloses the testis",
+    "Tunica albuginea",
+    [
+     "Tunica vaginalis",
+     "Sertoli cell layer",
+     "Dartos fascia"
+    ],
+    "A structural capsule only; it is not the immune barrier.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0054",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0032"
+  },
+  {
+   "id": "G0060",
+   "q": [
+    "Testicular cell that makes testosterone in response to LH",
+    "Leydig cell",
+    [
+     "Sertoli cell",
+     "Spermatogonium",
+     "Peritubular myoid cell"
+    ],
+    "Leydig cells sit in the interstitium between tubules.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0052",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0033"
+  },
+  {
+   "id": "G0061",
+   "q": [
+    "Testicular cell that secretes inhibin B in response to FSH",
+    "Sertoli cell",
+    [
+     "Leydig cell",
+     "Spermatogonium",
+     "Primary spermatocyte"
+    ],
+    "Sertoli cells also make androgen-binding protein and anti-Mullerian hormone.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0051",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0033"
+  },
+  {
+   "id": "G0062",
+   "q": [
+    "Urethritis with watery discharge: neutrophils but no organisms on Gram stain",
+    "Chlamydia trachomatis",
+    [
+     "Neisseria gonorrhoeae",
+     "Escherichia coli",
+     "Treponema pallidum"
+    ],
+    "Obligate intracellular; diagnose by NAAT, treat with doxycycline.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0058",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0035"
+  },
+  {
+   "id": "G0063",
+   "q": [
+    "Urethritis with purulent discharge: gram-negative diplococci inside neutrophils",
+    "Neisseria gonorrhoeae",
+    [
+     "Chlamydia trachomatis",
+     "Haemophilus ducreyi",
+     "Trichomonas vaginalis"
+    ],
+    "Treat with ceftriaxone; routine urine culture stays negative.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0061",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0035"
+  },
+  {
+   "id": "G0064",
+   "q": [
+    "Dysuria with pyuria, gram-negative rods and growth on routine urine culture",
+    "Escherichia coli cystitis",
+    [
+     "Chlamydia urethritis",
+     "Gonococcal urethritis",
+     "Asymptomatic bacteriuria"
+    ],
+    "The ordinary UTI pattern: everything positive.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0060",
+   "decks": [
+    "renal",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0036"
+  },
+  {
+   "id": "G0065",
+   "q": [
+    "Positive urine culture in a patient with no urinary symptoms",
+    "Asymptomatic bacteriuria",
+    [
+     "Acute cystitis",
+     "Chlamydia urethritis",
+     "Pyelonephritis"
+    ],
+    "Treat only in pregnancy or before urologic procedures.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0062",
+   "decks": [
+    "renal",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0037"
+  },
+  {
+   "id": "G0066",
+   "q": [
+    "Typical urinalysis and routine culture pattern in Chlamydia urethritis",
+    "Sterile pyuria",
+    [
+     "Bacteriuria with positive culture",
+     "Completely normal urine",
+     "Gram-negative diplococci on stain"
+    ],
+    "White cells are present; the organism does not stain or grow on routine media.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0058",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0038"
+  },
+  {
+   "id": "G0067",
+   "q": [
+    "Test of choice to diagnose Chlamydia trachomatis infection",
+    "Nucleic acid amplification test",
+    [
+     "Routine urine culture",
+     "Gram stain of discharge",
+     "Darkfield microscopy"
+    ],
+    "NAAT on first-catch urine or a swab.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0058",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0038"
+  },
+  {
+   "id": "G0068",
+   "q": [
+    "Artery supplying the sigmoid colon",
+    "Inferior mesenteric artery",
+    [
+     "Superior mesenteric artery",
+     "Celiac trunk",
+     "Internal iliac artery"
+    ],
+    "Hindgut: distal third of the transverse colon to the upper rectum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0069",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0043"
+  },
+  {
+   "id": "G0069",
+   "q": [
+    "Artery supplying the ascending colon",
+    "Superior mesenteric artery",
+    [
+     "Inferior mesenteric artery",
+     "Celiac trunk",
+     "Internal iliac artery"
+    ],
+    "Midgut: distal duodenum to the proximal two thirds of the transverse colon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0071",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0043"
+  },
+  {
+   "id": "G0070",
+   "q": [
+    "Artery supplying the stomach, liver and spleen",
+    "Celiac trunk",
+    [
+     "Superior mesenteric artery",
+     "Inferior mesenteric artery",
+     "Renal artery"
+    ],
+    "Foregut supply via left gastric, common hepatic and splenic arteries.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0070",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0044"
+  },
+  {
+   "id": "G0071",
+   "q": [
+    "The superior rectal artery is the continuation of the",
+    "Inferior mesenteric artery",
+    [
+     "Internal iliac artery",
+     "Internal pudendal artery",
+     "Superior mesenteric artery"
+    ],
+    "Middle rectal comes from the internal iliac; inferior rectal from the internal pudendal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0069",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0045"
+  },
+  {
+   "id": "G0072",
+   "q": [
+    "The inferior rectal artery is a branch of the",
+    "Internal pudendal artery",
+    [
+     "Inferior mesenteric artery",
+     "Superior mesenteric artery",
+     "External iliac artery"
+    ],
+    "Supplies the anal canal below the pectinate line.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0072",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0045"
+  },
+  {
+   "id": "G0073",
+   "q": [
+    "Hormone from duodenal S cells that raises pancreatic bicarbonate secretion",
+    "Secretin",
+    [
+     "Gastrin",
+     "Cholecystokinin",
+     "Somatostatin"
+    ],
+    "Released when acid enters the duodenum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0073",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0046"
+  },
+  {
+   "id": "G0074",
+   "q": [
+    "Hormone from antral G cells that raises gastric acid secretion",
+    "Gastrin",
+    [
+     "Secretin",
+     "Somatostatin",
+     "Glucose-dependent insulinotropic peptide"
+    ],
+    "Acts mainly through histamine release from ECL cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0074",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0046"
+  },
+  {
+   "id": "G0075",
+   "q": [
+    "Hormone from I cells that contracts the gallbladder and drives pancreatic enzyme secretion",
+    "Cholecystokinin",
+    [
+     "Secretin",
+     "Motilin",
+     "Gastrin"
+    ],
+    "Released in response to fatty acids and amino acids.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0077",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0047"
+  },
+  {
+   "id": "G0076",
+   "q": [
+    "Proximal weakness, high CK, anti-Jo-1, endomysial CD8 T-cell infiltrate",
+    "Polymyositis",
+    [
+     "Myasthenia gravis",
+     "Dermatomyositis",
+     "Polymyalgia rheumatica"
+    ],
+    "Dermatomyositis is perifascicular with skin findings; polymyalgia has normal CK.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0084",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0053"
+  },
+  {
+   "id": "G0077",
+   "q": [
+    "Fatigable ptosis and diplopia with acetylcholine receptor antibodies",
+    "Myasthenia gravis",
+    [
+     "Lambert-Eaton myasthenic syndrome",
+     "Polymyositis",
+     "Botulism"
+    ],
+    "Postsynaptic receptor loss; weakness worsens with use.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0085",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0053"
+  },
+  {
+   "id": "G0078",
+   "q": [
+    "Proximal weakness that improves with repeated effort; small cell lung cancer",
+    "Lambert-Eaton myasthenic syndrome",
+    [
+     "Myasthenia gravis",
+     "Polymyositis",
+     "Guillain-Barre syndrome"
+    ],
+    "Antibodies to presynaptic voltage-gated calcium channels.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0089",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0054"
+  },
+  {
+   "id": "G0079",
+   "q": [
+    "Antimitochondrial antibodies",
+    "Primary biliary cholangitis",
+    [
+     "Autoimmune hepatitis",
+     "Primary sclerosing cholangitis",
+     "Celiac disease"
+    ],
+    "Middle-aged woman with pruritus and cholestasis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0088",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0056"
+  },
+  {
+   "id": "G0080",
+   "q": [
+    "Anti-smooth muscle antibodies",
+    "Autoimmune hepatitis",
+    [
+     "Primary biliary cholangitis",
+     "Primary sclerosing cholangitis",
+     "Wilson disease"
+    ],
+    "Type 1 autoimmune hepatitis; responds to steroids.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0090",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0056"
+  },
+  {
+   "id": "G0081",
+   "q": [
+    "Anti-desmoglein antibodies",
+    "Pemphigus vulgaris",
+    [
+     "Bullous pemphigoid",
+     "Dermatomyositis",
+     "Dermatitis herpetiformis"
+    ],
+    "Flaccid intraepidermal blisters with oral involvement; pemphigoid targets hemidesmosomes.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0087",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0057"
+  },
+  {
+   "id": "G0082",
+   "q": [
+    "Mania with psychosis; delusions and voices lasted a month after mood returned to normal",
+    "Schizoaffective disorder",
+    [
+     "Delusional disorder",
+     "Bipolar disorder with psychotic features",
+     "Schizophrenia"
+    ],
+    "Prominent hallucinations and mood episodes rule out delusional disorder.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0001",
+   "decks": [
+    "neuro",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "2047-12"
+  },
+  {
+   "id": "G0083",
+   "q": [
+    "Absent CD18 on leukocytes is most associated with",
+    "Persistent leukocytosis",
+    [
+     "Infection after live vaccines",
+     "Recurrent Neisseria infections",
+     "Thrombocytopenia with eczema"
+    ],
+    "CD18 loss traps neutrophils in blood; live-vaccine disease is a T-cell problem.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0013",
+   "decks": [
+    "blood",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "538-12"
+  },
+  {
+   "id": "G0084",
+   "q": [
+    "Tumor cells with low integrin expression adhere poorly to which matrix protein",
+    "Fibronectin",
+    [
+     "Actin",
+     "Keratin",
+     "Keratan sulfate"
+    ],
+    "Actin and keratin are inside the cell; the question asks about the matrix.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0024",
+   "decks": [
+    "multi",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "1872-12"
+  },
+  {
+   "id": "G0085",
+   "q": [
+    "A right ovarian vein thrombus will propagate directly into the",
+    "Inferior vena cava",
+    [
+     "Right renal vein",
+     "Right internal iliac vein",
+     "Right uterine vein"
+    ],
+    "Right gonadal vein enters the IVC; only the left reaches a renal vein.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0028",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "11920-12"
+  },
+  {
+   "id": "G0086",
+   "q": [
+    "HIV protease inhibitors directly prevent production of",
+    "Functional viral enzymes from Gag-Pol",
+    [
+     "Envelope glycoproteins",
+     "Integrated proviral DNA",
+     "Viral regulatory proteins"
+    ],
+    "Env gp160 is cut by a host protease, so the envelope is unaffected.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0041",
+   "decks": [
+    "blood",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "7229-12"
+  },
+  {
+   "id": "G0087",
+   "q": [
+    "Antisperm antibodies after testicular trauma: the breached barrier is formed by",
+    "Sertoli cells",
+    [
+     "Tunica albuginea",
+     "Leydig cells",
+     "Primary spermatocytes"
+    ],
+    "Sertoli tight junctions hide germ cells from the immune system.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0051",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "16236-13"
+  },
+  {
+   "id": "G0088",
+   "q": [
+    "Chlamydia urethritis: urine WBCs / Gram stain / routine culture",
+    "Positive / no organisms / no growth",
+    [
+     "Negative / no organisms / no growth",
+     "Positive / organisms seen / no growth",
+     "Positive / organisms seen / growth"
+    ],
+    "Infection still causes pyuria; only the organism is missing from stain and culture.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0058",
+   "decks": [
+    "repro",
+    "traps",
+    "due"
+   ],
+   "src": "pick",
+   "ref": "20315-13"
+  },
+  {
+   "id": "G0089",
+   "q": [
+    "Minimum duration of psychosis without mood symptoms needed for schizoaffective disorder",
+    "2 weeks",
+    [
+     "1 day",
+     "1 month",
+     "6 months"
+    ],
+    "Delusions or hallucinations for 2+ weeks in the absence of a major mood episode.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0001",
+   "decks": [
+    "neuro",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0001"
+  },
+  {
+   "id": "G0090",
+   "q": [
+    "Protein missing in leukocyte adhesion deficiency type 1",
+    "CD18 (beta-2 integrin subunit)",
+    [
+     "NADPH oxidase",
+     "LYST protein",
+     "Bruton tyrosine kinase"
+    ],
+    "CD18 pairs with CD11 to form LFA-1 and Mac-1.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0013",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0013"
+  },
+  {
+   "id": "G0091",
+   "q": [
+    "Three extracellular matrix ligands of integrins",
+    "Fibronectin, collagen, laminin",
+    [
+     "Actin, keratin, tubulin",
+     "Hyaluronic acid, keratan sulfate, heparin",
+     "Cadherin, selectin, ICAM"
+    ],
+    "The first distractor is cytoskeleton, the second GAGs, the third other adhesion molecules.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0024",
+   "decks": [
+    "multi",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0024"
+  },
+  {
+   "id": "G0092",
+   "q": [
+    "Side on which a varicocele usually forms, because that testicular vein meets the renal vein at a right angle",
+    "Left",
+    [
+     "Right",
+     "Both equally",
+     "Whichever testis is lower"
+    ],
+    "The left testicular vein drains to the left renal vein; the right drains to the IVC.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0029",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0028"
+  },
+  {
+   "id": "G0093",
+   "q": [
+    "Name ending shared by HIV protease inhibitors",
+    "-navir",
+    [
+     "-tegravir",
+     "-vudine",
+     "-ciclovir"
+    ],
+    "Atazanavir, darunavir, ritonavir.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0041",
+   "decks": [
+    "blood",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0041"
+  },
+  {
+   "id": "G0094",
+   "q": [
+    "Type of cell junction that makes up the blood-testis barrier",
+    "Tight junctions",
+    [
+     "Gap junctions",
+     "Desmosomes",
+     "Hemidesmosomes"
+    ],
+    "Between adjacent Sertoli cells, dividing basal from adluminal compartments.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0051",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0051"
+  },
+  {
+   "id": "G0095",
+   "q": [
+    "Why Chlamydia is not seen on Gram stain",
+    "Obligate intracellular with very little peptidoglycan",
+    [
+     "Waxy mycolic acid cell wall",
+     "No cell wall at all",
+     "Too thin to resolve by light microscopy"
+    ],
+    "The distractors describe Mycobacteria, Mycoplasma and spirochetes.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0058",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0058"
+  }
+ ]
+}

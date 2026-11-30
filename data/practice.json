@@ -1,0 +1,320 @@
+{
+ "generated_at": "2026-11-30T00:53:14",
+ "questions": [
+  {
+   "id": "P0001",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0001"
+   ],
+   "source_qids": [
+    2047
+   ],
+   "stem": "A 29-year-old woman is brought to the clinic by her sister because she has stopped going to work. For the past 5 weeks she has had low mood, early-morning awakening, a 4-kg weight loss and feelings of worthlessness. During this time she has also heard two voices commenting on her actions and believes coworkers placed a transmitter in her tooth. She has had two similar depressive episodes over the past 4 years, each lasting several months. After the last episode her mood recovered fully with treatment, but the voices and the transmitter belief continued for another 2 months before fading. She has never had a period of elevated mood or decreased need for sleep. Urine toxicology is negative. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Delusional disorder",
+     "why": "Requires delusions without prominent hallucinations or major mood episodes; she has both."
+    },
+    {
+     "letter": "B",
+     "text": "Major depressive disorder with psychotic features",
+     "why": "Psychosis would occur only during depressive episodes; hers persisted 2 months with normal mood."
+    },
+    {
+     "letter": "C",
+     "text": "Schizoaffective disorder",
+     "why": "Correct: mood episodes span most of the illness and psychosis lasted at least 2 weeks without mood symptoms."
+    },
+    {
+     "letter": "D",
+     "text": "Schizophrenia",
+     "why": "Mood episodes would be brief relative to the psychosis; here depression is present for most of the illness."
+    },
+    {
+     "letter": "E",
+     "text": "Schizophreniform disorder",
+     "why": "Total duration is 1 to 6 months; her illness spans years and mood episodes are prominent."
+    }
+   ],
+   "answer": "C",
+   "explanation": "This is schizoaffective disorder, depressive type. The diagnosis rests on timing: a major mood episode concurrent with psychotic symptoms, mood episodes present for the majority of the illness, and at least 2 weeks of delusions or hallucinations with no mood episode. If psychosis appeared only while she was depressed it would be major depression with psychotic features.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "Schizoaffective disorder",
+   "system": "Behavioral Health & Nervous Systems/Special Senses",
+   "system_key": "neuro",
+   "system_short": "Behavioral & Neuro"
+  },
+  {
+   "id": "P0002",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0013"
+   ],
+   "source_qids": [
+    538
+   ],
+   "stem": "A 5-week-old boy is brought to the office because his umbilical cord stump has not fallen off. The skin around the stump is red and swollen, but there is no purulent drainage. At 2 weeks of age he was treated for a perianal skin infection that also produced no pus. Temperature is 38.4 C (101.1 F). Leukocyte count is 48,000/mm3 with 82% neutrophils. Flow cytometry shows that his neutrophils lack a beta-2 integrin subunit. Which step of neutrophil recruitment is most directly impaired in this patient?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Rolling along the endothelium",
+     "why": "Rolling uses selectins and sialyl-Lewis X; that defect is leukocyte adhesion deficiency type 2."
+    },
+    {
+     "letter": "B",
+     "text": "Firm adhesion to the endothelium",
+     "why": "Correct: CD18 integrins (LFA-1, Mac-1) bind ICAM-1 for tight adhesion before transmigration."
+    },
+    {
+     "letter": "C",
+     "text": "Fusion of phagosomes with lysosomes",
+     "why": "This is the Chediak-Higashi defect; pus still forms and giant granules are seen."
+    },
+    {
+     "letter": "D",
+     "text": "Generation of the oxidative burst",
+     "why": "NADPH oxidase deficiency (chronic granulomatous disease) gives abscesses and granulomas, with CD18 present."
+    },
+    {
+     "letter": "E",
+     "text": "Maturation of T cells in the thymus",
+     "why": "T-cell defects cause opportunistic and live-vaccine infections, not neutrophilia without pus."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Absent CD18 defines leukocyte adhesion deficiency type 1. Without beta-2 integrins, neutrophils cannot bind ICAM-1 on endothelium, so tight adhesion and the transmigration that follows fail. Neutrophils accumulate in the blood (marked leukocytosis) while tissues show infection without pus and the cord separates late.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "Leukocyte adhesion deficiency type 1",
+   "system": "Blood & Lymphoreticular/Immune Systems",
+   "system_key": "blood",
+   "system_short": "Blood & Immune"
+  },
+  {
+   "id": "P0003",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0024"
+   ],
+   "source_qids": [
+    1872
+   ],
+   "stem": "Investigators study how cultured fibroblasts migrate across a wound-healing scaffold. They produce a monoclonal antibody that binds the extracellular domain of the alpha-5 beta-1 integrin and blocks its ligand-binding site. Treated fibroblasts round up and detach from the scaffold, although electron microscopy shows that their intracellular cytoskeleton is intact. The antibody most likely prevents the cells from binding to which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Actin",
+     "why": "Actin connects to the cytoplasmic tail of integrins through talin and vinculin; it is not an extracellular ligand."
+    },
+    {
+     "letter": "B",
+     "text": "Fibronectin",
+     "why": "Correct: alpha-5 beta-1 is the classic fibronectin receptor, recognizing its RGD sequence."
+    },
+    {
+     "letter": "C",
+     "text": "Hyaluronic acid",
+     "why": "A glycosaminoglycan bound mainly by CD44, not by integrins."
+    },
+    {
+     "letter": "D",
+     "text": "Keratin",
+     "why": "An intracellular intermediate filament; it cannot be reached by an extracellular ligand-binding site."
+    },
+    {
+     "letter": "E",
+     "text": "Talin",
+     "why": "A cytoplasmic adaptor that links integrin tails to actin."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Integrins are transmembrane heterodimers. Their extracellular domains bind matrix proteins such as fibronectin, collagen and laminin, and their cytoplasmic tails connect through adaptor proteins to the actin cytoskeleton. Blocking the extracellular ligand site therefore disrupts attachment to fibronectin while leaving intracellular structures untouched.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "Integrin-mediated adhesion to ECM (fibronectin, collagen, laminin)",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0004",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0028"
+   ],
+   "source_qids": [
+    11920
+   ],
+   "stem": "A 58-year-old man has had a dull heaviness in the right side of his scrotum for 2 months. He has also had intermittent hematuria and has lost 5 kg. Examination shows a soft mass above the right testis that feels like a bag of worms and does not decompress when he lies supine. The left hemiscrotum is normal. This scrotal finding is best explained by obstruction of venous outflow at which of the following sites?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Inferior vena cava",
+     "why": "Correct: the right testicular vein drains directly into the IVC, so a non-decompressing right varicocele suggests IVC obstruction."
+    },
+    {
+     "letter": "B",
+     "text": "Left renal vein",
+     "why": "Receives the left testicular vein; obstruction there causes a left-sided varicocele."
+    },
+    {
+     "letter": "C",
+     "text": "Right renal vein",
+     "why": "The right testicular vein does not enter the right renal vein; only the left gonadal vein joins a renal vein."
+    },
+    {
+     "letter": "D",
+     "text": "Right internal iliac vein",
+     "why": "Drains pelvic viscera, not the pampiniform plexus."
+    },
+    {
+     "letter": "E",
+     "text": "Right external iliac vein",
+     "why": "Drains the lower limb; it is not the main outflow of the testis."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The right gonadal vein empties straight into the inferior vena cava, whereas the left empties into the left renal vein. An isolated right-sided varicocele that persists when supine therefore points to obstruction of the IVC, for example by tumor thrombus from a renal cell carcinoma or a retroperitoneal mass.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "Right gonadal vein drains to IVC",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0005",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0041"
+   ],
+   "source_qids": [
+    7229
+   ],
+   "stem": "A researcher infects cultured CD4+ T cells with HIV-1 in the presence of an investigational drug. Viral particles still bud from the cells and carry normal amounts of gp120 and gp41 on their surface. However, electron microscopy shows that the particles lack a condensed conical core, and they cannot infect fresh cells. Western blot of the particles shows an intact 55-kD Gag precursor and no p24 capsid protein. The investigational drug most closely resembles which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Atazanavir",
+     "why": "Correct: a protease inhibitor; uncleaved Gag and Gag-Pol leave immature, noninfectious virions."
+    },
+    {
+     "letter": "B",
+     "text": "Dolutegravir",
+     "why": "An integrase inhibitor; it blocks proviral integration rather than maturation of budded particles."
+    },
+    {
+     "letter": "C",
+     "text": "Efavirenz",
+     "why": "An NNRTI; it blocks reverse transcription early after entry."
+    },
+    {
+     "letter": "D",
+     "text": "Enfuvirtide",
+     "why": "Binds gp41 to block fusion; envelope proteins here are normal and the defect is in the core."
+    },
+    {
+     "letter": "E",
+     "text": "Maraviroc",
+     "why": "A CCR5 antagonist acting on the host cell at entry; it does not change virion maturation."
+    }
+   ],
+   "answer": "A",
+   "explanation": "HIV protease cleaves the Gag and Gag-Pol polyproteins into p24 capsid, other structural proteins and the viral enzymes. Protease inhibitors (-navir) block this, so virions bud but stay immature. The envelope is unaffected because gp160 is cleaved into gp120 and gp41 by a host protease.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "HIV protease inhibitors",
+   "system": "Blood & Lymphoreticular/Immune Systems",
+   "system_key": "blood",
+   "system_short": "Blood & Immune"
+  },
+  {
+   "id": "P0006",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0051"
+   ],
+   "source_qids": [
+    16236
+   ],
+   "stem": "Researchers inject an electron-dense tracer into the testicular interstitium of an adult rat. Electron microscopy shows the tracer surrounding Leydig cells, passing through the basal lamina of the seminiferous tubules and reaching the spermatogonia. It is abruptly excluded from the compartment containing late spermatocytes and spermatids. The structure that stops the tracer is formed by which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Basal lamina of the seminiferous tubule",
+     "why": "The tracer already crossed it to reach the spermatogonia."
+    },
+    {
+     "letter": "B",
+     "text": "Peritubular myoid cells",
+     "why": "They lie outside the basal lamina, which the tracer has passed."
+    },
+    {
+     "letter": "C",
+     "text": "Tight junctions between adjacent Sertoli cells",
+     "why": "Correct: these junctions form the blood-testis barrier between basal and adluminal compartments."
+    },
+    {
+     "letter": "D",
+     "text": "Gap junctions between Leydig cells",
+     "why": "Leydig cells are interstitial and were bathed in tracer."
+    },
+    {
+     "letter": "E",
+     "text": "Tunica albuginea",
+     "why": "The fibrous capsule of the whole testis; it does not divide compartments inside a tubule."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The blood-testis barrier is made of tight junctions between neighboring Sertoli cells. It splits the seminiferous epithelium into a basal compartment (spermatogonia) and an adluminal compartment (meiotic and postmeiotic cells), keeping the latter away from blood-borne substances and the immune system. Breaching it can lead to antisperm antibodies.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "Sertoli cells and the blood-testis barrier",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0007",
+   "created": "2026-11-29",
+   "concept_ids": [
+    "C0058"
+   ],
+   "source_qids": [
+    20315
+   ],
+   "stem": "A 22-year-old woman has had dysuria and urinary frequency for 5 days. She has a new sexual partner and uses condoms inconsistently. Temperature is 37.0 C (98.6 F). There is no suprapubic or flank tenderness. Urine dipstick is positive for leukocyte esterase and negative for nitrites; microscopy shows 25 white blood cells per high-power field and no bacteria. Routine urine culture shows no growth after 48 hours. A pregnancy test is negative. Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Darkfield microscopy of urine",
+     "why": "Used for spirochetes in syphilitic lesions; not a test for urethritis."
+    },
+    {
+     "letter": "B",
+     "text": "Nucleic acid amplification testing of a vaginal swab or first-catch urine",
+     "why": "Correct: sterile pyuria in a sexually active patient suggests Chlamydia (and covers gonorrhea)."
+    },
+    {
+     "letter": "C",
+     "text": "No further testing because infection is excluded",
+     "why": "Pyuria with a negative routine culture does not exclude infection; Chlamydia does not grow on routine media."
+    },
+    {
+     "letter": "D",
+     "text": "Repeat routine urine culture with longer incubation",
+     "why": "An obligate intracellular organism will not grow on cell-free media however long it is incubated."
+    },
+    {
+     "letter": "E",
+     "text": "Urine culture on Thayer-Martin agar",
+     "why": "Selects for Neisseria only and is less sensitive than amplification testing; it would miss Chlamydia."
+    }
+   ],
+   "answer": "B",
+   "explanation": "White cells in the urine with no organisms on microscopy and no growth on routine culture is sterile pyuria. In a young sexually active patient the leading cause is Chlamydia trachomatis, an obligate intracellular bacterium with minimal peptidoglycan that neither stains nor grows on standard media. Nucleic acid amplification testing is the diagnostic test of choice.",
+   "fact_check": "Passed (second-pass review 2026-11-29)",
+   "concept": "Chlamydia trachomatis urethritis/epididymitis",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  }
+ ]
+}
