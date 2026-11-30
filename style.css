@@ -193,3 +193,31 @@ svg.trend text{font-size:11px;fill:var(--mute);font-family:inherit}
   .list>li{grid-template-columns:minmax(0,1fr)}
   .list .m{text-align:left;white-space:normal}
 }
+
+/* practice builder */
+.builder .sec{padding-bottom:22px}
+.builder .sec>.cap{margin-bottom:10px}
+.chks{display:flex;flex-direction:column;gap:2px}
+.chks.row{flex-direction:row;flex-wrap:wrap;gap:6px 28px}
+.chks.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px}
+.chk{display:flex;align-items:center;gap:9px;padding:4px 0;cursor:pointer;min-width:0}
+.chk input{accent-color:var(--ink);width:16px;height:16px;margin:0;flex:none}
+.chk i{font-style:normal;font-size:13px;color:var(--mute);border:1px solid var(--edge);border-radius:999px;padding:0 8px;line-height:20px;background:#fff}
+.chk.off{color:var(--mute);cursor:default}
+.sysrow{border-top:1px solid var(--line);padding:3px 0}
+.sysrow:first-child{border-top:none}
+.sysrow>.chk>span{flex:0 1 auto}
+.exp{margin-left:auto;background:none;border:1px solid transparent;border-radius:6px;width:28px;height:26px;line-height:1;color:var(--mute);font-size:16px}
+.exp:hover{border-color:var(--edge);color:var(--ink)}
+.sub{padding:0 0 6px 25px;font-size:13px}
+.sub .chk{padding:2px 0}
+.sechead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.sechead input{margin-left:auto;width:200px}
+.link{background:none;border:none;padding:0;font-size:13px;color:var(--mute);text-decoration:underline;text-decoration-color:var(--edge);text-underline-offset:3px}
+.link:hover{color:var(--ink);text-decoration-color:var(--ink)}
+input[type=number]{background:#fff;border:1px solid var(--edge);border-radius:8px;padding:7px 10px;width:84px}
+.qhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.review{margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+.rv{padding:10px 0;border-top:1px solid var(--line)}
+.rv:first-of-type{border-top:none}
+@media (max-width:900px){.chks.two{grid-template-columns:minmax(0,1fr)}.sechead input{margin-left:0;width:100%}}

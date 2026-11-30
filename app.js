@@ -140,6 +140,7 @@
 
   /* ---------- views ---------- */
   let gameDeck = null;
+  const PRACTICE_STATE = { mode: 'tutor', status: { unused: true, incorrect: true, correct: false }, disc: new Set(), sys: new Set(), con: new Set(), open: new Set(), q: '', n: null, nAuto: true };
   const V = {};
 
   V.today = () => {
@@ -248,40 +249,101 @@
     const el = h('div');
     el.innerHTML = phead('Practice', `${plural(PQ.length, 'original question')} written from your misses`);
     if (!PQ.length) { el.append(sec('', '', '<p class="empty">No practice questions yet. They are written on each refresh from missed and lucky questions.</p>')); return el; }
-    const st = { sys: 'all', con: 'all', i: 0, answers: [], qs: PQ.slice() };
-    const bar = h('div', { className: 'bar' }), body = h('div', { className: 'quiz' });
-    const sysKeys = [...new Set(PQ.map(q => q.system_key))];
-    const filt = () => PQ.filter(q => (st.sys === 'all' || q.system_key === st.sys) && (st.con === 'all' || (q.concept_ids || []).includes(st.con)));
-    const reset = () => { st.qs = filt(); st.i = 0; st.answers = []; draw(); };
-    const drawBar = () => {
-      bar.innerHTML = `<span class="cap">System</span><div class="pills">${[['all', 'All']].concat(sysKeys.map(k => [k, (PQ.find(q => q.system_key === k) || {}).system_short || k])).map(([k, n]) => `<button class="pill${st.sys === k ? ' on' : ''}" data-s="${esc(k)}">${esc(n)}</button>`).join('')}</div><span class="cap">Concept</span><select id="pCon"><option value="all">All concepts</option>${PQ.filter(q => st.sys === 'all' || q.system_key === st.sys).map(q => `<option value="${esc((q.concept_ids || [])[0])}"${st.con === (q.concept_ids || [])[0] ? ' selected' : ''}>${esc(q.concept)}</option>`).join('')}</select>`;
-      bar.querySelectorAll('[data-s]').forEach(b => b.onclick = () => { st.sys = b.dataset.s; st.con = 'all'; drawBar(); reset(); });
-      $('#pCon', bar).onchange = e => { st.con = e.target.value; reset(); };
-    };
-    const draw = () => {
-      const qs = st.qs;
-      if (!qs.length) { body.innerHTML = '<p class="empty">No questions match this filter.</p>'; return; }
-      if (st.i >= qs.length) {
-        const right = st.answers.filter(a => a.ok).length;
+    /* per-browser history: { P0001: { last: 'ok' | 'no', n: 2 } } */
+    let hist = {}; try { hist = JSON.parse(LS.get('practice') || '{}') || {}; } catch (e) { hist = {}; }
+    const saveHist = () => LS.set('practice', JSON.stringify(hist));
+    const statusOf = q => !hist[q.id] ? 'unused' : hist[q.id].last === 'ok' ? 'correct' : 'incorrect';
+    const conOf = q => (q.concept_ids || [])[0] || q.concept;
+    const discOf = q => q.discipline || 'Other';
+    const st = PRACTICE_STATE;
+    const body = h('div');
+    const inStatus = q => st.status[statusOf(q)];
+    const inSubject = q => !st.disc.size || st.disc.has(discOf(q));
+    const inSystem = q => (!st.sys.size && !st.con.size) || st.sys.has(q.system_key) || st.con.has(conOf(q));
+    const pool = () => PQ.filter(q => inStatus(q) && inSubject(q) && inSystem(q));
+    const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const chk = (attr, val, label, n, on, extra = '') => `<label class="chk${n ? '' : ' off'}"><input type="checkbox" ${attr}="${esc(val)}"${on ? ' checked' : ''}${n || on ? '' : ' disabled'}><span>${esc(label)}</span><i>${n}</i>${extra}</label>`;
+
+    function builder() {
+      const base = PQ.filter(inStatus);                       // counts follow the status filter, like a question bank
+      const cnt = { unused: 0, incorrect: 0, correct: 0 }; PQ.forEach(q => cnt[statusOf(q)]++);
+      const discs = [...new Set(PQ.map(discOf))].sort();
+      const sysList = [...new Set(PQ.map(q => q.system_key))].map(k => ({ k, name: (PQ.find(q => q.system_key === k) || {}).system || k })).sort((a, b) => a.name.localeCompare(b.name));
+      const needle = st.q.trim().toLowerCase();
+      const p = pool(), max = p.length;
+      if (st.n == null || st.n > max || st.nAuto) { st.n = Math.min(max, 20); st.nAuto = true; }
+      const sysHtml = sysList.map(s => {
+        const qs = base.filter(q => q.system_key === s.k);
+        const cons = [...new Map(PQ.filter(q => q.system_key === s.k).map(q => [conOf(q), q.concept])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
+        const open = st.open.has(s.k) || (needle && cons.some(([, n]) => n.toLowerCase().includes(needle)));
+        const sub = open ? `<div class="sub">${cons.filter(([, n]) => !needle || n.toLowerCase().includes(needle)).map(([id, n]) => chk('data-con', id, n, base.filter(q => conOf(q) === id).length, st.con.has(id) || st.sys.has(s.k))).join('') || '<span class="empty">No topic matches.</span>'}</div>` : '';
+        if (needle && !open && !st.sys.has(s.k)) return '';
+        return `<div class="sysrow">${chk('data-sys', s.k, s.name, qs.length, st.sys.has(s.k), `<button type="button" class="exp" data-open="${esc(s.k)}" aria-label="${open ? 'Collapse' : 'Expand'} topics in ${esc(s.name)}">${open ? '−' : '+'}</button>`)}${sub}</div>`;
+      }).join('') || '<p class="empty">No topic matches.</p>';
+      body.className = 'builder';
+      body.innerHTML = `
+        <section class="sec"><span class="cap">Test mode</span>
+          <div class="pills">${[['tutor', 'Tutor', 'explanation after each question'], ['test', 'Test', 'explanations at the end']].map(([k, n, d]) => `<button class="pill${st.mode === k ? ' on' : ''}" data-mode="${k}" title="${d}">${n}</button>`).join('')}<span class="small mute">${st.mode === 'tutor' ? 'Explanation and why-wrong lines after each answer.' : 'No feedback until the results screen.'}</span></div></section>
+        <section class="sec"><span class="cap">Question mode · ${PQ.length} total</span>
+          <div class="chks row">${[['unused', 'Unused'], ['incorrect', 'Incorrect'], ['correct', 'Correct']].map(([k, n]) => chk('data-status', k, n, cnt[k], st.status[k])).join('')}</div>
+          <p class="small mute" style="margin-top:8px">Status is remembered in this browser only. <button type="button" class="link" id="pReset">Reset history</button></p></section>
+        <div class="cols">
+          <section class="sec"><span class="cap">Subjects</span><div class="chks two">${discs.map(d => chk('data-disc', d, d, base.filter(q => discOf(q) === d).length, st.disc.has(d))).join('')}</div>
+            <p class="small mute" style="margin-top:8px">Nothing ticked means all subjects.</p></section>
+          <section class="sec"><div class="sechead"><span class="cap">Systems and topics</span><input type="search" id="pQ" placeholder="Topic search" value="${esc(st.q)}" aria-label="Search topics"><button type="button" class="link" id="pExp">${st.open.size ? 'Collapse all' : 'Expand all'}</button></div>
+            <div class="chks">${sysHtml}</div><p class="small mute" style="margin-top:8px">Nothing ticked means all systems. Use + to pick single topics.</p></section>
+        </div>
+        <section class="sec"><span class="cap">No. of questions</span>
+          <div class="bar" style="margin:4px 0 0"><input type="number" id="pN" min="1" max="${max}" value="${max ? st.n : 0}" ${max ? '' : 'disabled'} aria-label="Number of questions"><span class="small mute">of ${max} matching</span>
+          <button class="btn primary" id="pGo" ${max ? '' : 'disabled'}>Generate test</button>${max ? '' : '<span class="small mute">No questions match. Loosen the filters or tick another question mode.</span>'}</div></section>`;
+      const on = (sel, ev, fn) => body.querySelectorAll(sel).forEach(x => x.addEventListener(ev, e => fn(x, e)));
+      const tog = (set, v, yes) => yes ? set.add(v) : set.delete(v);
+      on('[data-mode]', 'click', x => { st.mode = x.dataset.mode; builder(); });
+      on('[data-status]', 'change', x => { st.status[x.dataset.status] = x.checked; st.nAuto = true; builder(); });
+      on('[data-disc]', 'change', x => { tog(st.disc, x.dataset.disc, x.checked); st.nAuto = true; builder(); });
+      on('[data-sys]', 'change', x => { tog(st.sys, x.dataset.sys, x.checked); PQ.filter(q => q.system_key === x.dataset.sys).forEach(q => st.con.delete(conOf(q))); st.nAuto = true; builder(); });
+      on('[data-con]', 'change', x => { const id = x.dataset.con, q = PQ.find(q => conOf(q) === id);
+        if (q && st.sys.has(q.system_key)) { st.sys.delete(q.system_key); PQ.filter(o => o.system_key === q.system_key && conOf(o) !== id).forEach(o => st.con.add(conOf(o))); }
+        tog(st.con, id, x.checked); st.nAuto = true; builder(); });
+      on('[data-open]', 'click', (x, e) => { e.preventDefault(); const k = x.dataset.open; tog(st.open, k, !st.open.has(k)); builder(); });
+      $('#pExp', body).onclick = () => { if (st.open.size) st.open.clear(); else sysList.forEach(s => st.open.add(s.k)); builder(); };
+      const qi = $('#pQ', body); qi.oninput = () => { st.q = qi.value; builder(); const n = $('#pQ', body); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
+      const ni = $('#pN', body); ni.oninput = () => { st.nAuto = false; st.n = Math.max(1, Math.min(max, parseInt(ni.value, 10) || 1)); };
+      $('#pReset', body).onclick = () => { hist = {}; saveHist(); builder(); };
+      $('#pGo', body).onclick = () => run(shuffle(pool().slice()).slice(0, Math.max(1, Math.min(max, st.n || max))));
+    }
+
+    function run(qs) {
+      let i = 0; const answers = [];
+      const record = (q, pick) => { const ok = pick === q.answer; answers.push({ q, id: q.id, concept: q.concept, pick, answer: q.answer, ok }); hist[q.id] = { last: ok ? 'ok' : 'no', n: ((hist[q.id] || {}).n || 0) + 1 }; saveHist(); return ok; };
+      const results = () => {
+        const right = answers.filter(a => a.ok).length;
         body.className = 'results';
-        body.innerHTML = `<span class="cap">Practice results · ${esc(todayISO)}</span><h2 style="margin:2px 0 10px">${right} of ${qs.length} correct</h2><div class="tw"><table class="t"><thead><tr><th>Practice_ID</th><th>Concept</th><th>My answer</th><th>Correct answer</th><th class="num">Result</th></tr></thead><tbody>${st.answers.map(a => `<tr><td>${esc(a.id)}</td><td>${esc(a.concept)}</td><td>${esc(a.pick)}</td><td>${esc(a.answer)}</td><td class="num ${a.ok ? 'ok' : 'no'}">${a.ok ? 'Correct' : 'Incorrect'}</td></tr>`).join('')}</tbody></table></div><p class="small mute" style="margin:10px 0 14px">Screenshot this table into the Practice Results folder.</p><button class="btn" id="pAgain">Start again</button>`;
-        $('#pAgain', body).onclick = reset; return;
-      }
-      body.className = 'quiz';
-      const q = qs[st.i];
-      body.innerHTML = `<span class="cap">Question ${st.i + 1} of ${qs.length} · ${esc(q.id)} · ${esc(q.system_short || '')}</span><p class="stem">${esc(q.stem)}</p><div class="opts">${(q.choices || []).map(c => `<button class="opt" data-l="${esc(c.letter)}"><b>${esc(c.letter)}.</b><span>${esc(c.text)}</span></button>`).join('')}</div><div id="pAfter"></div>`;
-      body.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-        const pick = b.dataset.l, ok = pick === q.answer;
-        st.answers.push({ id: q.id, concept: q.concept, pick, answer: q.answer, ok });
-        body.querySelectorAll('.opt').forEach(x => { x.disabled = true; const c = (q.choices || []).find(c => c.letter === x.dataset.l) || {};
-          if (x.dataset.l === q.answer) x.classList.add('right'); else if (x.dataset.l === pick) x.classList.add('wrong');
-          x.insertAdjacentHTML('beforeend', `<span class="why">${esc(c.why || '')}</span>`); });
-        $('#pAfter', body).innerHTML = `<p style="margin-bottom:8px"><b class="${ok ? 'good' : 'bad'}">${ok ? 'Correct' : 'Incorrect'}.</b> Answer: ${esc(q.answer)}. <span class="mute small">Concept: ${esc(q.concept)}</span></p><p class="explain">${esc(q.explanation)}</p><button class="btn primary" id="pNext">${st.i + 1 < qs.length ? 'Next question' : 'See results'}</button>`;
-        $('#pNext', body).onclick = () => { st.i++; draw(); window.scrollTo({ top: 0 }); };
-      });
-    };
-    drawBar(); draw();
-    el.append(sec('', '', [bar, body]));
+        body.innerHTML = `<span class="cap">Practice results · ${esc(todayISO)} · ${st.mode === 'tutor' ? 'Tutor' : 'Test'} mode</span><h2 style="margin:2px 0 10px">${right} of ${answers.length} correct</h2><div class="tw"><table class="t"><thead><tr><th>Practice_ID</th><th>Concept</th><th>My answer</th><th>Correct answer</th><th class="num">Result</th></tr></thead><tbody>${answers.map(a => `<tr><td>${esc(a.id)}</td><td>${esc(a.concept)}</td><td>${esc(a.pick)}</td><td>${esc(a.answer)}</td><td class="num ${a.ok ? 'ok' : 'no'}">${a.ok ? 'Correct' : 'Incorrect'}</td></tr>`).join('')}</tbody></table></div><p class="small mute" style="margin:10px 0 14px">Screenshot this table into the Practice Results folder.</p><div class="bar"><button class="btn primary" id="pNew">New test</button>${answers.some(a => !a.ok) ? '<button class="btn" id="pRedo">Redo the ones I missed</button>' : ''}</div>
+          <div class="review"><span class="cap">Review</span>${answers.map(a => { const c = (a.q.choices || []).find(c => c.letter === a.pick) || {}; return `<div class="rv"><p><b>${esc(a.id)} · ${esc(a.concept)}</b> <span class="${a.ok ? 'good' : 'bad'}">${a.ok ? 'Correct' : 'Incorrect'}</span></p>${a.ok ? '' : `<p class="small mute">You chose ${esc(a.pick)}: ${esc(c.why || '')}</p>`}<p class="small">${esc(a.q.explanation || '')}</p></div>`; }).join('')}</div>`;
+        $('#pNew', body).onclick = builder;
+        const r = $('#pRedo', body); if (r) r.onclick = () => run(answers.filter(a => !a.ok).map(a => a.q));
+      };
+      const draw = () => {
+        if (i >= qs.length) return results();
+        body.className = 'quiz';
+        const q = qs[i];
+        body.innerHTML = `<div class="qhead"><span class="cap">Question ${i + 1} of ${qs.length} · ${esc(q.id)} · ${esc(q.system_short || '')}</span><button type="button" class="link" id="pEnd">End test</button></div><p class="stem">${esc(q.stem)}</p><div class="opts">${(q.choices || []).map(c => `<button class="opt" data-l="${esc(c.letter)}"><b>${esc(c.letter)}.</b><span>${esc(c.text)}</span></button>`).join('')}</div><div id="pAfter"></div>`;
+        $('#pEnd', body).onclick = () => answers.length ? results() : builder();
+        body.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+          const pick = b.dataset.l, ok = record(q, pick);
+          if (st.mode === 'test') { i++; draw(); window.scrollTo({ top: 0 }); return; }
+          body.querySelectorAll('.opt').forEach(x => { x.disabled = true; const c = (q.choices || []).find(c => c.letter === x.dataset.l) || {};
+            if (x.dataset.l === q.answer) x.classList.add('right'); else if (x.dataset.l === pick) x.classList.add('wrong');
+            x.insertAdjacentHTML('beforeend', `<span class="why">${esc(c.why || '')}</span>`); });
+          $('#pAfter', body).innerHTML = `<p style="margin-bottom:8px"><b class="${ok ? 'good' : 'bad'}">${ok ? 'Correct' : 'Incorrect'}.</b> Answer: ${esc(q.answer)}. <span class="mute small">Concept: ${esc(q.concept)}</span></p><p class="explain">${esc(q.explanation)}</p><button class="btn primary" id="pNext">${i + 1 < qs.length ? 'Next question' : 'See results'}</button>`;
+          $('#pNext', body).onclick = () => { i++; draw(); window.scrollTo({ top: 0 }); };
+        });
+      };
+      draw(); window.scrollTo({ top: 0 });
+    }
+    builder();
+    el.append(body);
     return el;
   };
 

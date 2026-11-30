@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:53:14",
+ "generated_at": "2026-11-30T01:00:41",
  "questions": [
   {
    "id": "P0001",
@@ -42,6 +42,7 @@
    "explanation": "This is schizoaffective disorder, depressive type. The diagnosis rests on timing: a major mood episode concurrent with psychotic symptoms, mood episodes present for the majority of the illness, and at least 2 weeks of delusions or hallucinations with no mood episode. If psychosis appeared only while she was depressed it would be major depression with psychotic features.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "Schizoaffective disorder",
+   "discipline": "Psychiatry",
    "system": "Behavioral Health & Nervous Systems/Special Senses",
    "system_key": "neuro",
    "system_short": "Behavioral & Neuro"
@@ -87,6 +88,7 @@
    "explanation": "Absent CD18 defines leukocyte adhesion deficiency type 1. Without beta-2 integrins, neutrophils cannot bind ICAM-1 on endothelium, so tight adhesion and the transmigration that follows fail. Neutrophils accumulate in the blood (marked leukocytosis) while tissues show infection without pus and the cord separates late.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "Leukocyte adhesion deficiency type 1",
+   "discipline": "Immunology",
    "system": "Blood & Lymphoreticular/Immune Systems",
    "system_key": "blood",
    "system_short": "Blood & Immune"
@@ -132,6 +134,7 @@
    "explanation": "Integrins are transmembrane heterodimers. Their extracellular domains bind matrix proteins such as fibronectin, collagen and laminin, and their cytoplasmic tails connect through adaptor proteins to the actin cytoskeleton. Blocking the extracellular ligand site therefore disrupts attachment to fibronectin while leaving intracellular structures untouched.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "Integrin-mediated adhesion to ECM (fibronectin, collagen, laminin)",
+   "discipline": "Histology/Cell biology",
    "system": "Multisystem Processes & Disorders",
    "system_key": "multi",
    "system_short": "Multisystem"
@@ -177,6 +180,7 @@
    "explanation": "The right gonadal vein empties straight into the inferior vena cava, whereas the left empties into the left renal vein. An isolated right-sided varicocele that persists when supine therefore points to obstruction of the IVC, for example by tumor thrombus from a renal cell carcinoma or a retroperitoneal mass.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "Right gonadal vein drains to IVC",
+   "discipline": "Anatomy",
    "system": "Reproductive & Endocrine Systems",
    "system_key": "repro",
    "system_short": "Repro & Endo"
@@ -222,6 +226,7 @@
    "explanation": "HIV protease cleaves the Gag and Gag-Pol polyproteins into p24 capsid, other structural proteins and the viral enzymes. Protease inhibitors (-navir) block this, so virions bud but stay immature. The envelope is unaffected because gp160 is cleaved into gp120 and gp41 by a host protease.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "HIV protease inhibitors",
+   "discipline": "Pharmacology",
    "system": "Blood & Lymphoreticular/Immune Systems",
    "system_key": "blood",
    "system_short": "Blood & Immune"
@@ -267,6 +272,7 @@
    "explanation": "The blood-testis barrier is made of tight junctions between neighboring Sertoli cells. It splits the seminiferous epithelium into a basal compartment (spermatogonia) and an adluminal compartment (meiotic and postmeiotic cells), keeping the latter away from blood-borne substances and the immune system. Breaching it can lead to antisperm antibodies.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "Sertoli cells and the blood-testis barrier",
+   "discipline": "Histology/Cell biology",
    "system": "Reproductive & Endocrine Systems",
    "system_key": "repro",
    "system_short": "Repro & Endo"
@@ -312,6 +318,7 @@
    "explanation": "White cells in the urine with no organisms on microscopy and no growth on routine culture is sterile pyuria. In a young sexually active patient the leading cause is Chlamydia trachomatis, an obligate intracellular bacterium with minimal peptidoglycan that neither stains nor grows on standard media. Nucleic acid amplification testing is the diagnostic test of choice.",
    "fact_check": "Passed (second-pass review 2026-11-29)",
    "concept": "Chlamydia trachomatis urethritis/epididymitis",
+   "discipline": "Microbiology",
    "system": "Reproductive & Endocrine Systems",
    "system_key": "repro",
    "system_short": "Repro & Endo"
