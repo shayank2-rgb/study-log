@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:33:46",
+ "generated_at": "2026-12-23T23:26:36",
  "systems": {
   "neuro": {
    "n": "Behavioral & Neuro",
@@ -3772,7 +3772,7 @@
     "traps"
    ],
    "src": "pick",
-   "ref": "1112-14"
+   "ref": "1112-15"
   },
   {
    "id": "G0173",
@@ -3794,7 +3794,7 @@
     "traps"
    ],
    "src": "pick",
-   "ref": "7649-14"
+   "ref": "7649-15"
   },
   {
    "id": "G0174",
@@ -3816,7 +3816,7 @@
     "traps"
    ],
    "src": "pick",
-   "ref": "307-14"
+   "ref": "307-15"
   },
   {
    "id": "G0175",
@@ -3838,7 +3838,7 @@
     "traps"
    ],
    "src": "pick",
-   "ref": "10583-14"
+   "ref": "10583-15"
   },
   {
    "id": "G0176",
@@ -3902,6 +3902,1506 @@
    ],
    "src": "core",
    "ref": "C0167"
+  },
+  {
+   "id": "G0179",
+   "q": [
+    "Microcytic anemia with LOW ferritin and HIGH transferrin",
+    "Iron deficiency anemia",
+    [
+     "Anemia of chronic disease",
+     "Beta-thalassemia trait",
+     "Sideroblastic anemia"
+    ],
+    "Empty stores make the liver produce more transferrin.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0105",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0105"
+  },
+  {
+   "id": "G0180",
+   "q": [
+    "Anemia with HIGH ferritin and LOW transferrin in a patient with chronic inflammation",
+    "Anemia of chronic disease",
+    [
+     "Iron deficiency anemia",
+     "Folate deficiency",
+     "Beta-thalassemia trait"
+    ],
+    "Hepcidin traps iron in macrophages.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0177",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0105"
+  },
+  {
+   "id": "G0181",
+   "q": [
+    "Marked microcytosis with normal ferritin and normal transferrin",
+    "Thalassemia",
+    [
+     "Iron deficiency anemia",
+     "Vitamin B12 deficiency",
+     "Aplastic anemia"
+    ],
+    "Globin chain defect; iron stores are not low.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0176",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0106"
+  },
+  {
+   "id": "G0182",
+   "q": [
+    "Which deficiency can cause anemia within 6 months of giving up meat in a menstruating teenager",
+    "Iron",
+    [
+     "Vitamin B12",
+     "Vitamin E",
+     "Vitamin K"
+    ],
+    "Liver B12 stores last for years.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0105",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0107"
+  },
+  {
+   "id": "G0183",
+   "q": [
+    "Vitamin given with isoniazid to prevent peripheral neuropathy",
+    "Pyridoxine (B6)",
+    [
+     "Cobalamin (B12)",
+     "Thiamine (B1)",
+     "Niacin (B3)"
+    ],
+    "Isoniazid interferes with B6 metabolism.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0106",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0108"
+  },
+  {
+   "id": "G0184",
+   "q": [
+    "Antacid that can cause hypercalcemia, metabolic alkalosis and kidney injury",
+    "Calcium carbonate",
+    [
+     "Magnesium hydroxide",
+     "Aluminum hydroxide",
+     "Magnesium trisilicate"
+    ],
+    "Milk-alkali syndrome.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0183",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0109"
+  },
+  {
+   "id": "G0185",
+   "q": [
+    "Antacid that causes osmotic diarrhea",
+    "Magnesium hydroxide",
+    [
+     "Aluminum hydroxide",
+     "Calcium carbonate",
+     "Sucralfate"
+    ],
+    "Paired with aluminum, which constipates.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0179",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0109"
+  },
+  {
+   "id": "G0186",
+   "q": [
+    "Antacid whose most common side effect is constipation and which can lower phosphate",
+    "Aluminum hydroxide",
+    [
+     "Magnesium hydroxide",
+     "Sodium bicarbonate",
+     "Magnesium trisilicate"
+    ],
+    "Aluminum binds phosphate in the gut.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0179",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0110"
+  },
+  {
+   "id": "G0187",
+   "q": [
+    "Patients at highest risk of bone and brain toxicity from aluminum antacids",
+    "Those with chronic kidney disease",
+    [
+     "Those with asthma",
+     "Those with gallstones",
+     "Those with hypothyroidism"
+    ],
+    "Aluminum is cleared by the kidney.",
+    0
+   ],
+   "system": "multi",
+   "concept_id": "C0180",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0110"
+  },
+  {
+   "id": "G0188",
+   "q": [
+    "Gastric biopsy turns a urea and phenol red solution pink: product responsible",
+    "Ammonia",
+    [
+     "Lactic acid",
+     "Hydrochloric acid",
+     "Carbon monoxide"
+    ],
+    "H pylori urease splits urea; ammonia raises the pH.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0184",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0111"
+  },
+  {
+   "id": "G0189",
+   "q": [
+    "Protective molecules lost when an NSAID causes a gastric ulcer",
+    "Prostaglandins",
+    [
+     "Leukotrienes",
+     "Histamine",
+     "Gastrin"
+    ],
+    "COX inhibition lowers mucus and bicarbonate.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0097",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0112"
+  },
+  {
+   "id": "G0190",
+   "q": [
+    "Antiemetic class linked to QT prolongation, used for acute chemotherapy-induced vomiting",
+    "5-HT3 antagonists (ondansetron)",
+    [
+     "NK1 antagonists (aprepitant)",
+     "H1 antagonists (meclizine)",
+     "Muscarinic antagonists (scopolamine)"
+    ],
+    "Serotonin receptor blockers on vagal afferents and the brainstem.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0187",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0113"
+  },
+  {
+   "id": "G0191",
+   "q": [
+    "Antiemetic most likely to cause torticollis or oculogyric crisis",
+    "Metoclopramide",
+    [
+     "Ondansetron",
+     "Aprepitant",
+     "Scopolamine"
+    ],
+    "D2 blockade in the basal ganglia.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0185",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0113"
+  },
+  {
+   "id": "G0192",
+   "q": [
+    "Why diphenhydramine is given with metoclopramide for migraine",
+    "Its anticholinergic action prevents acute dystonia",
+    [
+     "It prevents rebound headache",
+     "It shortens the QT interval",
+     "It speeds gastric emptying"
+    ],
+    "D2 blockade leaves relative cholinergic excess.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0185",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0114"
+  },
+  {
+   "id": "G0193",
+   "q": [
+    "Daily headache in a patient who takes triptans or analgesics most days of the month",
+    "Medication-overuse headache",
+    [
+     "Cluster headache",
+     "Acute dystonic reaction",
+     "Trigeminal neuralgia"
+    ],
+    "Improves after the overused drug is stopped.",
+    0
+   ],
+   "system": "neuro",
+   "concept_id": "C0189",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0114"
+  },
+  {
+   "id": "G0194",
+   "q": [
+    "Submucosal glands that secrete alkaline mucus",
+    "Brunner glands",
+    [
+     "Oxyntic glands",
+     "Pyloric glands",
+     "Crypts of Lieberkuhn"
+    ],
+    "Unique to the duodenum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0190",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0115"
+  },
+  {
+   "id": "G0195",
+   "q": [
+    "Histologic feature that marks the ileum",
+    "Peyer patches",
+    [
+     "Brunner glands",
+     "Oxyntic glands",
+     "Gastric pits"
+    ],
+    "Lymphoid aggregates in the lamina propria and submucosa.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0191",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0116"
+  },
+  {
+   "id": "G0196",
+   "q": [
+    "Gut segment identified by glands in its submucosa",
+    "Duodenum",
+    [
+     "Jejunum",
+     "Ileum",
+     "Transverse colon"
+    ],
+    "Brunner glands neutralize gastric acid.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0190",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0116"
+  },
+  {
+   "id": "G0197",
+   "q": [
+    "Giant gastric folds with LOW acid, protein loss and excess TGF-alpha",
+    "Menetrier disease",
+    [
+     "Zollinger-Ellison syndrome",
+     "Autoimmune gastritis",
+     "Gastroparesis"
+    ],
+    "Mucous cells multiply while parietal cells atrophy.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0194",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0117"
+  },
+  {
+   "id": "G0198",
+   "q": [
+    "D-cell product that suppresses gastrin and gastric acid",
+    "Somatostatin",
+    [
+     "Ghrelin",
+     "Motilin",
+     "Histamine"
+    ],
+    "Also inhibits insulin and glucagon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0193",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0118"
+  },
+  {
+   "id": "G0199",
+   "q": [
+    "Parent vessel of the inferior pancreaticoduodenal artery",
+    "Superior mesenteric artery",
+    [
+     "Gastroduodenal artery",
+     "Splenic artery",
+     "Inferior mesenteric artery"
+    ],
+    "The superior pancreaticoduodenal comes from the gastroduodenal artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0071",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0119"
+  },
+  {
+   "id": "G0200",
+   "q": [
+    "Duodenal ulcer wall more likely to perforate and release free air",
+    "Anterior",
+    [
+     "Posterior",
+     "Medial",
+     "Inferior"
+    ],
+    "Posterior ulcers bleed from the gastroduodenal artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0195",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0120"
+  },
+  {
+   "id": "G0201",
+   "q": [
+    "Fever, right upper quadrant pain, inspiratory arrest on palpation, no free air",
+    "Acute cholecystitis",
+    [
+     "Perforated viscus",
+     "Acute pancreatitis",
+     "Nephrolithiasis"
+    ],
+    "Murphy sign.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0197",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0121"
+  },
+  {
+   "id": "G0202",
+   "q": [
+    "Vomiting and distension with dilated bowel loops and air-fluid levels",
+    "Small bowel obstruction",
+    [
+     "Perforated viscus",
+     "Acute cholecystitis",
+     "Acute pancreatitis"
+    ],
+    "The air is inside the bowel, not under the diaphragm.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0200",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0122"
+  },
+  {
+   "id": "G0203",
+   "q": [
+    "Epigastric pain boring to the back, eased by leaning forward",
+    "Acute pancreatitis",
+    [
+     "Nephrolithiasis",
+     "Acute appendicitis",
+     "Small bowel obstruction"
+    ],
+    "Lipase is high; plain films are often normal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0198",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0123"
+  },
+  {
+   "id": "G0204",
+   "q": [
+    "Heartburn that returns worse after stopping 3 months of a PPI: mechanism",
+    "Gastrin-driven parietal cell hypertrophy",
+    [
+     "Loss of parietal cells",
+     "Vagal denervation",
+     "Excess prostaglandin production"
+    ],
+    "Tapering the PPI helps.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0182",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0124"
+  },
+  {
+   "id": "G0205",
+   "q": [
+    "Effect of chronic PPI therapy on serum gastrin",
+    "Increases",
+    [
+     "Decreases",
+     "No change",
+     "Falls to zero"
+    ],
+    "Less acid removes the brake on G cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0182",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0125"
+  },
+  {
+   "id": "G0206",
+   "q": [
+    "Activated from its precursor by gastric acid",
+    "Pepsin",
+    [
+     "Trypsin",
+     "Elastase",
+     "Carboxypeptidase"
+    ],
+    "Chief cells release pepsinogen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0112",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0126"
+  },
+  {
+   "id": "G0207",
+   "q": [
+    "Duodenal brush border enzyme that converts trypsinogen to trypsin",
+    "Enteropeptidase",
+    [
+     "Lactase",
+     "Pepsin",
+     "Colipase"
+    ],
+    "Also called enterokinase.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0201",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0126"
+  },
+  {
+   "id": "G0208",
+   "q": [
+    "Infant with diarrhea, poor growth and edema from failure to activate pancreatic proteases",
+    "Enteropeptidase deficiency",
+    [
+     "Lactase deficiency",
+     "Pancreatic amylase deficiency",
+     "Intrinsic factor deficiency"
+    ],
+    "Low protein causes the edema.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0201",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0127"
+  },
+  {
+   "id": "G0209",
+   "q": [
+    "Pancreatic enzyme secreted in already active form that digests starch",
+    "Amylase",
+    [
+     "Trypsin",
+     "Chymotrypsin",
+     "Elastase"
+    ],
+    "Lipase is also secreted active.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0203",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0128"
+  },
+  {
+   "id": "G0210",
+   "q": [
+    "Zymogen whose early activation inside acinar cells starts acute pancreatitis",
+    "Trypsinogen",
+    [
+     "Chymotrypsinogen",
+     "Proelastase",
+     "Prophospholipase A2"
+    ],
+    "Trypsin then activates the rest.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0201",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0129"
+  },
+  {
+   "id": "G0211",
+   "q": [
+    "Enzyme responsible for chalky calcium soap deposits in acute pancreatitis",
+    "Lipase",
+    [
+     "Amylase",
+     "Elastase",
+     "Trypsin"
+    ],
+    "Released fatty acids bind calcium.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0206",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0130"
+  },
+  {
+   "id": "G0212",
+   "q": [
+    "Why oral glucose raises insulin more than the same IV load",
+    "Gut release of GLP-1 and GIP",
+    [
+     "Hepatic release of IGF-1",
+     "Gastric release of ghrelin",
+     "Duodenal release of secretin"
+    ],
+    "The incretin effect.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0207",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0131"
+  },
+  {
+   "id": "G0213",
+   "q": [
+    "Liver hormone made in response to growth hormone",
+    "Insulin-like growth factor-1",
+    [
+     "Glucagon-like peptide-1",
+     "Hepcidin",
+     "Leptin"
+    ],
+    "Mediates growth effects.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0208",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0131"
+  },
+  {
+   "id": "G0214",
+   "q": [
+    "Gut hormone that boosts insulin and slows gastric emptying",
+    "GLP-1",
+    [
+     "Secretin",
+     "Motilin",
+     "Gastrin"
+    ],
+    "Target of the -glutide drugs.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0207",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0132"
+  },
+  {
+   "id": "G0215",
+   "q": [
+    "Cofactor that methylmalonyl-CoA mutase needs",
+    "Vitamin B12",
+    [
+     "Folate",
+     "Vitamin B6",
+     "Biotin"
+    ],
+    "So methylmalonic acid builds up in B12 but not folate deficiency.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0209",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0133"
+  },
+  {
+   "id": "G0216",
+   "q": [
+    "First blood count change after B12 injections, peaking near 1 week",
+    "Rise in reticulocytes",
+    [
+     "Normal hemoglobin",
+     "Rise in methylmalonic acid",
+     "Fall in haptoglobin"
+    ],
+    "Hemoglobin takes up to about 8 weeks.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0211",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0134"
+  },
+  {
+   "id": "G0217",
+   "q": [
+    "Ataxia and lost vibration sense with hemolytic anemia, normal MCV and normal neutrophils",
+    "Vitamin E deficiency",
+    [
+     "Vitamin B12 deficiency",
+     "Folate deficiency",
+     "Thiamine deficiency"
+    ],
+    "Mimics Friedreich ataxia; look for fat malabsorption.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0213",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0135"
+  },
+  {
+   "id": "G0218",
+   "q": [
+    "What cholestasis removes that is needed to absorb vitamins A, D, E and K",
+    "Bile acid micelles",
+    [
+     "Pancreatic amylase",
+     "Intrinsic factor",
+     "Enteropeptidase"
+    ],
+    "Micelles carry fat-soluble vitamins to enterocytes.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0204",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0136"
+  },
+  {
+   "id": "G0219",
+   "q": [
+    "Gastrin response to IV secretin that identifies a gastrinoma",
+    "Gastrin rises",
+    [
+     "Gastrin falls",
+     "Gastrin is unchanged",
+     "Gastrin becomes undetectable"
+    ],
+    "Normal G cells are inhibited by secretin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0100",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0137"
+  },
+  {
+   "id": "G0220",
+   "q": [
+    "High LDH and indirect bilirubin with a LOW reticulocyte count and macrocytes",
+    "Ineffective hematopoiesis",
+    [
+     "Autoimmune hemolytic anemia",
+     "Hereditary spherocytosis",
+     "G6PD deficiency"
+    ],
+    "Megaloblastic precursors die in the marrow.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0214",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0138"
+  },
+  {
+   "id": "G0221",
+   "q": [
+    "Expected reticulocyte count in peripheral hemolysis with a healthy marrow",
+    "High",
+    [
+     "Low",
+     "Zero",
+     "Unchanged"
+    ],
+    "The marrow speeds up production.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0212",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0138"
+  },
+  {
+   "id": "G0222",
+   "q": [
+    "Pancytopenia with a fatty, hypocellular marrow",
+    "Aplastic anemia",
+    [
+     "Megaloblastic anemia",
+     "Iron deficiency anemia",
+     "Hereditary spherocytosis"
+    ],
+    "Megaloblastic marrow is hypercellular.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0079",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0139"
+  },
+  {
+   "id": "G0223",
+   "q": [
+    "Peritoneal fold a gastric band crosses at the lesser curvature",
+    "Lesser omentum",
+    [
+     "Greater omentum",
+     "Falciform ligament",
+     "Splenorenal ligament"
+    ],
+    "Specifically the hepatogastric ligament.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0215",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0140"
+  },
+  {
+   "id": "G0224",
+   "q": [
+    "Ligament cut to enter the lesser sac and reach the front of the pancreas",
+    "Gastrocolic ligament",
+    [
+     "Falciform ligament",
+     "Hepatoduodenal ligament",
+     "Splenorenal ligament"
+    ],
+    "Part of the greater omentum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0217",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0140"
+  },
+  {
+   "id": "G0225",
+   "q": [
+    "Ligament that contains the remnant of the fetal umbilical vein",
+    "Falciform ligament",
+    [
+     "Hepatogastric ligament",
+     "Gastrosplenic ligament",
+     "Splenorenal ligament"
+    ],
+    "The remnant is the round ligament.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0216",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0141"
+  },
+  {
+   "id": "G0226",
+   "q": [
+    "Ligament containing the splenic vessels and the tail of the pancreas",
+    "Splenorenal ligament",
+    [
+     "Gastrocolic ligament",
+     "Falciform ligament",
+     "Hepatogastric ligament"
+    ],
+    "At risk during splenectomy.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0218",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0142"
+  },
+  {
+   "id": "G0227",
+   "q": [
+    "Phase of acid secretion triggered by the sight and smell of food through the vagus",
+    "Cephalic phase",
+    [
+     "Gastric phase",
+     "Intestinal phase",
+     "Interdigestive phase"
+    ],
+    "It stimulates acid before food arrives.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0220",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0143"
+  },
+  {
+   "id": "G0228",
+   "q": [
+    "Rise in venous bicarbonate after a meal as parietal cells secrete acid",
+    "Alkaline tide",
+    [
+     "Receptive relaxation",
+     "Incretin effect",
+     "Milk-alkali syndrome"
+    ],
+    "Bicarbonate leaves the cell in exchange for chloride.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0222",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0144"
+  },
+  {
+   "id": "G0229",
+   "q": [
+    "Hormone whose blood level tracks total body fat",
+    "Leptin",
+    [
+     "Ghrelin",
+     "Cholecystokinin",
+     "Motilin"
+    ],
+    "Falls with fat loss; high in obesity with resistance.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0224",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0145"
+  },
+  {
+   "id": "G0230",
+   "q": [
+    "Stomach hormone that stimulates appetite during fasting",
+    "Ghrelin",
+    [
+     "Leptin",
+     "Peptide YY",
+     "GLP-1"
+    ],
+    "The other three promote satiety.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0225",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0146"
+  },
+  {
+   "id": "G0231",
+   "q": [
+    "Change in ghrelin after sleeve gastrectomy, unlike dieting",
+    "Decreases",
+    [
+     "Increases",
+     "No change",
+     "Doubles"
+    ],
+    "Ghrelin-producing stomach is removed.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0225",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0147"
+  },
+  {
+   "id": "G0232",
+   "q": [
+    "Stomach hormone that RISES with a protein meal and distension",
+    "Gastrin",
+    [
+     "Ghrelin",
+     "Leptin",
+     "Motilin"
+    ],
+    "Ghrelin peaks before meals and falls after them.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0074",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0148"
+  },
+  {
+   "id": "G0233",
+   "q": [
+    "Duodenal hormone that drives migrating motor complexes between meals; erythromycin mimics it",
+    "Motilin",
+    [
+     "Ghrelin",
+     "Secretin",
+     "Gastrin"
+    ],
+    "Also rises in fasting, but it is not from the stomach.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0077",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0149"
+  },
+  {
+   "id": "G0234",
+   "q": [
+    "Artery embolized for a rebleeding Mallory-Weiss tear",
+    "Left gastric artery",
+    [
+     "Splenic artery",
+     "Inferior thyroid artery",
+     "Superior mesenteric artery"
+    ],
+    "Supplies the distal esophagus.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0154",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0150"
+  },
+  {
+   "id": "G0235",
+   "q": [
+    "Arterial supply of the upper (cervical) esophagus",
+    "Inferior thyroid artery",
+    [
+     "Left gastric artery",
+     "Internal thoracic artery",
+     "Left inferior phrenic artery"
+    ],
+    "Middle third: thoracic aorta; lower third: left gastric.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0227",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0150"
+  },
+  {
+   "id": "G0236",
+   "q": [
+    "Growth factor neutralized by bevacizumab",
+    "VEGF",
+    [
+     "EGF",
+     "PDGF",
+     "TGF-beta"
+    ],
+    "Blocks tumor angiogenesis.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0234",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0152"
+  },
+  {
+   "id": "G0237",
+   "q": [
+    "Gene tested before giving cetuximab for metastatic colorectal cancer",
+    "KRAS",
+    [
+     "VEGF",
+     "BRCA1",
+     "RB1"
+    ],
+    "An activating mutation predicts no response.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0230",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0152"
+  },
+  {
+   "id": "G0238",
+   "q": [
+    "Tumor suppressor that degrades beta-catenin and is mutated in familial adenomatous polyposis",
+    "APC",
+    [
+     "KRAS",
+     "p53",
+     "SMAD4"
+    ],
+    "Usually the first hit in the adenoma-carcinoma sequence.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0231",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0153"
+  },
+  {
+   "id": "G0239",
+   "q": [
+    "Tumor suppressor typically lost late, at the adenoma-to-carcinoma step",
+    "p53",
+    [
+     "APC",
+     "KRAS",
+     "VEGF"
+    ],
+    "Classic order: APC, KRAS, p53.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0232",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0154"
+  },
+  {
+   "id": "G0240",
+   "q": [
+    "Ion that FALLS in pancreatic juice as secretin raises bicarbonate",
+    "Chloride",
+    [
+     "Sodium",
+     "Potassium",
+     "Hydrogen"
+    ],
+    "Chloride is exchanged for bicarbonate in the ducts.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0073",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0155"
+  },
+  {
+   "id": "G0241",
+   "q": [
+    "Antral cell type depleted by H pylori, leading to duodenal ulcer",
+    "D cells",
+    [
+     "G cells",
+     "Parietal cells",
+     "Chief cells"
+    ],
+    "Less somatostatin, more gastrin, more acid.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0114",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0156"
+  },
+  {
+   "id": "G0242",
+   "q": [
+    "Upright film: air under the right hemidiaphragm; fever, diffuse rebound and right shoulder pain",
+    "Perforated viscus",
+    [
+     "Acute cholecystitis",
+     "Acute pancreatitis",
+     "Small bowel obstruction"
+    ],
+    "Shoulder pain fits cholecystitis too; free air does not.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0195",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "14837-16"
+  },
+  {
+   "id": "G0243",
+   "q": [
+    "Main influence that turns gastric acid DOWN after a meal",
+    "Intestinal signals such as peptide YY",
+    [
+     "Cephalic phase",
+     "Gastrin release",
+     "Gastric distension"
+    ],
+    "The other three stimulate acid.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0219",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "126-16"
+  },
+  {
+   "id": "G0244",
+   "q": [
+    "Ghrelin / leptin / insulin after 10 weeks of dieting and weight loss",
+    "Up / down / down",
+    [
+     "Up / up / down",
+     "Down / up / up",
+     "Down / down / up"
+    ],
+    "Leptin falls because fat mass falls.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0223",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "15201-16"
+  },
+  {
+   "id": "G0245",
+   "q": [
+    "Activating mutation that makes anti-EGFR antibodies fail in colon cancer",
+    "KRAS",
+    [
+     "Vascular endothelial growth factor",
+     "Platelet-derived growth factor",
+     "APC"
+    ],
+    "KRAS signals downstream of the blocked receptor.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0230",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "12049-16"
+  },
+  {
+   "id": "G0246",
+   "q": [
+    "Most common cause of spontaneous free air under the diaphragm",
+    "Perforated duodenal ulcer",
+    [
+     "Ruptured spleen",
+     "Acute cholecystitis",
+     "Acute pancreatitis"
+    ],
+    "Seen on an upright chest film.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0195",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0195"
+  },
+  {
+   "id": "G0247",
+   "q": [
+    "Cell on which peptide YY acts to lower gastric acid",
+    "Enterochromaffin-like cell",
+    [
+     "Chief cell",
+     "Goblet cell",
+     "Paneth cell"
+    ],
+    "It blocks gastrin-stimulated histamine release.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0219",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0219"
+  },
+  {
+   "id": "G0248",
+   "q": [
+    "Why weight regain is common after dieting: hormone that rises and drives hunger",
+    "Ghrelin",
+    [
+     "Leptin",
+     "Insulin",
+     "Cholecystokinin"
+    ],
+    "Leptin and insulin fall at the same time.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0223",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0223"
+  },
+  {
+   "id": "G0249",
+   "q": [
+    "Type of protein encoded by KRAS",
+    "GTP-binding protein",
+    [
+     "Receptor tyrosine kinase",
+     "Transcription factor",
+     "Secreted growth factor"
+    ],
+    "Mutations impair GTP hydrolysis, so it stays on.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0230",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0230"
   }
  ]
 }

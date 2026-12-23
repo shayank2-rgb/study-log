@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:33:46",
+ "generated_at": "2026-12-23T23:26:36",
  "questions": [
   {
    "id": "P0001",
@@ -464,6 +464,194 @@
    "system": "Gastrointestinal System",
    "system_key": "gi",
    "system_short": "GI"
+  },
+  {
+   "id": "P0011",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0195",
+    "C0197"
+   ],
+   "source_qids": [
+    14837
+   ],
+   "stem": "A 58-year-old woman is brought to the emergency department 5 hours after sudden, severe upper abdominal pain that woke her from sleep. The pain is now felt throughout the abdomen and at the top of the right shoulder. She has taken indomethacin daily for 3 weeks for gout. Temperature is 38.1 C (100.6 F), blood pressure is 98/60 mm Hg, and pulse is 118/min. She lies still, and the abdomen is rigid with rebound tenderness in all quadrants. The right shoulder moves freely without pain. An upright radiograph shows a thin crescent of lucency between the liver and the right hemidiaphragm. Which of the following is the most likely cause of her condition?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cystic duct obstruction by a gallstone",
+     "why": "Acute cholecystitis can refer pain to the right shoulder, but tenderness is localized to the right upper quadrant and there is no air under the diaphragm."
+    },
+    {
+     "letter": "B",
+     "text": "Dilation of small bowel loops proximal to an adhesion",
+     "why": "Obstruction gives distended loops with air-fluid levels inside the bowel; air outside the bowel means something has perforated."
+    },
+    {
+     "letter": "C",
+     "text": "Full-thickness erosion of the anterior duodenal wall",
+     "why": "Correct: an anterior ulcer opens into the peritoneal cavity, releasing gas and acid."
+    },
+    {
+     "letter": "D",
+     "text": "Penetration of a posterior duodenal ulcer into the gastroduodenal artery",
+     "why": "A posterior ulcer typically bleeds, with hematemesis or melena, rather than releasing free air."
+    },
+    {
+     "letter": "E",
+     "text": "Premature activation of trypsinogen within pancreatic acini",
+     "why": "Acute pancreatitis causes epigastric pain radiating to the back without subdiaphragmatic air."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Air between the liver and diaphragm on an upright film is pneumoperitoneum, which means a hollow viscus has perforated; a duodenal ulcer is the classic source, and NSAID use raises the risk. Spilled contents inflame the whole peritoneum, giving rigidity and diffuse rebound. Shoulder pain is referred from the irritated diaphragm (phrenic nerve, C3-C5), so it also occurs with cholecystitis and cannot separate the two. The free air does.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Perforated viscus (pneumoperitoneum under the diaphragm)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0012",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0219",
+    "C0220"
+   ],
+   "source_qids": [
+    126
+   ],
+   "stem": "Investigators study the control of gastric acid in healthy volunteers. When a lipid solution is infused directly into the ileum during a meal, the plasma level of a peptide made by endocrine cells of the ileum and colon rises and gastric acid output falls. Giving the same peptide intravenously also lowers meal-stimulated acid output. In cell culture, the peptide has no direct effect on the parietal cell proton pump. The peptide most likely reduces acid output through which of the following mechanisms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased histamine release from enterochromaffin-like cells",
+     "why": "Correct: peptide YY acts on enterochromaffin-like cells and blunts gastrin-stimulated histamine release."
+    },
+    {
+     "letter": "B",
+     "text": "Increased acetylcholine release from vagal efferents",
+     "why": "This is how the cephalic phase works, and it stimulates acid through M3 receptors."
+    },
+    {
+     "letter": "C",
+     "text": "Increased gastrin release from antral G cells",
+     "why": "Gastrin drives the gastric phase and would raise acid output."
+    },
+    {
+     "letter": "D",
+     "text": "Irreversible inactivation of the hydrogen-potassium ATPase",
+     "why": "This describes proton pump inhibitors; the peptide does not act on the pump."
+    },
+    {
+     "letter": "E",
+     "text": "Relaxation of the gastric fundus before food arrives",
+     "why": "Receptive relaxation makes room for food and does not control acid output."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Peptide YY is released from the ileum and colon when nutrients, especially fat, reach them. It inhibits gastrin-stimulated histamine release from enterochromaffin-like cells, which lowers parietal cell acid secretion. The cephalic phase (vagus, triggered by food cues) and the gastric phase (distension and gastrin) turn acid on; signals from the intestine mostly turn it off.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Intestinal inhibition of gastric acid (peptide YY, secretin, somatostatin)",
+   "discipline": "Physiology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0013",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0223",
+    "C0224"
+   ],
+   "source_qids": [
+    15201
+   ],
+   "stem": "A 39-year-old man returns to the clinic 6 months after starting a calorie-restricted diet and walking program. His weight has fallen from 118 kg (260 lb) to 101 kg (223 lb). He is pleased but says he is hungrier than before he started and has begun to regain weight. He has had no surgery and takes no medications. Which of the following changes from his baseline most likely contributes to his increased hunger?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Decreased ghrelin secretion by the stomach",
+     "why": "Ghrelin rises with dieting. It falls after operations such as sleeve gastrectomy, and a fall would reduce hunger."
+    },
+    {
+     "letter": "B",
+     "text": "Decreased leptin secretion by adipocytes",
+     "why": "Correct: leptin falls as fat mass shrinks, removing a satiety signal at the hypothalamus."
+    },
+    {
+     "letter": "C",
+     "text": "Increased cholecystokinin secretion by the duodenum",
+     "why": "Cholecystokinin promotes satiety, so an increase would reduce hunger."
+    },
+    {
+     "letter": "D",
+     "text": "Increased insulin secretion by pancreatic beta cells",
+     "why": "Weight loss improves insulin sensitivity and lowers insulin levels."
+    },
+    {
+     "letter": "E",
+     "text": "Increased leptin secretion by adipocytes",
+     "why": "Leptin tracks fat mass, so it rises with weight gain; higher leptin would signal satiety, not hunger."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Leptin is made by adipocytes in proportion to fat stores and suppresses appetite at the hypothalamus. Losing fat lowers leptin, and calorie restriction also lowers insulin and raises ghrelin from the stomach. Together these changes increase hunger and favor weight regain, and they can last a year or longer. Bariatric procedures that remove or bypass much of the stomach differ because ghrelin can fall as well.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Hormones after diet-induced weight loss (ghrelin up; leptin and insulin down)",
+   "discipline": "Physiology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0014",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0230",
+    "C0234"
+   ],
+   "source_qids": [
+    12049
+   ],
+   "stem": "A 66-year-old woman with rectal adenocarcinoma metastatic to the liver receives cetuximab together with chemotherapy. Imaging after 8 weeks shows that the liver lesions have grown. Laboratory studies of the tumor confirm that the antibody is bound to its receptor on the cell surface and that the receptor is not phosphorylated, yet the cells continue to divide rapidly. Which of the following best explains the lack of response to cetuximab?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Autocrine secretion of vascular endothelial growth factor",
+     "why": "VEGF promotes vessel growth through its own receptor; it does not restore the growth signal below a blocked EGFR. Bevacizumab targets it."
+    },
+    {
+     "letter": "B",
+     "text": "Biallelic loss of the APC tumor suppressor",
+     "why": "An early step in most colorectal cancers that raises beta-catenin; it is not the usual reason for resistance to anti-EGFR antibodies."
+    },
+    {
+     "letter": "C",
+     "text": "Increased production of epidermal growth factor by tumor cells",
+     "why": "Extra ligand acts at the receptor, which is blocked and inactive here."
+    },
+    {
+     "letter": "D",
+     "text": "Loss of p53-mediated cell cycle arrest",
+     "why": "A late loss-of-function event that removes a checkpoint; it does not switch on EGFR pathway signaling."
+    },
+    {
+     "letter": "E",
+     "text": "Persistent GTP-bound state of a signaling protein inside the cell",
+     "why": "Correct: mutant KRAS cannot hydrolyze GTP and keeps signaling without EGFR."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Cetuximab and panitumumab block EGFR on the cell surface. KRAS is the GTP-binding protein just downstream; an activating mutation impairs its GTPase activity, leaving it switched on whether or not the receptor is blocked. Tumors are therefore tested for RAS mutations before anti-EGFR therapy. VEGF is a separate ligand for a different receptor, so it lies beside this pathway rather than below it.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "KRAS activating mutation (resistance to anti-EGFR antibodies)",
+   "discipline": "Pathology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
   }
  ]
 }
