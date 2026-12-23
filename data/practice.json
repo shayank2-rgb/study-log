@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:05:33",
+ "generated_at": "2026-12-23T20:33:46",
  "questions": [
   {
    "id": "P0001",
@@ -322,6 +322,148 @@
    "system": "Reproductive & Endocrine Systems",
    "system_key": "repro",
    "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0008",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0130",
+    "C0131"
+   ],
+   "source_qids": [
+    1112,
+    7649
+   ],
+   "stem": "A 71-year-old man comes to the office because of dozens of new skin lesions that have appeared on his chest and back over the past 2 months. Some of them itch. He also reports feeling full after a few bites of food and has lost 7 kg (15 lb) since the lesions began. He has smoked one pack of cigarettes daily for 45 years. Examination shows numerous tan to dark brown, waxy, sharply demarcated papules and plaques that appear pasted onto the skin of the trunk. The skin of the neck, axillae and groin is normal. Biopsy of one lesion shows a proliferation of small basaloid keratinocytes with keratin-filled cysts. Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hemoglobin A1c measurement",
+     "why": "This is the workup for acanthosis nigricans, which is a velvety thickening of skin folds; his flexures are normal and the lesions are discrete."
+    },
+    {
+     "letter": "B",
+     "text": "Reassurance that the lesions are benign and need no evaluation",
+     "why": "Individual seborrheic keratoses are benign, but an abrupt eruption of many with weight loss calls for a search for cancer."
+    },
+    {
+     "letter": "C",
+     "text": "Topical fluorouracil",
+     "why": "Treatment for actinic keratoses, which are rough, non-pigmented lesions on sun-exposed skin."
+    },
+    {
+     "letter": "D",
+     "text": "Upper gastrointestinal endoscopy",
+     "why": "Correct: sudden onset of numerous seborrheic keratoses (Leser-Trelat sign) with early satiety points to gastric adenocarcinoma."
+    },
+    {
+     "letter": "E",
+     "text": "Wide excision with sentinel lymph node biopsy",
+     "why": "Management of melanoma, which is usually a single asymmetric, variegated lesion rather than many uniform ones."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Waxy, well-demarcated, stuck-on brown plaques made of basaloid cells with keratin pseudocysts are seborrheic keratoses. A rapid eruption of many lesions is the Leser-Trelat sign, a paraneoplastic marker most often tied to gastrointestinal adenocarcinoma, especially of the stomach. Early satiety and weight loss in a smoker make gastric cancer the leading concern, so endoscopy comes next. Acanthosis nigricans can also be paraneoplastic but looks different: velvety, ill-defined darkening of the neck and axillae.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Seborrheic keratosis and Leser-Trelat sign",
+   "discipline": "Pathology",
+   "system": "Musculoskeletal, Skin & Subcutaneous Tissue",
+   "system_key": "msk",
+   "system_short": "MSK & Skin"
+  },
+  {
+   "id": "P0009",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0143",
+    "C0096"
+   ],
+   "source_qids": [
+    307
+   ],
+   "stem": "A 44-year-old woman has had early satiety, vomiting after small meals and a 9-kg (20-lb) weight loss over 4 months. Her mother died of stomach cancer at age 46. An upper gastrointestinal contrast study shows a narrowed stomach that does not distend. On endoscopy the gastric wall is thick and stiff throughout the body and antrum, but no discrete mass or ulcer is seen. Deep biopsies are obtained. Which of the following histologic findings is most likely?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Discohesive cells with intracytoplasmic mucin displacing the nucleus to the periphery, without gland formation",
+     "why": "Correct: signet ring cells of diffuse-type gastric adenocarcinoma, which infiltrates the wall and produces linitis plastica."
+    },
+    {
+     "letter": "B",
+     "text": "Glandular atrophy with goblet cells and a lymphoplasmacytic infiltrate",
+     "why": "Chronic atrophic gastritis with intestinal metaplasia thins the mucosa; it does not make a rigid, non-distensible stomach."
+    },
+    {
+     "letter": "C",
+     "text": "Irregular glands lined by atypical columnar cells at the edge of a heaped-up ulcer",
+     "why": "Intestinal-type adenocarcinoma forms a discrete ulcerated or polypoid mass, which is absent here."
+    },
+    {
+     "letter": "D",
+     "text": "Parietal cell hyperplasia with elongated oxyntic glands",
+     "why": "Seen with gastrinoma; folds are enlarged but the wall stays pliable and ulcers dominate the picture."
+    },
+    {
+     "letter": "E",
+     "text": "Spindle cells arranged in fascicles within the muscularis propria",
+     "why": "Gastrointestinal stromal tumor presents as a circumscribed submucosal mass."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A thickened, rigid stomach that will not distend and has no focal mass is linitis plastica, the gross pattern of diffuse-type gastric adenocarcinoma. Tumor cells lose E-cadherin (CDH1; germline mutations cause hereditary diffuse gastric cancer), so they do not cohere into glands and instead permeate the wall singly as mucin-filled signet ring cells, provoking a fibrous reaction. Intestinal-type cancer, by contrast, forms glands and grows as a bulky ulcerated mass.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Diffuse-type gastric adenocarcinoma (signet ring cells, linitis plastica)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0010",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0167",
+    "C0168"
+   ],
+   "source_qids": [
+    10583
+   ],
+   "stem": "A 36-year-old woman undergoes laparoscopic cholecystectomy for symptomatic gallstones. During dissection of the cystohepatic triangle a small vessel is avulsed, and bright red pulsatile bleeding obscures the field. The operation is converted to an open procedure. The surgeon passes a finger through the omental foramen and compresses the free edge of the lesser omentum between finger and thumb; the bleeding stops and the vessel is clipped. Compression was effective because the injured vessel receives its blood from which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Gastroduodenal artery",
+     "why": "Leaves the common hepatic artery before the ligament and runs down behind the duodenum; it does not supply the gallbladder."
+    },
+    {
+     "letter": "B",
+     "text": "Inferior vena cava through the hepatic veins",
+     "why": "The inferior vena cava lies behind the omental foramen, outside the compressed ligament; bleeding from it or the hepatic veins is nonpulsatile and would continue."
+    },
+    {
+     "letter": "C",
+     "text": "Left gastric artery",
+     "why": "Runs along the lesser curvature of the stomach and is not in the hepatoduodenal ligament."
+    },
+    {
+     "letter": "D",
+     "text": "Proper hepatic artery through its right hepatic branch",
+     "why": "Correct: the cystic artery usually arises from the right hepatic artery, so occluding hepatic arterial inflow in the ligament stops it."
+    },
+    {
+     "letter": "E",
+     "text": "Superior mesenteric artery through the inferior pancreaticoduodenal artery",
+     "why": "Supplies the pancreatic head and duodenum, not the gallbladder."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Compressing the hepatoduodenal ligament (Pringle maneuver) occludes the proper hepatic artery and portal vein, which travel there with the common bile duct. The cystic artery is typically a branch of the right hepatic artery within the cystohepatic triangle, so it lies downstream of the clamp and its pulsatile bleeding stops. Bleeding that persists despite the maneuver, particularly dark nonpulsatile blood from behind the liver, comes from the inferior vena cava or hepatic veins, which are outside the ligament.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Pringle maneuver and the portal triad (hepatoduodenal ligament)",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
   }
  ]
 }

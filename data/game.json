@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:05:33",
+ "generated_at": "2026-12-23T20:33:46",
  "systems": {
   "neuro": {
    "n": "Behavioral & Neuro",
@@ -189,7 +189,8 @@
    "system": "renal",
    "concept_id": "C0007",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0006"
@@ -210,7 +211,8 @@
    "system": "renal",
    "concept_id": "C0010",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0006"
@@ -231,7 +233,8 @@
    "system": "renal",
    "concept_id": "C0008",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0007"
@@ -252,7 +255,8 @@
    "system": "renal",
    "concept_id": "C0012",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0007"
@@ -273,7 +277,8 @@
    "system": "renal",
    "concept_id": "C0011",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0008"
@@ -428,7 +433,8 @@
    "system": "blood",
    "concept_id": "C0081",
    "decks": [
-    "blood"
+    "blood",
+    "due"
    ],
    "src": "pair",
    "ref": "D0048"
@@ -449,7 +455,8 @@
    "system": "blood",
    "concept_id": "C0080",
    "decks": [
-    "blood"
+    "blood",
+    "due"
    ],
    "src": "pair",
    "ref": "D0049"
@@ -470,7 +477,8 @@
    "system": "blood",
    "concept_id": "C0082",
    "decks": [
-    "blood"
+    "blood",
+    "due"
    ],
    "src": "pair",
    "ref": "D0050"
@@ -491,7 +499,8 @@
    "system": "blood",
    "concept_id": "C0083",
    "decks": [
-    "blood"
+    "blood",
+    "due"
    ],
    "src": "pair",
    "ref": "D0051"
@@ -512,7 +521,8 @@
    "system": "blood",
    "concept_id": "C0079",
    "decks": [
-    "blood"
+    "blood",
+    "due"
    ],
    "src": "pair",
    "ref": "D0052"
@@ -533,7 +543,8 @@
    "system": "msk",
    "concept_id": "C0019",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0013"
@@ -554,7 +565,8 @@
    "system": "msk",
    "concept_id": "C0021",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0013"
@@ -575,7 +587,8 @@
    "system": "msk",
    "concept_id": "C0022",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0014"
@@ -754,7 +767,8 @@
    "system": "repro",
    "concept_id": "C0031",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0020"
@@ -775,7 +789,8 @@
    "system": "repro",
    "concept_id": "C0034",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0020"
@@ -796,7 +811,8 @@
    "system": "repro",
    "concept_id": "C0031",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0021"
@@ -817,7 +833,8 @@
    "system": "gi",
    "concept_id": "C0036",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0022"
@@ -838,7 +855,8 @@
    "system": "gi",
    "concept_id": "C0038",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0022"
@@ -859,7 +877,8 @@
    "system": "multi",
    "concept_id": "C0037",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0023"
@@ -880,7 +899,8 @@
    "system": "gi",
    "concept_id": "C0040",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0024"
@@ -901,7 +921,8 @@
    "system": "multi",
    "concept_id": "C0039",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0025"
@@ -1034,7 +1055,8 @@
    "system": "multi",
    "concept_id": "C0046",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0029"
@@ -1055,7 +1077,8 @@
    "system": "multi",
    "concept_id": "C0047",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0029"
@@ -1076,7 +1099,8 @@
    "system": "multi",
    "concept_id": "C0048",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0030"
@@ -1097,7 +1121,8 @@
    "system": "multi",
    "concept_id": "C0055",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0034"
@@ -1118,7 +1143,8 @@
    "system": "multi",
    "concept_id": "C0056",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0034"
@@ -1139,7 +1165,8 @@
    "system": "multi",
    "concept_id": "C0063",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0039"
@@ -1160,7 +1187,8 @@
    "system": "multi",
    "concept_id": "C0065",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0039"
@@ -1181,7 +1209,8 @@
    "system": "multi",
    "concept_id": "C0066",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0040"
@@ -1202,7 +1231,8 @@
    "system": "multi",
    "concept_id": "C0068",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0042"
@@ -1223,7 +1253,8 @@
    "system": "multi",
    "concept_id": "C0067",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0042"
@@ -1244,7 +1275,8 @@
    "system": "multi",
    "concept_id": "C0056",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0057"
@@ -1265,7 +1297,8 @@
    "system": "repro",
    "concept_id": "C0050",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0031"
@@ -1510,7 +1543,8 @@
    "system": "gi",
    "concept_id": "C0069",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0043"
@@ -1531,7 +1565,8 @@
    "system": "gi",
    "concept_id": "C0071",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0043"
@@ -1552,7 +1587,8 @@
    "system": "gi",
    "concept_id": "C0070",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0044"
@@ -1573,7 +1609,8 @@
    "system": "gi",
    "concept_id": "C0069",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0045"
@@ -1594,7 +1631,8 @@
    "system": "gi",
    "concept_id": "C0072",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0045"
@@ -1615,7 +1653,8 @@
    "system": "gi",
    "concept_id": "C0073",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0046"
@@ -1636,7 +1675,8 @@
    "system": "gi",
    "concept_id": "C0074",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0046"
@@ -1657,7 +1697,8 @@
    "system": "gi",
    "concept_id": "C0077",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0047"
@@ -1678,7 +1719,8 @@
    "system": "msk",
    "concept_id": "C0084",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0053"
@@ -1699,7 +1741,8 @@
    "system": "neuro",
    "concept_id": "C0085",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0053"
@@ -1720,7 +1763,8 @@
    "system": "neuro",
    "concept_id": "C0089",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0054"
@@ -1741,7 +1785,8 @@
    "system": "gi",
    "concept_id": "C0088",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0056"
@@ -1762,7 +1807,8 @@
    "system": "gi",
    "concept_id": "C0090",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0056"
@@ -1783,7 +1829,8 @@
    "system": "msk",
    "concept_id": "C0087",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0057"
@@ -2102,6 +2149,1759 @@
    ],
    "src": "core",
    "ref": "C0058"
+  },
+  {
+   "id": "G0096",
+   "q": [
+    "B12 deficiency with normal gastrin, negative intrinsic factor antibody and a calcified pancreas: failed step",
+    "Protease cleavage of B12 from R protein",
+    [
+     "Intrinsic factor production",
+     "Acid release of B12 from food protein",
+     "Binding to transcobalamin II"
+    ],
+    "Pancreatic proteases free B12 from haptocorrin so it can bind intrinsic factor.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0091",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0058"
+  },
+  {
+   "id": "G0097",
+   "q": [
+    "B12 deficiency with high gastrin and atrophy of the gastric body and fundus",
+    "Pernicious anemia",
+    [
+     "Chronic pancreatitis",
+     "Strict vegan diet",
+     "Terminal ileal resection"
+    ],
+    "Autoimmune parietal cell loss removes acid and intrinsic factor, so gastrin rises.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0095",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0058"
+  },
+  {
+   "id": "G0098",
+   "q": [
+    "Step of B12 absorption impaired by long-term proton pump inhibitor use",
+    "Acid and pepsin release of B12 from dietary protein",
+    [
+     "Cleavage from R protein by pancreatic enzymes",
+     "Intrinsic factor secretion",
+     "Uptake by the ileal receptor"
+    ],
+    "Low acid leaves B12 bound to food protein.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0093",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0059"
+  },
+  {
+   "id": "G0099",
+   "q": [
+    "Protein that carries absorbed B12 in plasma to tissues",
+    "Transcobalamin II",
+    [
+     "R protein (haptocorrin)",
+     "Intrinsic factor",
+     "Transferrin"
+    ],
+    "Haptocorrin and intrinsic factor act in the gut lumen.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0094",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0060"
+  },
+  {
+   "id": "G0100",
+   "q": [
+    "Salivary protein that binds B12 in the stomach and shields it from acid",
+    "R protein (haptocorrin)",
+    [
+     "Transcobalamin II",
+     "Intrinsic factor",
+     "Pepsinogen"
+    ],
+    "Pancreatic proteases later degrade it in the duodenum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0091",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0060"
+  },
+  {
+   "id": "G0101",
+   "q": [
+    "Gastric ulcer with heaped-up irregular margins and gland-forming atypical cells on biopsy",
+    "Intestinal-type gastric adenocarcinoma",
+    [
+     "NSAID-induced peptic ulcer",
+     "Stress-related mucosal disease",
+     "Gastric MALT lymphoma"
+    ],
+    "Malignant ulcers have irregular raised borders.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0096",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0061"
+  },
+  {
+   "id": "G0102",
+   "q": [
+    "Punched-out gastric ulcer with a clean base and smooth border in a patient taking daily ibuprofen",
+    "NSAID-induced peptic ulcer",
+    [
+     "Intestinal-type gastric adenocarcinoma",
+     "Diffuse-type gastric adenocarcinoma",
+     "Zollinger-Ellison syndrome"
+    ],
+    "Benign ulcers have regular margins, though gastric ulcers are still biopsied.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0097",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0061"
+  },
+  {
+   "id": "G0103",
+   "q": [
+    "Cancer that follows intestinal metaplasia of the distal esophagus from chronic acid reflux",
+    "Esophageal adenocarcinoma",
+    [
+     "Esophageal squamous cell carcinoma",
+     "Gastric adenocarcinoma",
+     "Gastric MALT lymphoma"
+    ],
+    "Barrett esophagus is the precursor.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0099",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0062"
+  },
+  {
+   "id": "G0104",
+   "q": [
+    "Cancer most linked to a diet high in salt-preserved and smoked foods",
+    "Gastric adenocarcinoma",
+    [
+     "Esophageal squamous cell carcinoma",
+     "Esophageal adenocarcinoma",
+     "Pancreatic adenocarcinoma"
+    ],
+    "Salt injures gastric mucosa and potentiates N-nitroso carcinogens.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0096",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0063"
+  },
+  {
+   "id": "G0105",
+   "q": [
+    "Cancer linked to habitual very hot beverages, alcohol and tobacco",
+    "Esophageal squamous cell carcinoma",
+    [
+     "Gastric adenocarcinoma",
+     "Esophageal adenocarcinoma",
+     "Gastric MALT lymphoma"
+    ],
+    "Arises in the upper two-thirds of the esophagus.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0098",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0063"
+  },
+  {
+   "id": "G0106",
+   "q": [
+    "Lymph node group that drains the chest and abdomen, so enlargement suggests malignancy",
+    "Supraclavicular",
+    [
+     "Submandibular",
+     "Posterior cervical",
+     "Submental"
+    ],
+    "The other groups drain common head and neck infection sites.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0101",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0064"
+  },
+  {
+   "id": "G0107",
+   "q": [
+    "Nodes that drain the floor of the mouth and the lower lip",
+    "Submental",
+    [
+     "Supraclavicular",
+     "Posterior cervical",
+     "Preauricular"
+    ],
+    "Commonly reactive with oral infections.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0102",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0064"
+  },
+  {
+   "id": "G0108",
+   "q": [
+    "Megaloblastic anemia with elevated methylmalonic acid and loss of vibration sense",
+    "Vitamin B12 deficiency",
+    [
+     "Folate deficiency",
+     "Iron deficiency",
+     "Orotic aciduria"
+    ],
+    "Only B12 deficiency raises methylmalonic acid and damages the dorsal columns.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0103",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0065"
+  },
+  {
+   "id": "G0109",
+   "q": [
+    "Megaloblastic anemia with high homocysteine, normal methylmalonic acid and no neurologic signs",
+    "Folate deficiency",
+    [
+     "Vitamin B12 deficiency",
+     "Pyridoxine deficiency",
+     "Thiamine deficiency"
+    ],
+    "Homocysteine is high in both; methylmalonic acid separates them.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0104",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0065"
+  },
+  {
+   "id": "G0110",
+   "q": [
+    "Two nutrients a menstruating woman on an unsupplemented vegan diet is most likely to lack",
+    "Vitamin B12 and iron",
+    [
+     "Folate and thiamine",
+     "Vitamin C and folate",
+     "Thiamine and vitamin B12"
+    ],
+    "Folate and thiamine are abundant in plants; plant iron is poorly absorbed nonheme iron.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0109",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0066"
+  },
+  {
+   "id": "G0111",
+   "q": [
+    "Pink cells in the upper part of gastric glands that secrete acid and intrinsic factor",
+    "Parietal cells",
+    [
+     "Chief cells",
+     "G cells",
+     "Mucous neck cells"
+    ],
+    "Destroyed in pernicious anemia.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0111",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0067"
+  },
+  {
+   "id": "G0112",
+   "q": [
+    "Basophilic cells at the base of gastric glands that secrete pepsinogen",
+    "Chief cells",
+    [
+     "Parietal cells",
+     "Enterochromaffin-like cells",
+     "D cells"
+    ],
+    "Parietal cells are eosinophilic and sit higher in the gland.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0112",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0067"
+  },
+  {
+   "id": "G0113",
+   "q": [
+    "Chronic gastritis that starts in the antrum and raises the risk of MALT lymphoma",
+    "Helicobacter pylori gastritis",
+    [
+     "Autoimmune gastritis",
+     "Stress-related mucosal disease",
+     "Menetrier disease"
+    ],
+    "Later becomes patchy and multifocal with atrophy.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0114",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0068"
+  },
+  {
+   "id": "G0114",
+   "q": [
+    "Gastritis confined to the body and fundus with antral sparing, high gastrin and carcinoid risk",
+    "Autoimmune gastritis",
+    [
+     "Helicobacter pylori gastritis",
+     "NSAID gastropathy",
+     "Stress-related mucosal disease"
+    ],
+    "The cause of pernicious anemia.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0095",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0068"
+  },
+  {
+   "id": "G0115",
+   "q": [
+    "How Helicobacter pylori leads to gastric MALT lymphoma",
+    "Chronic antigen-driven B-cell stimulation",
+    [
+     "E6-mediated p53 degradation",
+     "Integration of its genome into host DNA",
+     "Latent membrane protein signaling"
+    ],
+    "Early tumors regress after eradication.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0115",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0069"
+  },
+  {
+   "id": "G0116",
+   "q": [
+    "Viral oncoprotein that targets p53 for degradation",
+    "HPV E6",
+    [
+     "HPV E7",
+     "EBV LMP-1",
+     "HTLV-1 Tax"
+    ],
+    "E7 inactivates Rb.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0119",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0069"
+  },
+  {
+   "id": "G0117",
+   "q": [
+    "Lymphoma that can regress with antibiotic therapy alone",
+    "Gastric MALT lymphoma",
+    [
+     "Burkitt lymphoma",
+     "Diffuse large B-cell lymphoma",
+     "Hodgkin lymphoma"
+    ],
+    "Early disease still depends on H pylori antigen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0115",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0070"
+  },
+  {
+   "id": "G0118",
+   "q": [
+    "Microbe whose latent proteins directly drive B-cell proliferation in endemic Burkitt lymphoma",
+    "Epstein-Barr virus",
+    [
+     "Helicobacter pylori",
+     "Human papillomavirus",
+     "Human herpesvirus 8"
+    ],
+    "H pylori acts indirectly through chronic antigen stimulation.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0120",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0070"
+  },
+  {
+   "id": "G0119",
+   "q": [
+    "Peptic ulcer location that is almost never malignant and needs no biopsy",
+    "Duodenal bulb",
+    [
+     "Gastric antrum",
+     "Lesser curvature of the stomach",
+     "Distal esophagus"
+    ],
+    "Over 95% of duodenal ulcers are in the first part.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0122",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0071"
+  },
+  {
+   "id": "G0120",
+   "q": [
+    "Peptic ulcer site that is always biopsied to exclude carcinoma",
+    "Stomach",
+    [
+     "Duodenal bulb",
+     "Postbulbar duodenum",
+     "Pyloric channel of the duodenal side"
+    ],
+    "Gastric ulcers can be adenocarcinoma.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0123",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0071"
+  },
+  {
+   "id": "G0121",
+   "q": [
+    "Multiple refractory ulcers extending beyond the duodenal bulb into the jejunum",
+    "Zollinger-Ellison syndrome",
+    [
+     "Helicobacter pylori infection",
+     "NSAID use",
+     "Stress-related mucosal disease"
+    ],
+    "Gastrinoma; confirm with a secretin stimulation test.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0100",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0072"
+  },
+  {
+   "id": "G0122",
+   "q": [
+    "Splenic artery branches with poor collaterals, leaving the gastric fundus at risk if the splenic artery is blocked",
+    "Short gastric arteries",
+    [
+     "Left gastroepiploic artery",
+     "Left gastric artery",
+     "Right gastric artery"
+    ],
+    "The left gastroepiploic is rescued by the right gastroepiploic.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0125",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0073"
+  },
+  {
+   "id": "G0123",
+   "q": [
+    "Splenic artery branch protected by an anastomosis along the greater curvature",
+    "Left gastroepiploic artery",
+    [
+     "Short gastric arteries",
+     "Left gastric artery",
+     "Dorsal pancreatic artery"
+    ],
+    "It joins the right gastroepiploic artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0126",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0073"
+  },
+  {
+   "id": "G0124",
+   "q": [
+    "Parent vessel of the right gastroepiploic artery",
+    "Gastroduodenal artery",
+    [
+     "Splenic artery",
+     "Left gastric artery",
+     "Superior mesenteric artery"
+    ],
+    "The left gastroepiploic comes from the splenic artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0127",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0074"
+  },
+  {
+   "id": "G0125",
+   "q": [
+    "Parent vessel of the left gastroepiploic artery",
+    "Splenic artery",
+    [
+     "Gastroduodenal artery",
+     "Left gastric artery",
+     "Proper hepatic artery"
+    ],
+    "The right gastroepiploic comes from the gastroduodenal artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0126",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0074"
+  },
+  {
+   "id": "G0126",
+   "q": [
+    "Branch of the common hepatic artery that descends behind the first part of the duodenum",
+    "Gastroduodenal artery",
+    [
+     "Proper hepatic artery",
+     "Right gastric artery",
+     "Left gastric artery"
+    ],
+    "The proper hepatic artery continues up to the liver.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0127",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0075"
+  },
+  {
+   "id": "G0127",
+   "q": [
+    "Three direct branches of the celiac trunk",
+    "Left gastric, common hepatic, splenic",
+    [
+     "Left gastric, proper hepatic, gastroduodenal",
+     "Common hepatic, splenic, superior mesenteric",
+     "Right gastric, common hepatic, splenic"
+    ],
+    "Proper hepatic and gastroduodenal come off the common hepatic artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0070",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0075"
+  },
+  {
+   "id": "G0128",
+   "q": [
+    "Acute upper GI bleed on day 3 of septic shock with mechanical ventilation",
+    "Stress-related mucosal disease",
+    [
+     "Helicobacter pylori ulcer",
+     "Zollinger-Ellison syndrome",
+     "Gastric adenocarcinoma"
+    ],
+    "Splanchnic hypoperfusion strips mucosal protection.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0129",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0076"
+  },
+  {
+   "id": "G0129",
+   "q": [
+    "Stress ulcer after severe burns, caused by hypovolemia and mucosal ischemia",
+    "Curling ulcer",
+    [
+     "Cushing ulcer",
+     "Marjolin ulcer",
+     "Dieulafoy lesion"
+    ],
+    "Cushing ulcers follow intracranial injury through vagal acid hypersecretion.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0129",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0076"
+  },
+  {
+   "id": "G0130",
+   "q": [
+    "Discrete, sharply bordered, waxy brown plaques that look stuck onto the trunk of an older adult",
+    "Seborrheic keratosis",
+    [
+     "Acanthosis nigricans",
+     "Actinic keratosis",
+     "Melanoma"
+    ],
+    "Basaloid cells with keratin pseudocysts; benign.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0130",
+   "decks": [
+    "msk",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0077"
+  },
+  {
+   "id": "G0131",
+   "q": [
+    "Velvety, poorly demarcated hyperpigmentation of the neck and axillae",
+    "Acanthosis nigricans",
+    [
+     "Seborrheic keratosis",
+     "Tinea versicolor",
+     "Lichen planus"
+    ],
+    "Insulin resistance, or visceral malignancy when abrupt in an older adult.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0131",
+   "decks": [
+    "msk",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0077"
+  },
+  {
+   "id": "G0132",
+   "q": [
+    "Rough, sandpaper-like scaly papule on sun-exposed skin that can progress to squamous cell carcinoma",
+    "Actinic keratosis",
+    [
+     "Seborrheic keratosis",
+     "Basal cell carcinoma",
+     "Psoriasis"
+    ],
+    "Unrelated to seborrheic keratosis despite the name.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0132",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0078"
+  },
+  {
+   "id": "G0133",
+   "q": [
+    "Single pigmented lesion with asymmetry, an irregular border, color variation and recent change",
+    "Melanoma",
+    [
+     "Seborrheic keratosis",
+     "Dermatofibroma",
+     "Acanthosis nigricans"
+    ],
+    "Seborrheic keratoses are usually multiple and uniform.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0134",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0079"
+  },
+  {
+   "id": "G0134",
+   "q": [
+    "Soft, fleshy skin tumors since adolescence with cafe-au-lait macules and axillary freckling",
+    "Neurofibromatosis type 1",
+    [
+     "Leser-Trelat sign",
+     "Tuberous sclerosis",
+     "Multiple lipomas"
+    ],
+    "A new eruption at 65 would not be neurofibromatosis.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0136",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0080"
+  },
+  {
+   "id": "G0135",
+   "q": [
+    "Bilateral ovarian masses filled with mucin-laden signet ring cells",
+    "Krukenberg tumor",
+    [
+     "Mature cystic teratoma",
+     "Serous cystadenocarcinoma",
+     "Granulosa cell tumor"
+    ],
+    "Metastasis, classically from diffuse gastric carcinoma.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0138",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0081"
+  },
+  {
+   "id": "G0136",
+   "q": [
+    "Ovarian cyst containing hair, sebaceous material and teeth",
+    "Mature cystic teratoma",
+    [
+     "Krukenberg tumor",
+     "Mucinous cystadenoma",
+     "Dysgerminoma"
+    ],
+    "Benign germ cell tumor; risk of torsion.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0142",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0081"
+  },
+  {
+   "id": "G0137",
+   "q": [
+    "Gastric cancer of signet ring cells that thickens and stiffens the wall without forming a mass",
+    "Diffuse-type adenocarcinoma (linitis plastica)",
+    [
+     "Intestinal-type adenocarcinoma",
+     "Gastric MALT lymphoma",
+     "Gastrointestinal stromal tumor"
+    ],
+    "E-cadherin loss lets cells infiltrate singly.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0143",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0082"
+  },
+  {
+   "id": "G0138",
+   "q": [
+    "Gastric cancer of well-formed glands growing as a bulky ulcerated mass into the lumen",
+    "Intestinal-type adenocarcinoma",
+    [
+     "Diffuse-type adenocarcinoma",
+     "Carcinoid tumor",
+     "Menetrier disease"
+    ],
+    "Linked to H pylori, intestinal metaplasia and diet.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0096",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0082"
+  },
+  {
+   "id": "G0139",
+   "q": [
+    "Gastric biopsy: sheets of discohesive cells with a mucin vacuole pushing the nucleus to the edge, no glands",
+    "Diffuse-type gastric adenocarcinoma",
+    [
+     "Chronic atrophic gastritis",
+     "Intestinal-type adenocarcinoma",
+     "Intestinal metaplasia"
+    ],
+    "Those are signet ring cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0143",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0083"
+  },
+  {
+   "id": "G0140",
+   "q": [
+    "Gastric biopsy: thinned mucosa, loss of glands, goblet cells and chronic inflammation",
+    "Chronic atrophic gastritis with intestinal metaplasia",
+    [
+     "Diffuse-type gastric adenocarcinoma",
+     "Menetrier disease",
+     "Zollinger-Ellison syndrome"
+    ],
+    "A precursor state, not a tumor.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0114",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0083"
+  },
+  {
+   "id": "G0141",
+   "q": [
+    "Enlarged gastric rugae from parietal cell hyperplasia with acid hypersecretion",
+    "Zollinger-Ellison syndrome",
+    [
+     "Linitis plastica",
+     "Menetrier disease",
+     "Pernicious anemia"
+    ],
+    "Menetrier disease has giant folds from mucous cell hyperplasia with low acid.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0100",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0084"
+  },
+  {
+   "id": "G0142",
+   "q": [
+    "Organ supplied by the celiac trunk although it develops from mesoderm of the dorsal mesentery",
+    "Spleen",
+    [
+     "Liver",
+     "Pancreas",
+     "Gallbladder"
+    ],
+    "The others are foregut endoderm.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0144",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0085"
+  },
+  {
+   "id": "G0143",
+   "q": [
+    "Mesodermal abdominal organ that is retroperitoneal and not supplied by a gut artery",
+    "Kidney",
+    [
+     "Spleen",
+     "Liver",
+     "Stomach"
+    ],
+    "Renal arteries arise directly from the aorta.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0146",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0086"
+  },
+  {
+   "id": "G0144",
+   "q": [
+    "High gastrin with HIGH gastric pH and reduced parietal cell mass",
+    "Pernicious anemia",
+    [
+     "Zollinger-Ellison syndrome",
+     "Chronic proton pump inhibitor use",
+     "Helicobacter pylori duodenal ulcer"
+    ],
+    "PPIs also raise gastrin and pH, but parietal cells enlarge.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0095",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0087"
+  },
+  {
+   "id": "G0145",
+   "q": [
+    "High gastrin with LOW gastric pH and parietal cell hyperplasia",
+    "Zollinger-Ellison syndrome",
+    [
+     "Pernicious anemia",
+     "Chronic proton pump inhibitor use",
+     "Autoimmune gastritis"
+    ],
+    "The gastrin is autonomous, so acid stays high.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0100",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0087"
+  },
+  {
+   "id": "G0146",
+   "q": [
+    "Seat-belt injury with a retroperitoneal hematoma: most likely injured organ",
+    "Pancreas",
+    [
+     "Spleen",
+     "Liver",
+     "Transverse colon"
+    ],
+    "The others are intraperitoneal and cause hemoperitoneum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0147",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0088"
+  },
+  {
+   "id": "G0147",
+   "q": [
+    "Segment of large bowel, other than the sigmoid, that is intraperitoneal on its own mesentery",
+    "Transverse colon",
+    [
+     "Ascending colon",
+     "Descending colon",
+     "Mid rectum"
+    ],
+    "Ascending and descending colon are secondarily retroperitoneal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0148",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0088"
+  },
+  {
+   "id": "G0148",
+   "q": [
+    "Drug used to prevent NSAID-induced gastric ulcers; contraindicated in pregnancy",
+    "Misoprostol",
+    [
+     "Sucralfate",
+     "Bismuth subsalicylate",
+     "Clarithromycin"
+    ],
+    "A PGE1 analog; diarrhea is common.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0153",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0089"
+  },
+  {
+   "id": "G0149",
+   "q": [
+    "What must be added to a PPI to stop recurrence of an H pylori duodenal ulcer",
+    "Antibiotics",
+    [
+     "An H2 blocker",
+     "Misoprostol",
+     "Sucralfate"
+    ],
+    "For example clarithromycin plus amoxicillin, or a bismuth quadruple regimen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0149",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0089"
+  },
+  {
+   "id": "G0150",
+   "q": [
+    "Artery eroded by a deep ulcer on the proximal lesser curvature of the stomach",
+    "Left gastric artery",
+    [
+     "Gastroduodenal artery",
+     "Splenic artery",
+     "Right gastroepiploic artery"
+    ],
+    "The gastric arteries run along the lesser curvature.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0154",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0091"
+  },
+  {
+   "id": "G0151",
+   "q": [
+    "Artery eroded by an ulcer in the posterior wall of the duodenal bulb",
+    "Gastroduodenal artery",
+    [
+     "Left gastric artery",
+     "Superior mesenteric artery",
+     "Short gastric arteries"
+    ],
+    "It lies directly behind the first part of the duodenum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0127",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0091"
+  },
+  {
+   "id": "G0152",
+   "q": [
+    "Arteries that run along the greater curvature of the stomach",
+    "Right and left gastroepiploic arteries",
+    [
+     "Right and left gastric arteries",
+     "Short gastric arteries",
+     "Gastroduodenal and splenic arteries"
+    ],
+    "The gastric arteries run along the lesser curvature.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0126",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0092"
+  },
+  {
+   "id": "G0153",
+   "q": [
+    "NSAID stopped about a week before surgery because it acetylates COX irreversibly",
+    "Aspirin",
+    [
+     "Ibuprofen",
+     "Celecoxib",
+     "Naproxen"
+    ],
+    "Platelets cannot make new enzyme, so the effect lasts their lifespan.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0155",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0093"
+  },
+  {
+   "id": "G0154",
+   "q": [
+    "Reversible inhibitor selective for the inducible cyclooxygenase, sparing platelet function",
+    "Celecoxib",
+    [
+     "Aspirin",
+     "Ketorolac",
+     "Indomethacin"
+    ],
+    "COX-2 selective.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0158",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0093"
+  },
+  {
+   "id": "G0155",
+   "q": [
+    "Anticoagulant that blocks hepatic production of functional factors II, VII, IX and X",
+    "Warfarin",
+    [
+     "Aspirin",
+     "Heparin",
+     "Clopidogrel"
+    ],
+    "Inhibits vitamin K epoxide reductase.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0157",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0094"
+  },
+  {
+   "id": "G0156",
+   "q": [
+    "Which of these inhibits primary active transport: tetrodotoxin, verapamil, omeprazole or lidocaine",
+    "Omeprazole",
+    [
+     "Tetrodotoxin",
+     "Verapamil",
+     "Lidocaine"
+    ],
+    "The H+/K+ ATPase is a pump; the others block channels.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0159",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0095"
+  },
+  {
+   "id": "G0157",
+   "q": [
+    "Pufferfish toxin that blocks voltage-gated sodium channels",
+    "Tetrodotoxin",
+    [
+     "Ciguatoxin",
+     "Botulinum toxin",
+     "Tetanospasmin"
+    ],
+    "Blocks passive sodium entry in nerve.",
+    0
+   ],
+   "system": "neuro",
+   "concept_id": "C0160",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0095"
+  },
+  {
+   "id": "G0158",
+   "q": [
+    "Acid suppressant with a strong effect on day 1 that partly wears off within days",
+    "H2-receptor antagonist",
+    [
+     "Proton pump inhibitor",
+     "Potassium-competitive acid blocker",
+     "Sucralfate"
+    ],
+    "Tachyphylaxis develops with continuous dosing.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0152",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0096"
+  },
+  {
+   "id": "G0159",
+   "q": [
+    "Acid suppressant whose effect builds over 3 to 5 days because each dose inactivates only actively secreting pumps",
+    "Proton pump inhibitor",
+    [
+     "H2-receptor antagonist",
+     "Antacid",
+     "Misoprostol"
+    ],
+    "Irreversible, acid-activated prodrug.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0159",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0096"
+  },
+  {
+   "id": "G0160",
+   "q": [
+    "Reversible H+/K+ ATPase inhibitor that needs no acid activation and works fully from the first dose",
+    "Vonoprazan",
+    [
+     "Omeprazole",
+     "Famotidine",
+     "Sucralfate"
+    ],
+    "A potassium-competitive acid blocker.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0163",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0097"
+  },
+  {
+   "id": "G0161",
+   "q": [
+    "Drug that reduces acid secretion triggered by vagal stimulation but not by histamine infusion",
+    "Atropine",
+    [
+     "Lansoprazole",
+     "Cimetidine",
+     "Bethanechol"
+    ],
+    "It blocks only the M3 input to the parietal cell.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0165",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0098"
+  },
+  {
+   "id": "G0162",
+   "q": [
+    "Drug class that blocks acid secretion equally whether driven by acetylcholine, histamine or gastrin",
+    "Proton pump inhibitors",
+    [
+     "H2-receptor antagonists",
+     "Muscarinic antagonists",
+     "Prostaglandin analogs"
+    ],
+    "They act at the final common step.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0159",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0098"
+  },
+  {
+   "id": "G0163",
+   "q": [
+    "Artery from which the cystic artery usually arises",
+    "Right hepatic artery",
+    [
+     "Gastroduodenal artery",
+     "Left hepatic artery",
+     "Right gastric artery"
+    ],
+    "So a Pringle clamp cuts off its flow.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0168",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0099"
+  },
+  {
+   "id": "G0164",
+   "q": [
+    "Liver bleeding that continues after the hepatoduodenal ligament is clamped comes from",
+    "Inferior vena cava or hepatic veins",
+    [
+     "Cystic artery",
+     "Portal vein",
+     "Proper hepatic artery"
+    ],
+    "Those three are all controlled by the clamp.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0167",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0099"
+  },
+  {
+   "id": "G0165",
+   "q": [
+    "Three structures in the hepatoduodenal ligament",
+    "Proper hepatic artery, portal vein, common bile duct",
+    [
+     "Hepatic veins, portal vein, cystic duct",
+     "Common hepatic artery, splenic vein, common bile duct",
+     "Proper hepatic artery, inferior vena cava, common bile duct"
+    ],
+    "The portal triad.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0169",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0100"
+  },
+  {
+   "id": "G0166",
+   "q": [
+    "Acid-suppressing drug class linked to osteoporotic hip fracture with long-term use",
+    "Proton pump inhibitors",
+    [
+     "Thiazide diuretics",
+     "Statins",
+     "Beta blockers"
+    ],
+    "Less calcium is absorbed at high gastric pH.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0170",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0101"
+  },
+  {
+   "id": "G0167",
+   "q": [
+    "Diuretic class that lowers urinary calcium and is associated with fewer fractures",
+    "Thiazides",
+    [
+     "Loop diuretics",
+     "Carbonic anhydrase inhibitors",
+     "Osmotic diuretics"
+    ],
+    "Loop diuretics increase calcium loss.",
+    0
+   ],
+   "system": "msk",
+   "concept_id": "C0171",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0101"
+  },
+  {
+   "id": "G0168",
+   "q": [
+    "Nutrient whose absorption improves when a PPI is added to pancreatic enzyme replacement",
+    "Fat",
+    [
+     "Iron",
+     "Calcium",
+     "Vitamin B12"
+    ],
+    "Acid inactivates replacement lipase; a higher gastric pH protects it.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0172",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0102"
+  },
+  {
+   "id": "G0169",
+   "q": [
+    "Electrolyte that can fall with long-term PPI therapy, causing tetany or arrhythmia",
+    "Magnesium",
+    [
+     "Sodium",
+     "Chloride",
+     "Phosphate"
+    ],
+    "PPIs also reduce calcium, iron and B12 absorption.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0170",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0102"
+  },
+  {
+   "id": "G0170",
+   "q": [
+    "Pancreatic tumor causing profuse watery diarrhea, hypokalemia and achlorhydria",
+    "VIPoma",
+    [
+     "Gastrinoma",
+     "Glucagonoma",
+     "Somatostatinoma"
+    ],
+    "Gastrinoma causes ulcers with high acid instead.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0175",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0103"
+  },
+  {
+   "id": "G0171",
+   "q": [
+    "Neuroendocrine tumor syndrome of flushing, diarrhea, wheezing and right-sided valve disease",
+    "Carcinoid syndrome",
+    [
+     "Zollinger-Ellison syndrome",
+     "VIPoma",
+     "Pheochromocytoma"
+    ],
+    "Serotonin-secreting tumor with liver metastases.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0173",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0104"
+  },
+  {
+   "id": "G0172",
+   "q": [
+    "Older adult with type 2 diabetes and many separate, raised, well-circumscribed brown plaques scattered over the back",
+    "Seborrheic keratoses",
+    [
+     "Acanthosis nigricans",
+     "Actinic keratoses",
+     "Lichen planus"
+    ],
+    "Diabetes is a distractor: acanthosis is velvety and flexural, not discrete plaques.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0130",
+   "decks": [
+    "msk",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1112-14"
+  },
+  {
+   "id": "G0173",
+   "q": [
+    "Sudden crop of numerous stuck-on brown lesions on the trunk plus early satiety and a left supraclavicular node",
+    "Leser-Trelat sign",
+    [
+     "Malignant acanthosis nigricans",
+     "Neurofibromatosis",
+     "Metastatic melanoma"
+    ],
+    "Explosive seborrheic keratoses signal GI adenocarcinoma.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0130",
+   "decks": [
+    "msk",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "7649-14"
+  },
+  {
+   "id": "G0174",
+   "q": [
+    "Gross appearance expected when a gastric biopsy shows signet ring cells",
+    "Diffuse thickening and infiltration of the stomach wall",
+    [
+     "Progressive mucosal atrophy",
+     "Exophytic mass filling the lumen",
+     "Giant rugae with acid hypersecretion"
+    ],
+    "Linitis plastica.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0143",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "307-14"
+  },
+  {
+   "id": "G0175",
+   "q": [
+    "Brisk NONpulsatile bleeding from behind the liver persists after a Pringle maneuver: source",
+    "Inferior vena cava",
+    [
+     "Cystic artery",
+     "Portal vein",
+     "Hepatic artery"
+    ],
+    "Venous, and outside the clamped ligament.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0167",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "10583-14"
+  },
+  {
+   "id": "G0176",
+   "q": [
+    "Internal malignancy classically signalled by the Leser-Trelat sign",
+    "Gastric adenocarcinoma",
+    [
+     "Small cell lung carcinoma",
+     "Renal cell carcinoma",
+     "Hepatocellular carcinoma"
+    ],
+    "Sudden eruption of many seborrheic keratoses.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0130",
+   "decks": [
+    "msk"
+   ],
+   "src": "core",
+   "ref": "C0130"
+  },
+  {
+   "id": "G0177",
+   "q": [
+    "Adhesion protein lost in diffuse-type (signet ring) gastric carcinoma",
+    "E-cadherin",
+    [
+     "Desmoglein",
+     "Integrin beta-2",
+     "Claudin"
+    ],
+    "CDH1; germline mutations cause hereditary diffuse gastric cancer.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0143",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0143"
+  },
+  {
+   "id": "G0178",
+   "q": [
+    "Maneuver that clamps the hepatoduodenal ligament to control hepatic inflow",
+    "Pringle maneuver",
+    [
+     "Kocher maneuver",
+     "Valsalva maneuver",
+     "Heimlich maneuver"
+    ],
+    "Occludes the hepatic artery and portal vein.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0167",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0167"
   }
  ]
 }
