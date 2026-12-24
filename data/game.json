@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:26:36",
+ "generated_at": "2026-12-23T19:12:29",
  "systems": {
   "neuro": {
    "n": "Behavioral & Neuro",
@@ -27,6 +27,10 @@
   },
   "gi": {
    "n": "GI",
+   "s": ""
+  },
+  "cardio": {
+   "n": "Cardio",
    "s": ""
   }
  },
@@ -5402,6 +5406,1824 @@
    ],
    "src": "core",
    "ref": "C0230"
+  },
+  {
+   "id": "G0250",
+   "q": [
+    "Enlarged heart chamber that presses on the esophagus in mitral stenosis",
+    "Left atrium",
+    [
+     "Right atrium",
+     "Left ventricle",
+     "Right ventricle"
+    ],
+    "It is the most posterior chamber.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0236",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0157"
+  },
+  {
+   "id": "G0251",
+   "q": [
+    "Heart chamber just behind the sternum, most exposed to a stab wound",
+    "Right ventricle",
+    [
+     "Left atrium",
+     "Left ventricle",
+     "Right atrium"
+    ],
+    "It forms most of the anterior surface.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0237",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0157"
+  },
+  {
+   "id": "G0252",
+   "q": [
+    "Flaccid anal sphincter PLUS stool that will not leave the distal colon: site of injury",
+    "S2-S4 nerve roots",
+    [
+     "Pudendal nerve",
+     "Vagus nerve",
+     "Thoracic spinal cord"
+    ],
+    "Somatic and parasympathetic fibers are both lost.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0239",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0158"
+  },
+  {
+   "id": "G0253",
+   "q": [
+    "Nerve of the external anal sphincter, blocked near the ischial spine",
+    "Pudendal nerve",
+    [
+     "Pelvic splanchnic nerves",
+     "Obturator nerve",
+     "Inferior gluteal nerve"
+    ],
+    "Somatic S2-S4; it has no role in colonic peristalsis.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0240",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0158"
+  },
+  {
+   "id": "G0254",
+   "q": [
+    "Anal sphincter tone long after a complete thoracic cord injury",
+    "Increased",
+    [
+     "Decreased",
+     "Absent",
+     "Alternating"
+    ],
+    "Upper motor neuron lesion; sacral reflexes are intact.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0241",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0159"
+  },
+  {
+   "id": "G0255",
+   "q": [
+    "Last part of the gut reached by vagal parasympathetics",
+    "Near the splenic flexure",
+    [
+     "Ligament of Treitz",
+     "Ileocecal valve",
+     "Pectinate line"
+    ],
+    "Pelvic splanchnics (S2-S4) take over from there.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0242",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0160"
+  },
+  {
+   "id": "G0256",
+   "q": [
+    "Severe chest pain, neck crepitus and mediastinal air after forceful vomiting",
+    "Boerhaave syndrome",
+    [
+     "Mallory-Weiss tear",
+     "Achalasia",
+     "Esophageal varices"
+    ],
+    "Transmural rupture; a surgical emergency.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0243",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0161"
+  },
+  {
+   "id": "G0257",
+   "q": [
+    "Depth of the tear in Mallory-Weiss syndrome",
+    "Mucosa",
+    [
+     "Full thickness",
+     "Muscularis propria",
+     "Adventitia"
+    ],
+    "Partial tear at the gastroesophageal junction that bleeds.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0228",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0161"
+  },
+  {
+   "id": "G0258",
+   "q": [
+    "Acid-base change after days of repeated vomiting",
+    "Metabolic alkalosis",
+    [
+     "Normal anion gap metabolic acidosis",
+     "High anion gap metabolic acidosis",
+     "Respiratory alkalosis"
+    ],
+    "Gastric hydrochloric acid is lost.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0009",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0162"
+  },
+  {
+   "id": "G0259",
+   "q": [
+    "Acid-base change after prolonged diarrhea",
+    "Normal anion gap metabolic acidosis",
+    [
+     "Metabolic alkalosis",
+     "High anion gap metabolic acidosis",
+     "Respiratory acidosis"
+    ],
+    "Bicarbonate is lost in stool.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0010",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0162"
+  },
+  {
+   "id": "G0260",
+   "q": [
+    "Hemidiaphragm that sits high and moves up during a sniff: nerve injured",
+    "Phrenic nerve",
+    [
+     "Vagus nerve",
+     "Long thoracic nerve",
+     "Recurrent laryngeal nerve"
+    ],
+    "C3-C5 supplies the diaphragm.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0245",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0163"
+  },
+  {
+   "id": "G0261",
+   "q": [
+    "Newborn with respiratory distress and bowel in the left chest through a posterolateral defect",
+    "Bochdalek hernia",
+    [
+     "Sliding hiatal hernia",
+     "Paraesophageal hernia",
+     "Gastroschisis"
+    ],
+    "The pleuroperitoneal membrane fails to close; lungs are hypoplastic.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0246",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0164"
+  },
+  {
+   "id": "G0262",
+   "q": [
+    "Hiatal hernia in which the gastroesophageal junction moves into the chest",
+    "Sliding hernia",
+    [
+     "Paraesophageal hernia",
+     "Bochdalek hernia",
+     "Morgagni hernia"
+    ],
+    "Most common type; causes reflux.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0244",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0165"
+  },
+  {
+   "id": "G0263",
+   "q": [
+    "Opening through which bowel can herniate into the lesser sac",
+    "Omental (epiploic) foramen",
+    [
+     "Esophageal hiatus",
+     "Deep inguinal ring",
+     "Obturator foramen"
+    ],
+    "Also called the foramen of Winslow.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0247",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0166"
+  },
+  {
+   "id": "G0264",
+   "q": [
+    "Portal vein tributary that feeds esophageal varices",
+    "Left gastric vein",
+    [
+     "Splenic vein",
+     "Paraumbilical vein",
+     "Superior rectal vein"
+    ],
+    "It connects with esophageal veins that drain to the azygos system.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0248",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0167"
+  },
+  {
+   "id": "G0265",
+   "q": [
+    "Portal veins that open to form caput medusae",
+    "Paraumbilical veins",
+    [
+     "Left gastric veins",
+     "Superior rectal veins",
+     "Middle colic veins"
+    ],
+    "They drain into the superficial epigastric veins.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0250",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0167"
+  },
+  {
+   "id": "G0266",
+   "q": [
+    "Veins that join behind the pancreatic neck to form the portal vein",
+    "Splenic and superior mesenteric",
+    [
+     "Left gastric and renal",
+     "Inferior mesenteric and left renal",
+     "Hepatic and splenic"
+    ],
+    "The inferior mesenteric usually enters the splenic vein.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0249",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0168"
+  },
+  {
+   "id": "G0267",
+   "q": [
+    "Hematemesis with jaundice, ascites and a palpable spleen",
+    "Esophageal varices",
+    [
+     "Mallory-Weiss tear",
+     "Boerhaave syndrome",
+     "Pill esophagitis"
+    ],
+    "Portal hypertension from cirrhosis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0248",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0169"
+  },
+  {
+   "id": "G0268",
+   "q": [
+    "Direct cause of a longitudinal mucosal tear at the gastroesophageal junction",
+    "Sudden rise in intraabdominal pressure",
+    [
+     "Chronic acid reflux",
+     "Portal hypertension",
+     "Mucosal ischemia"
+    ],
+    "Retching is the usual trigger.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0228",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0170"
+  },
+  {
+   "id": "G0269",
+   "q": [
+    "Atopic young adult with food impaction and dense eosinophils on esophageal biopsy",
+    "Eosinophilic esophagitis",
+    [
+     "Reflux esophagitis",
+     "Achalasia",
+     "Pill esophagitis"
+    ],
+    "Reflux shows only scattered eosinophils.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0253",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0171"
+  },
+  {
+   "id": "G0270",
+   "q": [
+    "Basal zone hyperplasia, long papillae and a few eosinophils in the esophagus",
+    "Reflux esophagitis",
+    [
+     "Eosinophilic esophagitis",
+     "HSV esophagitis",
+     "Candida esophagitis"
+    ],
+    "Improves with acid suppression.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0099",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0171"
+  },
+  {
+   "id": "G0271",
+   "q": [
+    "Single discrete ulcer at the level of the aortic arch in a patient taking doxycycline",
+    "Pill esophagitis",
+    [
+     "Reflux esophagitis",
+     "CMV esophagitis",
+     "Barrett esophagus"
+    ],
+    "Drink water and stay upright to prevent it.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0255",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0172"
+  },
+  {
+   "id": "G0272",
+   "q": [
+    "Wall layer missing from a sigmoid diverticulum",
+    "Muscularis propria",
+    [
+     "Mucosa",
+     "Submucosa",
+     "Epithelium"
+    ],
+    "It is a false (pulsion) diverticulum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0256",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0173"
+  },
+  {
+   "id": "G0273",
+   "q": [
+    "Diverticulum that contains all wall layers and may hold ectopic gastric mucosa",
+    "Meckel diverticulum",
+    [
+     "Zenker diverticulum",
+     "Sigmoid diverticulum",
+     "Epiphrenic diverticulum"
+    ],
+    "Remnant of the vitelline duct in the ileum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0173"
+  },
+  {
+   "id": "G0274",
+   "q": [
+    "Common cause of painless brisk hematochezia in an older adult with many colonic outpouchings",
+    "Diverticulosis",
+    [
+     "Ulcerative colitis",
+     "Hemorrhoids",
+     "Ischemic colitis"
+    ],
+    "Bleeding comes from a vasa recta arteriole.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0256",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0174"
+  },
+  {
+   "id": "G0275",
+   "q": [
+    "Newborn who fails to pass meconium; rectal biopsy has no ganglion cells",
+    "Hirschsprung disease",
+    [
+     "Meckel diverticulum",
+     "Intussusception",
+     "Diverticulosis"
+    ],
+    "Neural crest cells did not reach the distal colon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0258",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0175"
+  },
+  {
+   "id": "G0276",
+   "q": [
+    "Toxin injected into the lower esophageal sphincter to treat achalasia",
+    "Botulinum toxin",
+    [
+     "Tetanospasmin",
+     "Tetrodotoxin",
+     "Pertussis toxin"
+    ],
+    "It blocks acetylcholine release.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0259",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0176"
+  },
+  {
+   "id": "G0277",
+   "q": [
+    "Effect of neostigmine on lower esophageal sphincter tone",
+    "Increases",
+    [
+     "Decreases",
+     "No change",
+     "Abolishes"
+    ],
+    "More acetylcholine reaches muscarinic receptors.",
+    0
+   ],
+   "system": "neuro",
+   "concept_id": "C0260",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0176"
+  },
+  {
+   "id": "G0278",
+   "q": [
+    "Absent distal peristalsis with a LOW-pressure lower esophageal sphincter",
+    "Systemic sclerosis",
+    [
+     "Achalasia",
+     "Diffuse esophageal spasm",
+     "Chagas disease"
+    ],
+    "Smooth muscle atrophy and fibrosis cause reflux.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0262",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0177"
+  },
+  {
+   "id": "G0279",
+   "q": [
+    "Absent distal peristalsis with a HIGH-pressure sphincter that does not relax",
+    "Achalasia",
+    [
+     "Systemic sclerosis",
+     "Reflux disease",
+     "Esophageal stricture"
+    ],
+    "Bird-beak narrowing on barium.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0252",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0177"
+  },
+  {
+   "id": "G0280",
+   "q": [
+    "Intermittent chest pain with simultaneous repeated esophageal contractions",
+    "Diffuse esophageal spasm",
+    [
+     "Achalasia",
+     "Systemic sclerosis",
+     "Zenker diverticulum"
+    ],
+    "Corkscrew appearance on barium.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0273",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0190"
+  },
+  {
+   "id": "G0281",
+   "q": [
+    "Slowly worsening dysphagia for solids only, after years of reflux",
+    "Peptic stricture",
+    [
+     "Achalasia",
+     "Systemic sclerosis",
+     "Diffuse esophageal spasm"
+    ],
+    "Narrowing blocks solids first; motility disorders affect both.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0274",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0191"
+  },
+  {
+   "id": "G0282",
+   "q": [
+    "Failure of the upper esophageal sphincter to relax predisposes to which outpouching",
+    "Zenker diverticulum",
+    [
+     "Meckel diverticulum",
+     "Epiphrenic diverticulum",
+     "Traction diverticulum"
+    ],
+    "Cricopharyngeal dysfunction raises pharyngeal pressure.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0272",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0192"
+  },
+  {
+   "id": "G0283",
+   "q": [
+    "Infection that causes secondary achalasia, megacolon and cardiomyopathy",
+    "Trypanosoma cruzi",
+    [
+     "Schistosoma mansoni",
+     "Clostridium botulinum",
+     "Leishmania donovani"
+    ],
+    "It destroys the enteric plexuses.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0263",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0188"
+  },
+  {
+   "id": "G0284",
+   "q": [
+    "Esophageal cancer type linked to long-standing achalasia",
+    "Squamous cell carcinoma",
+    [
+     "Adenocarcinoma",
+     "Leiomyosarcoma",
+     "Carcinoid tumor"
+    ],
+    "Barrett esophagus leads to adenocarcinoma instead.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0252",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0201"
+  },
+  {
+   "id": "G0285",
+   "q": [
+    "Freshwater fluke whose eggs cause periportal fibrosis and portal hypertension",
+    "Schistosoma mansoni",
+    [
+     "Trypanosoma cruzi",
+     "Taenia solium",
+     "Clonorchis sinensis"
+    ],
+    "Snails are the intermediate host.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0267",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0178"
+  },
+  {
+   "id": "G0286",
+   "q": [
+    "Vector of Chagas disease, found in thatch and adobe walls",
+    "Triatomine bug",
+    [
+     "Sandfly",
+     "Tsetse fly",
+     "Anopheles mosquito"
+    ],
+    "The parasite is in its feces.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0263",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0178"
+  },
+  {
+   "id": "G0287",
+   "q": [
+    "New seizures and calcified brain cysts in a patient from rural Latin America",
+    "Neurocysticercosis",
+    [
+     "Chagas disease",
+     "Toxoplasmosis",
+     "Lyme disease"
+    ],
+    "Larvae of Taenia solium.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0265",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0179"
+  },
+  {
+   "id": "G0288",
+   "q": [
+    "Infection that causes ascending aortic aneurysm through vasa vasorum damage",
+    "Tertiary syphilis",
+    [
+     "Chagas disease",
+     "Lyme disease",
+     "Rheumatic fever"
+    ],
+    "Obliterative endarteritis weakens the wall.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0264",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0180"
+  },
+  {
+   "id": "G0289",
+   "q": [
+    "Tick-borne infection that can lead to arthritis of a knee months later",
+    "Lyme disease",
+    [
+     "Chagas disease",
+     "Babesiosis",
+     "Tertiary syphilis"
+    ],
+    "Borrelia burgdorferi, carried by Ixodes ticks.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0266",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0181"
+  },
+  {
+   "id": "G0290",
+   "q": [
+    "Diplopia and dysphagia followed by descending flaccid paralysis",
+    "Botulism",
+    [
+     "Guillain-Barre syndrome",
+     "Chagas disease",
+     "Tetanus"
+    ],
+    "Presynaptic acetylcholine release is blocked.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0259",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0189"
+  },
+  {
+   "id": "G0291",
+   "q": [
+    "Osteoporosis drug that raises the risk of venous thromboembolism",
+    "Raloxifene",
+    [
+     "Alendronate",
+     "Denosumab",
+     "Teriparatide"
+    ],
+    "Selective estrogen receptor modulator.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0270",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0182"
+  },
+  {
+   "id": "G0292",
+   "q": [
+    "Osteoporosis drug that must be taken with water while staying upright",
+    "Alendronate",
+    [
+     "Raloxifene",
+     "Calcitonin",
+     "Denosumab"
+    ],
+    "It can cause pill esophagitis.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0268",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0182"
+  },
+  {
+   "id": "G0293",
+   "q": [
+    "Drug class linked to osteonecrosis of the jaw and atypical femur fractures",
+    "Bisphosphonates",
+    [
+     "Proton pump inhibitors",
+     "Thiazide diuretics",
+     "Selective estrogen receptor modulators"
+    ],
+    "They suppress bone remodeling.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0268",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0183"
+  },
+  {
+   "id": "G0294",
+   "q": [
+    "Drug of choice for esophageal candidiasis",
+    "Fluconazole",
+    [
+     "Acyclovir",
+     "Ganciclovir",
+     "Omeprazole"
+    ],
+    "Look for white plaques and pseudohyphae.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0039",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0184"
+  },
+  {
+   "id": "G0295",
+   "q": [
+    "Mechanism by which tetracyclines cause esophageal ulcers",
+    "Direct contact injury",
+    [
+     "Lower sphincter tone",
+     "T-cell suppression",
+     "Excess gastric acid"
+    ],
+    "Potassium chloride and bisphosphonates do the same.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0255",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0185"
+  },
+  {
+   "id": "G0296",
+   "q": [
+    "Large, shallow LINEAR ulcers in the distal esophagus of a transplant recipient",
+    "CMV esophagitis",
+    [
+     "HSV esophagitis",
+     "Candida esophagitis",
+     "Pill esophagitis"
+    ],
+    "Enlarged cells with inclusions; give ganciclovir.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0036",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0193"
+  },
+  {
+   "id": "G0297",
+   "q": [
+    "Small PUNCHED-OUT esophageal ulcers with multinucleated cells",
+    "HSV esophagitis",
+    [
+     "CMV esophagitis",
+     "Candida esophagitis",
+     "Eosinophilic esophagitis"
+    ],
+    "Cowdry type A inclusions.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0254",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0193"
+  },
+  {
+   "id": "G0298",
+   "q": [
+    "Drug for esophagitis with Cowdry type A inclusions",
+    "Acyclovir",
+    [
+     "Fluconazole",
+     "Ganciclovir",
+     "Tenofovir"
+    ],
+    "Herpes simplex virus.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0254",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0204"
+  },
+  {
+   "id": "G0299",
+   "q": [
+    "Yeast with a thick polysaccharide capsule that causes meningitis in AIDS",
+    "Cryptococcus neoformans",
+    [
+     "Candida albicans",
+     "Histoplasma capsulatum",
+     "Coccidioides immitis"
+    ],
+    "Candida has no capsule.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0275",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0194"
+  },
+  {
+   "id": "G0300",
+   "q": [
+    "Multiple ring-enhancing brain lesions in a patient with AIDS",
+    "Toxoplasma gondii",
+    [
+     "Cryptococcus neoformans",
+     "Cytomegalovirus",
+     "Babesia microti"
+    ],
+    "Treat with pyrimethamine and sulfadiazine.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0278",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0195"
+  },
+  {
+   "id": "G0301",
+   "q": [
+    "Keratin pearls and intercellular bridges in an esophageal mass",
+    "Squamous cell carcinoma",
+    [
+     "Adenocarcinoma",
+     "Barrett esophagus",
+     "Leiomyoma"
+    ],
+    "Usually upper or middle esophagus.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0140",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0186"
+  },
+  {
+   "id": "G0302",
+   "q": [
+    "Goblet cells in a lower esophageal biopsy",
+    "Barrett esophagus",
+    [
+     "Normal esophagus",
+     "Squamous cell carcinoma",
+     "Eosinophilic esophagitis"
+    ],
+    "Intestinal metaplasia from chronic reflux.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0099",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0186"
+  },
+  {
+   "id": "G0303",
+   "q": [
+    "Most common benign tumor of the esophagus",
+    "Leiomyoma",
+    [
+     "Lipoma",
+     "Squamous papilloma",
+     "Hemangioma"
+    ],
+    "Bundles of bland smooth muscle cells.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0271",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0187"
+  },
+  {
+   "id": "G0304",
+   "q": [
+    "Esophageal cancer promoted by obesity",
+    "Adenocarcinoma",
+    [
+     "Squamous cell carcinoma",
+     "Leiomyosarcoma",
+     "Lymphoma"
+    ],
+    "Obesity increases reflux.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0099",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0196"
+  },
+  {
+   "id": "G0305",
+   "q": [
+    "Nodes that MIDDLE-third esophageal cancer usually reaches first",
+    "Mediastinal",
+    [
+     "Celiac",
+     "Inguinal",
+     "Submental"
+    ],
+    "Distal cancers drain to gastric and celiac nodes.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0098",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0196"
+  },
+  {
+   "id": "G0306",
+   "q": [
+    "Organ whose adenocarcinoma risk rises with H pylori infection",
+    "Stomach",
+    [
+     "Esophagus",
+     "Pancreas",
+     "Colon"
+    ],
+    "It does not raise esophageal cancer risk.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0114",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0197"
+  },
+  {
+   "id": "G0307",
+   "q": [
+    "Gastric spindle cell tumor positive for CD117",
+    "Gastrointestinal stromal tumor",
+    [
+     "Leiomyoma",
+     "Schwannoma",
+     "Carcinoid tumor"
+    ],
+    "KIT mutation; imatinib.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0280",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0198"
+  },
+  {
+   "id": "G0308",
+   "q": [
+    "Upper GI lymphoma that can regress after H pylori treatment",
+    "Gastric MALT lymphoma",
+    [
+     "Esophageal lymphoma",
+     "Burkitt lymphoma",
+     "Mantle cell lymphoma"
+    ],
+    "Chronic antigen stimulation drives it.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0114",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0200"
+  },
+  {
+   "id": "G0309",
+   "q": [
+    "Reversible replacement of one mature cell type by another",
+    "Metaplasia",
+    [
+     "Dysplasia",
+     "Hyperplasia",
+     "Anaplasia"
+    ],
+    "Barrett esophagus is an example.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0281",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0202"
+  },
+  {
+   "id": "G0310",
+   "q": [
+    "Disordered growth with atypical nuclei that has not yet invaded",
+    "Dysplasia",
+    [
+     "Metaplasia",
+     "Hypertrophy",
+     "Hyperplasia"
+    ],
+    "The step between metaplasia and cancer.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0282",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0202"
+  },
+  {
+   "id": "G0311",
+   "q": [
+    "Epithelium that replaces ciliated columnar cells in a smoker's bronchi",
+    "Stratified squamous",
+    [
+     "Simple cuboidal",
+     "Transitional",
+     "Intestinal columnar"
+    ],
+    "Tougher, but mucus clearance is lost.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0281",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0203"
+  },
+  {
+   "id": "G0312",
+   "q": [
+    "Adaptation of heart muscle cells in aortic stenosis",
+    "Hypertrophy",
+    [
+     "Hyperplasia",
+     "Metaplasia",
+     "Atrophy"
+    ],
+    "Cells get larger; they do not divide.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0283",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0203"
+  },
+  {
+   "id": "G0313",
+   "q": [
+    "Structure seen best by a mid-esophageal echo probe facing FORWARD",
+    "Left atrium",
+    [
+     "Descending aorta",
+     "Right ventricle",
+     "Left ventricle"
+    ],
+    "It touches the esophagus.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0236",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0205"
+  },
+  {
+   "id": "G0314",
+   "q": [
+    "Structure seen best by a mid-esophageal echo probe facing BACKWARD",
+    "Descending aorta",
+    [
+     "Left atrium",
+     "Pulmonary trunk",
+     "Pulmonary veins"
+    ],
+    "Useful for finding dissection.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0284",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0205"
+  },
+  {
+   "id": "G0315",
+   "q": [
+    "Large mediastinal vein whose compression causes facial swelling and distended neck veins",
+    "Superior vena cava",
+    [
+     "Inferior vena cava",
+     "Azygos vein",
+     "Left renal vein"
+    ],
+    "Often from lung cancer.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0285",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0206"
+  },
+  {
+   "id": "G0316",
+   "q": [
+    "Vessels that carry oxygenated blood into the left atrium",
+    "Pulmonary veins",
+    [
+     "Pulmonary arteries",
+     "Coronary sinus",
+     "Venae cavae"
+    ],
+    "Their openings are a common source of atrial fibrillation.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0238",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0207"
+  },
+  {
+   "id": "G0317",
+   "q": [
+    "Single gastric ulcer with a heaped-up irregular border and atypical glands",
+    "Gastric adenocarcinoma",
+    [
+     "Zollinger-Ellison syndrome",
+     "NSAID ulcer",
+     "Stress ulcer"
+    ],
+    "Benign ulcers have clean, regular edges.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0096",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0208"
+  },
+  {
+   "id": "G0318",
+   "q": [
+    "Multiple recurrent duodenal ulcers with chronic diarrhea and clean ulcer bases",
+    "Gastrinoma",
+    [
+     "Gastric adenocarcinoma",
+     "Gastric lymphoma",
+     "Crohn disease"
+    ],
+    "Check for multiple endocrine neoplasia type 1.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0100",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0208"
+  },
+  {
+   "id": "G0319",
+   "q": [
+    "Stain that identifies an anaplastic tumor as lymphoma",
+    "CD45",
+    [
+     "Cytokeratin",
+     "Desmin",
+     "S100"
+    ],
+    "Leukocyte common antigen; CD20 marks B cells.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0289",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0209"
+  },
+  {
+   "id": "G0320",
+   "q": [
+    "Tumor that stains for S100 and HMB-45",
+    "Melanoma",
+    [
+     "Carcinoma",
+     "Lymphoma",
+     "Rhabdomyosarcoma"
+    ],
+    "HMB-45 marks premelanosomes.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0134",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0210"
+  },
+  {
+   "id": "G0321",
+   "q": [
+    "Tumor origin suggested by CD31 and von Willebrand factor staining",
+    "Endothelium",
+    [
+     "Epithelium",
+     "Skeletal muscle",
+     "Glia"
+    ],
+    "Angiosarcoma.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0288",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0211"
+  },
+  {
+   "id": "G0322",
+   "q": [
+    "Stains used for small cell lung carcinoma and carcinoid tumors",
+    "Chromogranin and synaptophysin",
+    [
+     "Desmin and myogenin",
+     "CD45 and CD20",
+     "S100 and HMB-45"
+    ],
+    "Neuroendocrine granule and vesicle proteins.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0291",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0212"
+  },
+  {
+   "id": "G0323",
+   "q": [
+    "Enzyme marker that shows acute leukemia is myeloid",
+    "Myeloperoxidase",
+    [
+     "Terminal deoxynucleotidyl transferase",
+     "CD20",
+     "CD3"
+    ],
+    "Auer rods contain it.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0290",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0213"
+  },
+  {
+   "id": "G0324",
+   "q": [
+    "Target of trastuzumab",
+    "HER2",
+    [
+     "Estrogen receptor",
+     "VEGF",
+     "CD20"
+    ],
+    "Receptor tyrosine kinase of the EGFR family.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0292",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0214"
+  },
+  {
+   "id": "G0325",
+   "q": [
+    "Breast cancer receptors that sit inside the cell and act on gene transcription",
+    "Estrogen and progesterone receptors",
+    [
+     "HER2 and EGFR",
+     "VEGF and PDGF receptors",
+     "Toll-like receptors"
+    ],
+    "Treated with tamoxifen or aromatase inhibitors.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0293",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0214"
+  },
+  {
+   "id": "G0326",
+   "q": [
+    "Constipation from a still distal colon and a lax anal sphincter after trauma",
+    "Sacral nerve root injury",
+    [
+     "Pudendal nerve injury",
+     "Vagal injury",
+     "Cervical cord injury"
+    ],
+    "The pudendal nerve explains only the sphincter.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0239",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "20056-17"
+  },
+  {
+   "id": "G0327",
+   "q": [
+    "Change that lets the proximal stomach slide through the esophageal hiatus",
+    "Lax phrenoesophageal membrane",
+    [
+     "Phrenic nerve paralysis",
+     "Open pleuroperitoneal canal",
+     "Barrett metaplasia"
+    ],
+    "Paralysis lifts the diaphragm but opens no path.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0244",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "14880-17"
+  },
+  {
+   "id": "G0328",
+   "q": [
+    "Risk factor for a distal esophageal mass surrounded by salmon-colored mucosa",
+    "Obesity",
+    [
+     "Helicobacter pylori infection",
+     "Very hot drinks",
+     "Alcohol use"
+    ],
+    "Reflux drives it; H pylori is a gastric risk.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0099",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "14879-17"
+  },
+  {
+   "id": "G0329",
+   "q": [
+    "Vessel directly behind the esophagus at the level of the heart",
+    "Descending aorta",
+    [
+     "Superior vena cava",
+     "Pulmonary trunk",
+     "Ascending aorta"
+    ],
+    "The superior vena cava is in front and to the right.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0284",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "8333-17"
+  },
+  {
+   "id": "G0330",
+   "q": [
+    "Risk factor for an antral ulcer with heaped-up edges and intestinal-type glands",
+    "Salt-preserved foods",
+    [
+     "Gastrin-secreting tumor",
+     "NSAID use",
+     "Very hot drinks"
+    ],
+    "It is cancer; a gastrinoma causes benign ulcers.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0096",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "14915-17"
+  },
+  {
+   "id": "G0331",
+   "q": [
+    "Nerves that carry S2-S4 parasympathetics to the distal colon",
+    "Pelvic splanchnic nerves",
+    [
+     "Pudendal nerves",
+     "Lumbar splanchnic nerves",
+     "Hypogastric nerves"
+    ],
+    "They also supply the bladder and erection.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0239",
+   "decks": [
+    "neuro"
+   ],
+   "src": "core",
+   "ref": "C0239"
+  },
+  {
+   "id": "G0332",
+   "q": [
+    "Hiatal hernia with the fundus beside the esophagus and the junction in place",
+    "Paraesophageal hernia",
+    [
+     "Sliding hernia",
+     "Bochdalek hernia",
+     "Lesser sac hernia"
+    ],
+    "Risk of gastric volvulus.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0244",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0244"
+  },
+  {
+   "id": "G0333",
+   "q": [
+    "How obesity promotes Barrett esophagus",
+    "Raises intragastric pressure and reflux",
+    [
+     "Impairs esophageal peristalsis",
+     "Reduces gastric acid",
+     "Thickens the lower sphincter"
+    ],
+    "It also makes hiatal hernia more likely.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0099",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0099"
+  },
+  {
+   "id": "G0334",
+   "q": [
+    "Front-to-back order at the level of the heart",
+    "Left atrium, esophagus, descending aorta",
+    [
+     "Esophagus, left atrium, descending aorta",
+     "Descending aorta, left atrium, esophagus",
+     "Left atrium, descending aorta, esophagus"
+    ],
+    "The vertebral column is behind the aorta.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0284",
+   "decks": [
+    "cardio"
+   ],
+   "src": "core",
+   "ref": "C0284"
+  },
+  {
+   "id": "G0335",
+   "q": [
+    "Left supraclavicular node enlarged by gastric cancer",
+    "Virchow node",
+    [
+     "Node of Cloquet",
+     "Sister Mary Joseph nodule",
+     "Delphian node"
+    ],
+    "The thoracic duct drains there.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0096",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0096"
   }
  ]
 }

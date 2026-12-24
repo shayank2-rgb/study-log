@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:26:36",
+ "generated_at": "2026-12-23T19:12:29",
  "questions": [
   {
    "id": "P0001",
@@ -652,6 +652,241 @@
    "system": "Multisystem Processes & Disorders",
    "system_key": "multi",
    "system_short": "Multisystem"
+  },
+  {
+   "id": "P0015",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0239",
+    "C0240"
+   ],
+   "source_qids": [
+    20056
+   ],
+   "stem": "A 52-year-old woman undergoes resection of a sacral chordoma during which the S2-S4 nerve roots on both sides are sacrificed. Six weeks later she has a bowel movement only with suppositories and soils her underwear between them. Digital examination shows a weak voluntary squeeze. Radiopaque markers swallowed 5 days earlier have passed normally through the ascending and transverse colon but are retained in the descending and sigmoid colon. Loss of which of the following best explains the retained markers?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Inhibitory nitric oxide neurons of the myenteric plexus",
+     "why": "These neurons lie in the gut wall and survive division of the sacral roots; their loss in the lower esophagus causes achalasia."
+    },
+    {
+     "letter": "B",
+     "text": "Preganglionic parasympathetic fibers in the pelvic splanchnic nerves",
+     "why": "Correct: S2-S4 parasympathetics drive peristalsis beyond the splenic flexure."
+    },
+    {
+     "letter": "C",
+     "text": "Preganglionic parasympathetic fibers in the vagus nerve",
+     "why": "The vagus supplies the gut only to about the splenic flexure, and that part of the colon is moving normally."
+    },
+    {
+     "letter": "D",
+     "text": "Somatic motor fibers in the pudendal nerve",
+     "why": "Loss explains the weak squeeze and soiling, but the pudendal nerve does not move stool through the colon."
+    },
+    {
+     "letter": "E",
+     "text": "Sympathetic fibers from the lumbar splanchnic nerves",
+     "why": "Sympathetic input slows the colon, so losing it would not cause retention, and these fibers arise from L1-L2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The S2-S4 roots carry two sets of fibers. The parasympathetic fibers leave as pelvic splanchnic nerves and stimulate peristalsis from the splenic flexure to the rectum; the somatic fibers form the pudendal nerve and close the external anal sphincter. Losing both gives left-sided colonic stasis plus a weak sphincter. An isolated pudendal nerve injury would weaken the sphincter but leave colonic transit normal.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Sacral cord or root injury S2-S4 (constipation plus flaccid anal sphincter)",
+   "discipline": "Anatomy",
+   "system": "Behavioral Health & Nervous Systems/Special Senses",
+   "system_key": "neuro",
+   "system_short": "Behavioral & Neuro"
+  },
+  {
+   "id": "P0016",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0244",
+    "C0245"
+   ],
+   "source_qids": [
+    14880
+   ],
+   "stem": "A 69-year-old woman has had fullness and shortness of breath after meals for a year. She seldom has heartburn. A chest radiograph shows a rounded density with an air-fluid level behind the heart, and both hemidiaphragms are at normal height. Fluoroscopy shows normal downward movement of both hemidiaphragms during a sniff. On barium swallow the gastroesophageal junction is at its normal level below the diaphragm, and the gastric fundus lies in the chest beside the esophagus. Which of the following is the most likely underlying abnormality?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Circumferential laxity of the phrenoesophageal membrane",
+     "why": "This produces a sliding hernia, in which the gastroesophageal junction itself moves up and reflux is prominent."
+    },
+    {
+     "letter": "B",
+     "text": "Failure of the pleuroperitoneal membrane to close",
+     "why": "This is a congenital posterolateral (Bochdalek) hernia, usually found in newborns with respiratory distress."
+    },
+    {
+     "letter": "C",
+     "text": "Replacement of distal esophageal squamous cells by columnar cells",
+     "why": "Barrett esophagus moves the squamocolumnar junction, but no part of the stomach enters the chest."
+    },
+    {
+     "letter": "D",
+     "text": "Focal defect in the phrenoesophageal membrane",
+     "why": "Correct: the fundus passes through the defect while the junction stays in place (paraesophageal hernia)."
+    },
+    {
+     "letter": "E",
+     "text": "Injury to motor fibers arising from C3-C5",
+     "why": "Phrenic nerve palsy raises a hemidiaphragm that moves paradoxically on sniffing; here both sides move normally."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The phrenoesophageal membrane anchors the distal esophagus at the hiatus. When a focal defect opens, the fundus can roll up beside the esophagus while the gastroesophageal junction stays below the diaphragm; this paraesophageal hernia causes postprandial fullness and dyspnea and can twist (gastric volvulus). General laxity of the same membrane lets the junction slide upward instead and causes reflux. Phrenic nerve injury affects the muscle, not the membrane, and nothing passes through the hiatus.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Hiatal hernia (sliding: lax phrenoesophageal membrane; paraesophageal: membrane defect)",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0017",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0099",
+    "C0114"
+   ],
+   "source_qids": [
+    14879
+   ],
+   "stem": "A 59-year-old man has an upper endoscopy because of 20 years of heartburn. Tongues of salmon-colored mucosa extend 6 cm above the gastroesophageal junction, and biopsy shows glandular epithelium with goblet cells and high-grade dysplasia. Gastric biopsies are normal. He was treated for Helicobacter pylori infection 12 years ago, and eradication was confirmed. He drinks four beers a week and several cups of very hot coffee daily, and he has never smoked. BMI is 37 kg/m2. Which of the following most likely contributed to the esophageal findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Increased intragastric pressure with frequent relaxation of the lower esophageal sphincter",
+     "why": "Correct: this is how obesity promotes reflux, Barrett esophagus and adenocarcinoma."
+    },
+    {
+     "letter": "B",
+     "text": "Bacterial urease activity with chronic inflammation of the gastric antrum",
+     "why": "H pylori raises the risk of gastric cancer and MALT lymphoma, not of Barrett esophagus or esophageal adenocarcinoma."
+    },
+    {
+     "letter": "C",
+     "text": "Direct mucosal injury from acetaldehyde",
+     "why": "Alcohol is a risk factor for esophageal squamous cell carcinoma, not for Barrett esophagus."
+    },
+    {
+     "letter": "D",
+     "text": "Repeated thermal injury to the squamous epithelium",
+     "why": "Very hot drinks are linked to squamous cell carcinoma, usually in the middle esophagus."
+    },
+    {
+     "letter": "E",
+     "text": "Degeneration of inhibitory neurons in the myenteric plexus",
+     "why": "Achalasia keeps the sphincter closed and raises the risk of squamous cell carcinoma."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Goblet cells in the distal esophagus mean Barrett esophagus, the precursor of esophageal adenocarcinoma. The driver is chronic acid reflux. Obesity raises intragastric pressure, increases sphincter relaxations and makes hiatal hernia more likely, so it is a major risk factor. H pylori belongs to the stomach, and alcohol, hot liquids and achalasia belong to esophageal squamous cell carcinoma.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "GERD, Barrett esophagus and esophageal adenocarcinoma",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0018",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0284",
+    "C0285"
+   ],
+   "source_qids": [
+    8333
+   ],
+   "stem": "A 44-year-old man swallowed a fish bone 6 days ago and has had pain behind the sternum since then. This morning he vomited a small amount of bright red blood; 2 hours later he has massive hematemesis with bright red, pulsatile bleeding. Endoscopy shows that the bone has penetrated the posterior wall of the esophagus, slightly to the left, at the level of the left atrium. Which of the following structures has most likely been injured?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Left atrium",
+     "why": "It lies directly in front of the esophagus, so a posterior perforation would not reach it."
+    },
+    {
+     "letter": "B",
+     "text": "Left main bronchus",
+     "why": "It crosses in front of the esophagus above the left atrium; injury causes an air leak and cough, not massive bleeding."
+    },
+    {
+     "letter": "C",
+     "text": "Right ventricle",
+     "why": "It is the most anterior chamber, behind the sternum."
+    },
+    {
+     "letter": "D",
+     "text": "Superior vena cava",
+     "why": "It lies on the right and in front of the esophagus, and bleeding from it would be dark and nonpulsatile."
+    },
+    {
+     "letter": "E",
+     "text": "Thoracic aorta",
+     "why": "Correct: its descending part lies behind the esophagus at this level."
+    }
+   ],
+   "answer": "E",
+   "explanation": "At the level of the heart, the order from front to back is left atrium, esophagus, descending thoracic aorta and vertebral column. A sharp object passing through the posterior esophageal wall can therefore reach the aorta, and a small warning bleed may precede massive arterial hemorrhage. The same relationship explains why a transesophageal echo probe turned backward shows the descending aorta. The superior vena cava is on the right, in front of the esophagus, and drains into the right atrium.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Descending thoracic aorta (posterior to the esophagus and left atrium)",
+   "discipline": "Anatomy",
+   "system": "Cardiovascular System",
+   "system_key": "cardio",
+   "system_short": "Cardio"
+  },
+  {
+   "id": "P0019",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0096",
+    "C0100"
+   ],
+   "source_qids": [
+    14915
+   ],
+   "stem": "A 67-year-old woman has had early satiety and a 7-kg (15-lb) weight loss over 3 months. A firm nodule is palpable at the umbilicus. Endoscopy shows a single 4-cm ulcer on the lesser curvature with a raised, irregular margin; the duodenum is normal. Biopsy of the margin shows irregular glands lined by atypical columnar cells that invade the submucosa. The nearby mucosa is atrophic and contains goblet cells. Which of the following is most likely in this patient's history?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Chronic watery diarrhea with recurrent duodenal ulcers",
+     "why": "This suggests a gastrinoma, which causes benign, often multiple ulcers beyond the stomach, not an invading gland-forming mass."
+    },
+    {
+     "letter": "B",
+     "text": "Daily ibuprofen use for knee pain",
+     "why": "NSAID ulcers have a clean base and a smooth, regular margin, without atypical glands."
+    },
+    {
+     "letter": "C",
+     "text": "Frequent consumption of smoked and salt-cured fish",
+     "why": "Correct: salt and nitroso compounds promote intestinal-type gastric adenocarcinoma."
+    },
+    {
+     "letter": "D",
+     "text": "Heartburn for more than 20 years",
+     "why": "Long-standing reflux leads to Barrett esophagus and adenocarcinoma of the distal esophagus."
+    },
+    {
+     "letter": "E",
+     "text": "Nightly consumption of very hot tea",
+     "why": "Very hot liquids are linked to squamous cell carcinoma of the esophagus."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A single ulcer with a raised irregular margin and invading glands is intestinal-type gastric adenocarcinoma; the umbilical nodule is a metastasis (Sister Mary Joseph nodule). It develops through chronic gastritis, atrophy, intestinal metaplasia and dysplasia. H pylori, salt-preserved foods, nitroso compounds, tobacco and autoimmune gastritis drive that sequence. A gastrinoma raises acid and causes benign ulcers, so once the biopsy shows cancer, choose a cancer risk factor.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Gastric adenocarcinoma, intestinal type and risk factors",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
   }
  ]
 }
