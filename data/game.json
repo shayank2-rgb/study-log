@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:12:29",
+ "generated_at": "2026-12-23T20:18:51",
  "systems": {
   "neuro": {
    "n": "Behavioral & Neuro",
@@ -7224,6 +7224,2522 @@
    ],
    "src": "core",
    "ref": "C0096"
+  },
+  {
+   "id": "G0336",
+   "q": [
+    "Change in esophageal muscle that causes reflux in CREST syndrome",
+    "Atrophy and fibrosis",
+    [
+     "Loss of inhibitory neurons",
+     "Eosinophil infiltration",
+     "Muscle hypertrophy"
+    ],
+    "The lower sphincter becomes slack.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0262",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0215"
+  },
+  {
+   "id": "G0337",
+   "q": [
+    "Corkscrew esophagus on barium swallow",
+    "Diffuse esophageal spasm",
+    [
+     "Systemic sclerosis",
+     "Zenker diverticulum",
+     "Eosinophilic esophagitis"
+    ],
+    "Several segments contract at the same time.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0273",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0215"
+  },
+  {
+   "id": "G0338",
+   "q": [
+    "Older man with bad breath, regurgitated old food and aspiration pneumonia",
+    "Zenker diverticulum",
+    [
+     "Traction diverticulum",
+     "Achalasia",
+     "Peptic stricture"
+    ],
+    "False diverticulum through the Killian triangle.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0272",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0216"
+  },
+  {
+   "id": "G0339",
+   "q": [
+    "Mid-esophageal pouch caused by scarred mediastinal lymph nodes",
+    "Traction diverticulum",
+    [
+     "Zenker diverticulum",
+     "Epiphrenic diverticulum",
+     "Hiatal hernia"
+    ],
+    "Contains all wall layers, so it is a true diverticulum.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0216"
+  },
+  {
+   "id": "G0340",
+   "q": [
+    "Nerves that pass through the esophageal hiatus with the esophagus",
+    "Vagal trunks",
+    [
+     "Phrenic nerves",
+     "Greater splanchnic nerves",
+     "Recurrent laryngeal nerves"
+    ],
+    "Vertebral level T10.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0242",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0217"
+  },
+  {
+   "id": "G0341",
+   "q": [
+    "Nerve whose right branch passes through the caval opening of the diaphragm",
+    "Phrenic nerve",
+    [
+     "Vagus nerve",
+     "Greater splanchnic nerve",
+     "Sympathetic trunk"
+    ],
+    "Vertebral level T8, with the inferior vena cava.",
+    0
+   ],
+   "system": "renal",
+   "concept_id": "C0245",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0217"
+  },
+  {
+   "id": "G0342",
+   "q": [
+    "Why intestinal peristalsis continues after both vagal trunks are cut",
+    "Intact enteric nervous system",
+    [
+     "Sympathetic compensation",
+     "Pudendal nerve input",
+     "Circulating acetylcholine"
+    ],
+    "The myenteric plexus works on its own.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0298",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0218"
+  },
+  {
+   "id": "G0343",
+   "q": [
+    "Stacked rings and linear furrows on endoscopy",
+    "Eosinophilic esophagitis",
+    [
+     "HSV esophagitis",
+     "CMV esophagitis",
+     "Barrett esophagus"
+    ],
+    "White papules are eosinophilic microabscesses.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0253",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0219"
+  },
+  {
+   "id": "G0344",
+   "q": [
+    "T helper response behind eosinophilic esophagitis",
+    "Th2",
+    [
+     "Th1",
+     "Th17",
+     "Regulatory T cell"
+    ],
+    "IL-5 and IL-13 recruit eosinophils.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0253",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0220"
+  },
+  {
+   "id": "G0345",
+   "q": [
+    "Dysphagia to solids AND liquids from the start, with a bird-beak on barium",
+    "Achalasia",
+    [
+     "Eosinophilic esophagitis",
+     "Peptic stricture",
+     "Esophageal web"
+    ],
+    "Motility problems affect both; narrowing affects solids first.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0252",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0220"
+  },
+  {
+   "id": "G0346",
+   "q": [
+    "Dysphagia to solids that progresses to liquids with weight loss in a heavy smoker and drinker",
+    "Esophageal squamous cell carcinoma",
+    [
+     "Diffuse esophageal spasm",
+     "Achalasia",
+     "Eosinophilic esophagitis"
+    ],
+    "Progressive dysphagia plus weight loss suggests cancer.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0098",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0221"
+  },
+  {
+   "id": "G0347",
+   "q": [
+    "Antibody typical of limited systemic sclerosis (CREST)",
+    "Anticentromere",
+    [
+     "Anti-Scl-70",
+     "Anti-dsDNA",
+     "Anti-Ro/SSA"
+    ],
+    "Anti-Scl-70 suggests diffuse disease.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0296",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0222"
+  },
+  {
+   "id": "G0348",
+   "q": [
+    "Antibody that tracks lupus nephritis activity",
+    "Anti-dsDNA",
+    [
+     "Anticentromere",
+     "Antihistone",
+     "Antimitochondrial"
+    ],
+    "Specific for lupus.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0299",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0222"
+  },
+  {
+   "id": "G0349",
+   "q": [
+    "Fever and joint pain after months of hydralazine: antibody",
+    "Antihistone",
+    [
+     "Anti-dsDNA",
+     "Anti-Smith",
+     "Anti-Ro/SSA"
+    ],
+    "Drug-induced lupus; kidneys and brain are usually spared.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0300",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0223"
+  },
+  {
+   "id": "G0350",
+   "q": [
+    "Dry eyes, dry mouth, enlarged parotids and higher lymphoma risk",
+    "Sjogren syndrome",
+    [
+     "Systemic sclerosis",
+     "Lupus",
+     "Sarcoidosis"
+    ],
+    "Anti-Ro/SSA and anti-La/SSB.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0301",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0224"
+  },
+  {
+   "id": "G0351",
+   "q": [
+    "Spirometry pattern of a stiff chest wall",
+    "Low FVC, normal or high FEV1/FVC",
+    [
+     "Normal FVC, low FEV1/FVC",
+     "Normal FVC, normal FEV1/FVC",
+     "High FVC, low FEV1/FVC"
+    ],
+    "Extrapulmonary restriction; the lungs themselves are normal.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0303",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0225"
+  },
+  {
+   "id": "G0352",
+   "q": [
+    "Systemic sclerosis with dyspnea, clear lungs, normal FVC and a loud P2",
+    "Pulmonary arterial hypertension",
+    [
+     "Chest wall restriction",
+     "Interstitial lung disease",
+     "Pulmonic stenosis"
+    ],
+    "Pulmonary arterioles are thickened.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0302",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0225"
+  },
+  {
+   "id": "G0353",
+   "q": [
+    "Systemic sclerosis with dry inspiratory crackles and a low FVC",
+    "Interstitial lung disease",
+    [
+     "Pulmonary arterial hypertension",
+     "Constrictive pericarditis",
+     "Pulmonary embolism"
+    ],
+    "More common in diffuse disease.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0304",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0226"
+  },
+  {
+   "id": "G0354",
+   "q": [
+    "Right ventricular outflow lesion with a soft, delayed P2",
+    "Pulmonic stenosis",
+    [
+     "Pulmonary arterial hypertension",
+     "Tricuspid regurgitation",
+     "Atrial septal defect"
+    ],
+    "Pulmonary artery pressure is low.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0306",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0227"
+  },
+  {
+   "id": "G0355",
+   "q": [
+    "Right heart failure with a pericardial knock and Kussmaul sign",
+    "Constrictive pericarditis",
+    [
+     "Pulmonary arterial hypertension",
+     "Pulmonic stenosis",
+     "Mitral stenosis"
+    ],
+    "A rigid pericardium limits filling.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0305",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0228"
+  },
+  {
+   "id": "G0356",
+   "q": [
+    "Healthy 1-month-old with blood-streaked mucus in the stool",
+    "Milk protein allergic proctocolitis",
+    [
+     "Physiologic reflux",
+     "Pyloric stenosis",
+     "Hirschsprung disease"
+    ],
+    "Non-IgE reaction; remove cow's milk protein.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0310",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0229"
+  },
+  {
+   "id": "G0357",
+   "q": [
+    "Mechanism of effortless spit-up in a thriving infant",
+    "Low lower esophageal sphincter tone",
+    [
+     "Pyloric hypertrophy",
+     "Milk protein allergy",
+     "Tracheoesophageal fistula"
+    ],
+    "The sphincter matures with time.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0307",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0229"
+  },
+  {
+   "id": "G0358",
+   "q": [
+    "Projectile nonbilious vomiting at 4 weeks with a firm epigastric mass",
+    "Pyloric stenosis",
+    [
+     "Physiologic reflux",
+     "Duodenal atresia",
+     "Intussusception"
+    ],
+    "Expect hypochloremic metabolic alkalosis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0311",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0230"
+  },
+  {
+   "id": "G0359",
+   "q": [
+    "Newborn who drools, chokes and turns blue with the first feed",
+    "Tracheoesophageal fistula",
+    [
+     "Physiologic reflux",
+     "Pyloric stenosis",
+     "Milk protein allergy"
+    ],
+    "Usually with esophageal atresia.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0308",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0231"
+  },
+  {
+   "id": "G0360",
+   "q": [
+    "Vomiting center area that lies outside the blood-brain barrier",
+    "Area postrema",
+    [
+     "Nucleus ambiguus",
+     "Red nucleus",
+     "Locus ceruleus"
+    ],
+    "In the medulla at the floor of the fourth ventricle.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0309",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0232"
+  },
+  {
+   "id": "G0361",
+   "q": [
+    "Enzyme that first activates acyclovir",
+    "Viral thymidine kinase",
+    [
+     "Host hexokinase",
+     "Viral neuraminidase",
+     "Reverse transcriptase"
+    ],
+    "Loss of this enzyme causes resistance.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0314",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0233"
+  },
+  {
+   "id": "G0362",
+   "q": [
+    "First-line drug for CMV retinitis",
+    "Ganciclovir",
+    [
+     "Acyclovir",
+     "Oseltamivir",
+     "Flucytosine"
+    ],
+    "Valganciclovir is the oral prodrug.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0313",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0233"
+  },
+  {
+   "id": "G0363",
+   "q": [
+    "CD4 of 30, painless vision loss, fluffy white retina with hemorrhage",
+    "CMV retinitis",
+    [
+     "Candida endophthalmitis",
+     "Ocular syphilis",
+     "Diabetic retinopathy"
+    ],
+    "Risk of retinal detachment.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0312",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0234"
+  },
+  {
+   "id": "G0364",
+   "q": [
+    "Antifungal that binds ergosterol and forms membrane pores",
+    "Amphotericin B",
+    [
+     "Fluconazole",
+     "Caspofungin",
+     "Flucytosine"
+    ],
+    "Nephrotoxic; causes low potassium and magnesium.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0315",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0234"
+  },
+  {
+   "id": "G0365",
+   "q": [
+    "Hormone most responsible for heartburn in pregnancy",
+    "Progesterone",
+    [
+     "Oxytocin",
+     "Prolactin",
+     "Human placental lactogen"
+    ],
+    "It relaxes the lower esophageal sphincter.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0318",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0235"
+  },
+  {
+   "id": "G0366",
+   "q": [
+    "Early satiety and vomiting of old food after 20 years of poorly controlled diabetes",
+    "Gastroparesis",
+    [
+     "Pregnancy reflux",
+     "Gastrinoma",
+     "Achalasia"
+    ],
+    "Autonomic neuropathy of the vagus.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0116",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0235"
+  },
+  {
+   "id": "G0367",
+   "q": [
+    "Gastric acid output in normal pregnancy",
+    "Not increased",
+    [
+     "Doubled",
+     "Increased by gastrin",
+     "Absent"
+    ],
+    "Reflux comes from a slack sphincter.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0318",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0236"
+  },
+  {
+   "id": "G0368",
+   "q": [
+    "Two antituberculosis drugs, besides rifampin, known for hepatotoxicity",
+    "Isoniazid and pyrazinamide",
+    [
+     "Ethambutol and streptomycin",
+     "Ganciclovir and foscarnet",
+     "Ethambutol and amikacin"
+    ],
+    "Ethambutol affects the optic nerve.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0319",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0237"
+  },
+  {
+   "id": "G0369",
+   "q": [
+    "Drug for CMV that has become resistant to ganciclovir through a kinase mutation",
+    "Foscarnet",
+    [
+     "Valganciclovir",
+     "Acyclovir",
+     "Lamivudine"
+    ],
+    "It needs no activation.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0321",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0238"
+  },
+  {
+   "id": "G0370",
+   "q": [
+    "Antiarrhythmic that needs thyroid, liver and lung monitoring",
+    "Amiodarone",
+    [
+     "Lidocaine",
+     "Adenosine",
+     "Dofetilide"
+    ],
+    "It contains iodine.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0320",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0239"
+  },
+  {
+   "id": "G0371",
+   "q": [
+    "Structure mimicked by foscarnet",
+    "Pyrophosphate",
+    [
+     "Guanosine",
+     "Cytosine",
+     "Sialic acid"
+    ],
+    "It blocks the polymerase directly.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0321",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0240"
+  },
+  {
+   "id": "G0372",
+   "q": [
+    "Kidney injury after rapid intravenous acyclovir: mechanism",
+    "Crystals in the tubules",
+    [
+     "Glomerular immune complexes",
+     "Afferent vasospasm",
+     "Papillary necrosis"
+    ],
+    "Hydrate and infuse slowly.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0314",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0240"
+  },
+  {
+   "id": "G0373",
+   "q": [
+    "Influenza enzyme blocked by oseltamivir",
+    "Neuraminidase",
+    [
+     "Hemagglutinin",
+     "M2 channel",
+     "RNA polymerase"
+    ],
+    "New virions cannot leave the cell.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0322",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0241"
+  },
+  {
+   "id": "G0374",
+   "q": [
+    "Hepatitis C protein blocked by sofosbuvir",
+    "NS5B RNA polymerase",
+    [
+     "NS3/4A protease",
+     "NS5A",
+     "Neuraminidase"
+    ],
+    "Names ending in -buvir target NS5B.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0323",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0241"
+  },
+  {
+   "id": "G0375",
+   "q": [
+    "Localized apical aneurysm with normal coronary arteries",
+    "Chagas cardiomyopathy",
+    [
+     "Alcoholic cardiomyopathy",
+     "Cobalt cardiomyopathy",
+     "Hypertrophic cardiomyopathy"
+    ],
+    "Look for megaesophagus or megacolon.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0263",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0242"
+  },
+  {
+   "id": "G0376",
+   "q": [
+    "Protein most often mutated in familial dilated cardiomyopathy",
+    "Titin",
+    [
+     "Beta-myosin heavy chain",
+     "Fibrillin-1",
+     "Dystrophin"
+    ],
+    "Beta-myosin mutations cause hypertrophic cardiomyopathy.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0324",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0242"
+  },
+  {
+   "id": "G0377",
+   "q": [
+    "Transplant recipient with pneumonia and owl's eye inclusion cells",
+    "Cytomegalovirus",
+    [
+     "Nocardia",
+     "Pneumocystis",
+     "Aspergillus"
+    ],
+    "Most common in the first months after transplant.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0036",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0243"
+  },
+  {
+   "id": "G0378",
+   "q": [
+    "Foamy alveolar exudate with cup-shaped cysts on silver stain",
+    "Pneumocystis jirovecii",
+    [
+     "Cytomegalovirus",
+     "Nocardia",
+     "Histoplasma"
+    ],
+    "Prevent with TMP-SMX when CD4 is below 200.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0330",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0244"
+  },
+  {
+   "id": "G0379",
+   "q": [
+    "Nonenveloped double-stranded DNA virus that causes pink eye with sore throat",
+    "Adenovirus",
+    [
+     "Cytomegalovirus",
+     "Rhinovirus",
+     "Influenza virus"
+    ],
+    "It also causes hemorrhagic cystitis.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0328",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0245"
+  },
+  {
+   "id": "G0380",
+   "q": [
+    "Envelope and genome of cytomegalovirus",
+    "Enveloped, double-stranded DNA",
+    [
+     "Nonenveloped, double-stranded DNA",
+     "Enveloped, single-stranded RNA",
+     "Nonenveloped, single-stranded RNA"
+    ],
+    "Shared by all herpesviruses.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0036",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0245"
+  },
+  {
+   "id": "G0381",
+   "q": [
+    "Acid-labile picornavirus that binds ICAM-1",
+    "Rhinovirus",
+    [
+     "Poliovirus",
+     "Influenza virus",
+     "Coronavirus"
+    ],
+    "It cannot survive the stomach.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0329",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0246"
+  },
+  {
+   "id": "G0382",
+   "q": [
+    "Feature of the influenza genome that allows antigenic shift",
+    "Segmented RNA",
+    [
+     "Double-stranded DNA",
+     "Positive-sense RNA",
+     "Reverse transcription"
+    ],
+    "Segments from two strains can reassort.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0326",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0246"
+  },
+  {
+   "id": "G0383",
+   "q": [
+    "Nerve injured by a malignant tumor of the parotid gland",
+    "Facial nerve",
+    [
+     "Trigeminal nerve",
+     "Glossopharyngeal nerve",
+     "Hypoglossal nerve"
+    ],
+    "Causes ipsilateral facial droop.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0331",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0247"
+  },
+  {
+   "id": "G0384",
+   "q": [
+    "Cranial nerve for facial sensation and chewing",
+    "Trigeminal nerve",
+    [
+     "Facial nerve",
+     "Vagus nerve",
+     "Glossopharyngeal nerve"
+    ],
+    "The facial nerve moves the face.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0333",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0247"
+  },
+  {
+   "id": "G0385",
+   "q": [
+    "Hoarseness after thyroid surgery: nerve injured",
+    "Recurrent laryngeal nerve",
+    [
+     "Hypoglossal nerve",
+     "Phrenic nerve",
+     "Superior cervical ganglion"
+    ],
+    "It runs near the inferior thyroid artery.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0334",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0248"
+  },
+  {
+   "id": "G0386",
+   "q": [
+    "Ptosis, small pupil and dry face with an apical lung tumor",
+    "Horner syndrome",
+    [
+     "Oculomotor palsy",
+     "Facial nerve palsy",
+     "Myasthenia gravis"
+    ],
+    "Sympathetic chain is involved.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0335",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0248"
+  },
+  {
+   "id": "G0387",
+   "q": [
+    "Test for a child with acute exudative tonsillitis before antibiotics",
+    "Rapid streptococcal antigen test",
+    [
+     "Antistreptolysin O titer",
+     "Gram stain of the swab",
+     "Anti-M protein titer"
+    ],
+    "Culture a negative result in children.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0337",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0249"
+  },
+  {
+   "id": "G0388",
+   "q": [
+    "Blood test that supports recent streptococcal infection in suspected rheumatic fever",
+    "Antistreptolysin O titer",
+    [
+     "Rapid antigen test",
+     "Monospot test",
+     "Cold agglutinins"
+    ],
+    "Antibodies take weeks to rise.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0340",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0249"
+  },
+  {
+   "id": "G0389",
+   "q": [
+    "Alpha-hemolytic streptococci of the normal mouth that cause dental caries",
+    "Viridans streptococci",
+    [
+     "Streptococcus pyogenes",
+     "Streptococcus agalactiae",
+     "Enterococcus faecalis"
+    ],
+    "They also cause subacute endocarditis.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0338",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0250"
+  },
+  {
+   "id": "G0390",
+   "q": [
+    "Hemolysis pattern of Streptococcus pyogenes on blood agar",
+    "Beta (complete)",
+    [
+     "Alpha (partial)",
+     "Gamma (none)",
+     "Green discoloration only"
+    ],
+    "Streptolysins lyse the red cells.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0337",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0250"
+  },
+  {
+   "id": "G0391",
+   "q": [
+    "Antiepileptic that can cause agranulocytosis and low sodium",
+    "Carbamazepine",
+    [
+     "Phenytoin",
+     "Lamotrigine",
+     "Levetiracetam"
+    ],
+    "First choice for trigeminal neuralgia.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0343",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0251"
+  },
+  {
+   "id": "G0392",
+   "q": [
+    "Antiepileptic that causes overgrown gums",
+    "Phenytoin",
+    [
+     "Carbamazepine",
+     "Valproate",
+     "Lamotrigine"
+    ],
+    "Cyclosporine and nifedipine do it too.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0342",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0251"
+  },
+  {
+   "id": "G0393",
+   "q": [
+    "Mood stabilizer that must be started slowly to avoid Stevens-Johnson syndrome",
+    "Lamotrigine",
+    [
+     "Lithium",
+     "Valproate",
+     "Olanzapine"
+    ],
+    "Stop it if a rash appears.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0344",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0252"
+  },
+  {
+   "id": "G0394",
+   "q": [
+    "Antiepileptic with the highest risk of neural tube defects",
+    "Valproate",
+    [
+     "Lamotrigine",
+     "Levetiracetam",
+     "Ethosuximide"
+    ],
+    "It also harms the liver and pancreas.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0346",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0252"
+  },
+  {
+   "id": "G0395",
+   "q": [
+    "Mood stabilizer that causes tremor, polyuria and hypothyroidism",
+    "Lithium",
+    [
+     "Carbamazepine",
+     "Lamotrigine",
+     "Valproate"
+    ],
+    "Nephrogenic diabetes insipidus.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0345",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0253"
+  },
+  {
+   "id": "G0396",
+   "q": [
+    "TCA cycle enzyme that is also complex II",
+    "Succinate dehydrogenase",
+    [
+     "Malate dehydrogenase",
+     "Isocitrate dehydrogenase",
+     "Fumarase"
+    ],
+    "It passes electrons from FAD to ubiquinone.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0348",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0254"
+  },
+  {
+   "id": "G0397",
+   "q": [
+    "Rate-limiting enzyme of the TCA cycle",
+    "Isocitrate dehydrogenase",
+    [
+     "Succinate dehydrogenase",
+     "Malate dehydrogenase",
+     "Fumarase"
+    ],
+    "Uses NAD+; activated by ADP.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0349",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0254"
+  },
+  {
+   "id": "G0398",
+   "q": [
+    "Cracked mouth corners, glossitis and corneal vessels: vitamin lacking",
+    "Riboflavin (B2)",
+    [
+     "Thiamine (B1)",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "Precursor of FAD and FMN.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0347",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0255"
+  },
+  {
+   "id": "G0399",
+   "q": [
+    "Hot, tender jaw-angle swelling with pus from the parotid duct",
+    "Staphylococcus aureus parotitis",
+    [
+     "Cervicofacial actinomycosis",
+     "Mumps",
+     "Pleomorphic adenoma"
+    ],
+    "Seen in dehydrated older or postoperative patients.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0354",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0256"
+  },
+  {
+   "id": "G0400",
+   "q": [
+    "Gardener with a hand ulcer and nodules running up the arm",
+    "Sporothrix schenckii",
+    [
+     "Actinomyces israelii",
+     "Pasteurella multocida",
+     "Pseudomonas aeruginosa"
+    ],
+    "Spreads along lymphatics; itraconazole.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0355",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0257"
+  },
+  {
+   "id": "G0401",
+   "q": [
+    "White ridged plaque on the side of the tongue in HIV that does not scrape off",
+    "Oral hairy leukoplakia",
+    [
+     "Thrush",
+     "Lichen planus",
+     "Squamous cell carcinoma"
+    ],
+    "Caused by EBV; not premalignant.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0358",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0258"
+  },
+  {
+   "id": "G0402",
+   "q": [
+    "Best predictor of cancer risk in oral leukoplakia",
+    "Degree of dysplasia",
+    [
+     "Color of the patch",
+     "EBV status",
+     "Amount of keratin"
+    ],
+    "Severe dysplasia is excised.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0357",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0258"
+  },
+  {
+   "id": "G0403",
+   "q": [
+    "White oral plaque that SCRAPES OFF",
+    "Candida (thrush)",
+    [
+     "Leukoplakia",
+     "Oral hairy leukoplakia",
+     "Lichen planus"
+    ],
+    "The other three stay put.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0039",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0259"
+  },
+  {
+   "id": "G0404",
+   "q": [
+    "Lacy white lines on the inner cheek plus itchy wrist papules",
+    "Lichen planus",
+    [
+     "Leukoplakia",
+     "Thrush",
+     "Pemphigus vulgaris"
+    ],
+    "The lines are Wickham striae.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0133",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0260"
+  },
+  {
+   "id": "G0405",
+   "q": [
+    "Sandpaper rash, strawberry tongue and tonsillar EXUDATE",
+    "Scarlet fever",
+    [
+     "Kawasaki disease",
+     "Measles",
+     "Rubella"
+    ],
+    "Group A streptococcal exotoxin.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0359",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0261"
+  },
+  {
+   "id": "G0406",
+   "q": [
+    "Five days of fever, red eyes without pus, strawberry tongue and swollen hands",
+    "Kawasaki disease",
+    [
+     "Scarlet fever",
+     "Measles",
+     "Mumps"
+    ],
+    "Watch for coronary artery aneurysm.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0362",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0261"
+  },
+  {
+   "id": "G0407",
+   "q": [
+    "White-blue spots on the buccal mucosa before a rash that starts on the face",
+    "Measles",
+    [
+     "Mumps",
+     "Rubella",
+     "Scarlet fever"
+    ],
+    "Koplik spots.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0363",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0262"
+  },
+  {
+   "id": "G0408",
+   "q": [
+    "Swollen parotids followed by a painful testis",
+    "Mumps",
+    [
+     "Measles",
+     "Rubella",
+     "Coxsackievirus infection"
+    ],
+    "Orchitis is common after puberty.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0364",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0262"
+  },
+  {
+   "id": "G0409",
+   "q": [
+    "Aspirating patient with bad teeth; lung biopsy shows purple granules in pus",
+    "Pulmonary actinomycosis",
+    [
+     "Tuberculosis",
+     "Sarcoidosis",
+     "Mucormycosis"
+    ],
+    "Treat with penicillin G.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0352",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0263"
+  },
+  {
+   "id": "G0410",
+   "q": [
+    "Granulomas WITHOUT necrosis and bilateral hilar nodes",
+    "Sarcoidosis",
+    [
+     "Tuberculosis",
+     "Histoplasmosis",
+     "Actinomycosis"
+    ],
+    "ACE and calcium can be high.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0367",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0264"
+  },
+  {
+   "id": "G0411",
+   "q": [
+    "Granulomas with a cheesy necrotic center",
+    "Tuberculosis",
+    [
+     "Sarcoidosis",
+     "Crohn disease",
+     "Berylliosis"
+    ],
+    "Look for acid-fast bacilli.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0368",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0264"
+  },
+  {
+   "id": "G0412",
+   "q": [
+    "Most common primary lung cancer in people who never smoked",
+    "Adenocarcinoma",
+    [
+     "Small cell carcinoma",
+     "Squamous cell carcinoma",
+     "Carcinoid tumor"
+    ],
+    "Usually peripheral.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0365",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0265"
+  },
+  {
+   "id": "G0413",
+   "q": [
+    "Skin biopsy with sawtooth rete ridges and a band of lymphocytes",
+    "Lichen planus",
+    [
+     "Psoriasis",
+     "Atopic dermatitis",
+     "Actinic keratosis"
+    ],
+    "The granular layer is thick.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0133",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0266"
+  },
+  {
+   "id": "G0414",
+   "q": [
+    "Skin biopsy with parakeratosis and a THIN granular layer",
+    "Psoriasis",
+    [
+     "Lichen planus",
+     "Contact dermatitis",
+     "Acanthosis nigricans"
+    ],
+    "Neutrophils collect in Munro microabscesses.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0135",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0266"
+  },
+  {
+   "id": "G0415",
+   "q": [
+    "Itchy rash under a nickel belt buckle",
+    "Allergic contact dermatitis",
+    [
+     "Atopic dermatitis",
+     "Psoriasis",
+     "Tinea corporis"
+    ],
+    "Type IV hypersensitivity.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0370",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0267"
+  },
+  {
+   "id": "G0416",
+   "q": [
+    "Child with itchy elbow creases, asthma and allergic rhinitis",
+    "Atopic dermatitis",
+    [
+     "Contact dermatitis",
+     "Psoriasis",
+     "Scabies"
+    ],
+    "Linked to filaggrin mutations.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0369",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0267"
+  },
+  {
+   "id": "G0417",
+   "q": [
+    "Tender red nodules on the shins with septal panniculitis",
+    "Erythema nodosum",
+    [
+     "Lichen planus",
+     "Cellulitis",
+     "Pyoderma gangrenosum"
+    ],
+    "Seen with streptococcus, sarcoidosis and IBD.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0371",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0268"
+  },
+  {
+   "id": "G0418",
+   "q": [
+    "Histologic sign of eczema: fluid between keratinocytes",
+    "Spongiosis",
+    [
+     "Acantholysis",
+     "Parakeratosis",
+     "Hypergranulosis"
+    ],
+    "Seen in atopic and contact dermatitis.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0369",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0269"
+  },
+  {
+   "id": "G0419",
+   "q": [
+    "Branching gram-positive rod that is aerobic and weakly acid-fast",
+    "Nocardia",
+    [
+     "Actinomyces",
+     "Clostridium",
+     "Listeria"
+    ],
+    "Lung and brain abscess; sulfonamides.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0327",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0270"
+  },
+  {
+   "id": "G0420",
+   "q": [
+    "Yellow sulfur granules draining from a painless jaw mass",
+    "Actinomyces",
+    [
+     "Nocardia",
+     "Staphylococcus aureus",
+     "Sporothrix"
+    ],
+    "Often follows dental work.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0352",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0270"
+  },
+  {
+   "id": "G0421",
+   "q": [
+    "Drug for IUD-related pelvic infection with branching gram-positive rods",
+    "Penicillin",
+    [
+     "Metronidazole",
+     "Nitrofurantoin",
+     "Fluconazole"
+    ],
+    "Also remove the device.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0317",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0271"
+  },
+  {
+   "id": "G0422",
+   "q": [
+    "First-line drug for Nocardia",
+    "Trimethoprim-sulfamethoxazole",
+    [
+     "Penicillin G",
+     "Metronidazole",
+     "Vancomycin"
+    ],
+    "Penicillin is for Actinomyces.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0375",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0272"
+  },
+  {
+   "id": "G0423",
+   "q": [
+    "Advanced HIV, bloody diarrhea, hemorrhagic colonic nodules with spindle cells",
+    "Kaposi sarcoma",
+    [
+     "CMV colitis",
+     "Cryptosporidiosis",
+     "Amebiasis"
+    ],
+    "Slit-like vascular spaces on biopsy.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0376",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0273"
+  },
+  {
+   "id": "G0424",
+   "q": [
+    "Flask-shaped colonic ulcers after travel, sometimes with a liver abscess",
+    "Entamoeba histolytica",
+    [
+     "Ulcerative colitis",
+     "Giardia",
+     "Cryptosporidium"
+    ],
+    "Treat with metronidazole, then paromomycin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0377",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0274"
+  },
+  {
+   "id": "G0425",
+   "q": [
+    "Continuous colitis from the rectum with crypt abscesses and pseudopolyps",
+    "Ulcerative colitis",
+    [
+     "Crohn disease",
+     "Amebiasis",
+     "Ischemic colitis"
+    ],
+    "Limited to mucosa and submucosa.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0378",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0274"
+  },
+  {
+   "id": "G0426",
+   "q": [
+    "Virus linked to nasopharyngeal carcinoma",
+    "Epstein-Barr virus",
+    [
+     "Human papillomavirus",
+     "Human herpesvirus 8",
+     "Hepatitis B virus"
+    ],
+    "Neck mass, nasal blockage, ear effusion.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0120",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0275"
+  },
+  {
+   "id": "G0427",
+   "q": [
+    "Virus linked to squamous cancer of the tonsil and base of tongue",
+    "Human papillomavirus",
+    [
+     "Epstein-Barr virus",
+     "Herpes simplex virus",
+     "Human herpesvirus 8"
+    ],
+    "Mainly HPV-16.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0119",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0275"
+  },
+  {
+   "id": "G0428",
+   "q": [
+    "Toddler with mouth sores and vesicles on palms and soles",
+    "Coxsackievirus A",
+    [
+     "Herpes simplex virus 1",
+     "Varicella zoster virus",
+     "Parvovirus B19"
+    ],
+    "Hand-foot-and-mouth disease.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0379",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0276"
+  },
+  {
+   "id": "G0429",
+   "q": [
+    "Where herpes simplex virus 1 stays latent",
+    "Trigeminal ganglion",
+    [
+     "Dorsal root ganglia S2-S4",
+     "B lymphocytes",
+     "Monocytes"
+    ],
+    "It reactivates as cold sores.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0380",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0276"
+  },
+  {
+   "id": "G0430",
+   "q": [
+    "Failed fusion of the maxillary prominence with the intermaxillary segment",
+    "Cleft lip",
+    [
+     "Cleft palate",
+     "Micrognathia",
+     "Thyroglossal cyst"
+    ],
+    "The defect lies off the midline.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0382",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0277"
+  },
+  {
+   "id": "G0431",
+   "q": [
+    "Failed fusion of the palatine shelves",
+    "Cleft palate",
+    [
+     "Cleft lip",
+     "Choanal atresia",
+     "Holoprosencephaly"
+    ],
+    "Shelves come from the maxillary prominences.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0384",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0277"
+  },
+  {
+   "id": "G0432",
+   "q": [
+    "Midline facial defects with a brain that did not divide",
+    "Holoprosencephaly",
+    [
+     "Unilateral cleft lip",
+     "Pierre Robin sequence",
+     "Anencephaly"
+    ],
+    "Sonic hedgehog, trisomy 13, alcohol.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0383",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0278"
+  },
+  {
+   "id": "G0433",
+   "q": [
+    "Small jaw, backward tongue, airway trouble and cleft palate",
+    "Pierre Robin sequence",
+    [
+     "Treacher Collins syndrome",
+     "DiGeorge syndrome",
+     "Holoprosencephaly"
+    ],
+    "Micrognathia starts the sequence.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0386",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0279"
+  },
+  {
+   "id": "G0434",
+   "q": [
+    "Gray throat membrane that bleeds when scraped, with a bull neck",
+    "Diphtheria",
+    [
+     "Thrush",
+     "Streptococcal pharyngitis",
+     "Infectious mononucleosis"
+    ],
+    "The toxin inactivates EF-2.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0388",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0280"
+  },
+  {
+   "id": "G0435",
+   "q": [
+    "Two ways to prevent thrush from an inhaled corticosteroid",
+    "Spacer and mouth rinse",
+    [
+     "Antibiotics and vitamins",
+     "Higher dose and dry powder",
+     "Nystatin and antacids"
+    ],
+    "Less drug stays in the mouth.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0387",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0281"
+  },
+  {
+   "id": "G0436",
+   "q": [
+    "Inheritance of an isolated cleft palate",
+    "Multifactorial",
+    [
+     "Autosomal recessive",
+     "Mitochondrial",
+     "X-linked recessive"
+    ],
+    "Many genes plus environment.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0390",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0282"
+  },
+  {
+   "id": "G0437",
+   "q": [
+    "Chance that two carriers of a recessive disease have an affected child",
+    "25%",
+    [
+     "50%",
+     "10%",
+     "100%"
+    ],
+    "Two of three unaffected siblings are carriers.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0391",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0282"
+  },
+  {
+   "id": "G0438",
+   "q": [
+    "Cleft palate, heart defect and low calcium: deletion",
+    "22q11.2",
+    [
+     "5p",
+     "7q11.23",
+     "15q11-q13"
+    ],
+    "Third and fourth pharyngeal pouches.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0082",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0283"
+  },
+  {
+   "id": "G0439",
+   "q": [
+    "Disease from loss of the PATERNAL 15q11-q13 region",
+    "Prader-Willi syndrome",
+    [
+     "Angelman syndrome",
+     "Williams syndrome",
+     "Cri-du-chat syndrome"
+    ],
+    "Maternal loss causes Angelman syndrome.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0392",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0284"
+  },
+  {
+   "id": "G0440",
+   "q": [
+    "Disease passed only by mothers, with varying severity among siblings",
+    "Mitochondrial disorder",
+    [
+     "Imprinting disorder",
+     "X-linked dominant disorder",
+     "Autosomal dominant disorder"
+    ],
+    "Heteroplasmy explains the variation.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0393",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0284"
+  },
+  {
+   "id": "G0441",
+   "q": [
+    "Muscle that opens the eustachian tube",
+    "Tensor veli palatini",
+    [
+     "Stapedius",
+     "Tensor tympani",
+     "Palatoglossus"
+    ],
+    "Innervated by CN V3.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0395",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0285"
+  },
+  {
+   "id": "G0442",
+   "q": [
+    "Paralysis of this muscle makes sounds seem too loud",
+    "Stapedius",
+    [
+     "Tensor veli palatini",
+     "Lateral pterygoid",
+     "Buccinator"
+    ],
+    "Innervated by the facial nerve.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0398",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0285"
+  },
+  {
+   "id": "G0443",
+   "q": [
+    "Tight finger skin, reflux, NORMAL spirometry, loud P2 and leg edema: cause of dyspnea",
+    "Narrowed pulmonary arterioles",
+    [
+     "Stiff chest wall",
+     "Interstitial fibrosis",
+     "Pulmonic valve stenosis"
+    ],
+    "A stiff chest wall would lower the FVC.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0302",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "825-18"
+  },
+  {
+   "id": "G0444",
+   "q": [
+    "Breastfed 6-week-old spits up without distress; growth and stool are normal",
+    "Physiologic reflux",
+    [
+     "Milk protein allergy",
+     "Pyloric stenosis",
+     "Tracheoesophageal fistula"
+    ],
+    "Allergy shows as blood in the stool.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0307",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "107774-18"
+  },
+  {
+   "id": "G0445",
+   "q": [
+    "Main toxicity of ganciclovir",
+    "Neutropenia",
+    [
+     "Hepatitis",
+     "Pancreatitis",
+     "Thyroiditis"
+    ],
+    "It partly blocks human DNA polymerase.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0313",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1647-18"
+  },
+  {
+   "id": "G0446",
+   "q": [
+    "Sudden death with an apical scar, clean coronaries and a dilated esophagus: key history",
+    "Living in rural Latin America",
+    [
+     "Cobalt exposure at work",
+     "Heavy alcohol use",
+     "Family history of cardiomyopathy"
+    ],
+    "Trypanosoma cruzi infection.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0263",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "15213-18"
+  },
+  {
+   "id": "G0447",
+   "q": [
+    "Giant cell with a dark nuclear inclusion and halo in a lung transplant biopsy: organism type",
+    "Enveloped DNA virus",
+    [
+     "Branching gram-positive rod",
+     "Cyst-forming fungus",
+     "Nonenveloped DNA virus"
+    ],
+    "CMV, not Nocardia.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0036",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1576-18"
+  },
+  {
+   "id": "G0448",
+   "q": [
+    "Nonsmoker with keratinizing squamous cell carcinoma of the TONSIL: virus",
+    "Human papillomavirus",
+    [
+     "Epstein-Barr virus",
+     "Herpes simplex virus",
+     "Coxsackievirus"
+    ],
+    "EBV belongs to the nasopharynx.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0119",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "15228-18"
+  },
+  {
+   "id": "G0449",
+   "q": [
+    "Pulmonary artery wedge pressure in pulmonary arterial hypertension",
+    "Normal",
+    [
+     "High",
+     "Equal to pulmonary artery pressure",
+     "Below zero"
+    ],
+    "A high wedge pressure means left heart disease.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0302",
+   "decks": [
+    "renal"
+   ],
+   "src": "core",
+   "ref": "C0302"
+  },
+  {
+   "id": "G0450",
+   "q": [
+    "Management of effortless spit-up in a thriving infant",
+    "Reassurance",
+    [
+     "Fundoplication",
+     "Pyloromyotomy",
+     "Hydrolyzed formula"
+    ],
+    "Most infants outgrow it by 12-18 months.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0307",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0307"
+  },
+  {
+   "id": "G0451",
+   "q": [
+    "Laboratory test to follow during ganciclovir treatment",
+    "Complete blood count",
+    [
+     "Thyroid function tests",
+     "Serum lipase",
+     "Prothrombin time"
+    ],
+    "It suppresses bone marrow.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0313",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0313"
+  },
+  {
+   "id": "G0452",
+   "q": [
+    "Site of thrombus in chronic Chagas heart disease",
+    "Left ventricular apex",
+    [
+     "Left atrial appendage",
+     "Right atrium",
+     "Mitral valve"
+    ],
+    "The aneurysm can embolize and cause stroke.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0263",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0263"
+  },
+  {
+   "id": "G0453",
+   "q": [
+    "Classic histology of CMV-infected cells",
+    "Owl's eye inclusions",
+    [
+     "Koilocytes",
+     "Negri bodies",
+     "Smudge cells"
+    ],
+    "Enlarged cell, dark nuclear inclusion, clear halo.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0036",
+   "decks": [
+    "gi",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0036"
+  },
+  {
+   "id": "G0454",
+   "q": [
+    "Surrogate stain for HPV-related oropharyngeal cancer",
+    "p16",
+    [
+     "CD30",
+     "S100",
+     "Chromogranin A"
+    ],
+    "E7 inactivates Rb, so p16 accumulates.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0119",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0119"
   }
  ]
 }

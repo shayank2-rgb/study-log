@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:12:29",
+ "generated_at": "2026-12-23T20:18:51",
  "questions": [
   {
    "id": "P0001",
@@ -887,6 +887,289 @@
    "system": "Gastrointestinal System",
    "system_key": "gi",
    "system_short": "GI"
+  },
+  {
+   "id": "P0020",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0302",
+    "C0303"
+   ],
+   "source_qids": [
+    825
+   ],
+   "stem": "A 58-year-old woman is evaluated for 8 months of worsening breathlessness when climbing stairs. For 15 years her fingers have turned white and then blue in cold weather, and she takes omeprazole for reflux. The skin of her fingers is thick and shiny, and she has small hard deposits over the finger pads. Anticentromere antibodies are present. Jugular venous pressure is raised. Total lung capacity and forced vital capacity are 94% and 96% of predicted; diffusing capacity for carbon monoxide is 48% of predicted. High-resolution CT of the lungs shows normal parenchyma. Right heart catheterization is most likely to show which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "High pulmonary artery pressure and high pulmonary artery wedge pressure",
+     "why": "This pattern means left heart disease, which nothing here suggests."
+    },
+    {
+     "letter": "B",
+     "text": "High pulmonary artery pressure and normal pulmonary artery wedge pressure",
+     "why": "Correct: the resistance is in the pulmonary arterioles, upstream of the capillaries."
+    },
+    {
+     "letter": "C",
+     "text": "Low pulmonary artery pressure with a gradient across the pulmonic valve",
+     "why": "This is pulmonic stenosis, a congenital lesion with a soft P2."
+    },
+    {
+     "letter": "D",
+     "text": "Normal pressures, because stiff chest wall skin limits lung expansion",
+     "why": "Chest wall restriction would lower total lung capacity and forced vital capacity; both are normal."
+    },
+    {
+     "letter": "E",
+     "text": "Equal diastolic pressures in all four chambers",
+     "why": "This suggests constrictive pericarditis or tamponade, in which pulmonary artery pressure is not markedly raised."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Limited systemic sclerosis can cause pulmonary arterial hypertension through intimal and medial thickening of the pulmonary arterioles. Lung volumes and parenchyma stay normal, while diffusing capacity falls because the vascular bed is lost. Pulmonary artery pressure is high with a normal wedge pressure. Check the forced vital capacity first: a normal value rules out chest wall and interstitial restriction.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Pulmonary arterial hypertension (loud P2, clear lungs, normal spirometry)",
+   "discipline": "Pathology",
+   "system": "Respiratory & Renal/Urinary Systems",
+   "system_key": "renal",
+   "system_short": "Resp & Renal"
+  },
+  {
+   "id": "P0021",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0307",
+    "C0310"
+   ],
+   "source_qids": [
+    107774
+   ],
+   "stem": "An 8-week-old girl is brought in because she brings up milk after nearly every feed. The milk runs out of her mouth without force, and she smiles afterward. She takes cow's milk-based formula eagerly and never coughs or changes color while feeding. Stools are soft and yellow, and a stool test for occult blood is negative. She was born at term; her weight has followed the 60th percentile since birth. The fontanelle is flat, and the abdomen is soft without a mass. Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Contrast study of the upper esophagus",
+     "why": "This looks for a tracheoesophageal fistula, which causes coughing and cyanosis with feeds."
+    },
+    {
+     "letter": "B",
+     "text": "Change to an extensively hydrolyzed formula",
+     "why": "This treats milk protein allergy, but there is no blood in the stool and she is thriving."
+    },
+    {
+     "letter": "C",
+     "text": "Ultrasonography of the pylorus",
+     "why": "Pyloric stenosis causes projectile vomiting with weight loss, usually starting at 3-6 weeks."
+    },
+    {
+     "letter": "D",
+     "text": "Neuroimaging of the head",
+     "why": "Raised intracranial pressure would show a bulging fontanelle or rapid head growth."
+    },
+    {
+     "letter": "E",
+     "text": "Reassurance and holding her upright after feeds",
+     "why": "Correct: this is physiologic reflux, which improves as the sphincter matures."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Effortless regurgitation in a comfortable infant with normal growth and stool is physiologic gastroesophageal reflux. The cause is an immature lower esophageal sphincter with low tone, helped by a short esophagus and a liquid diet. It usually resolves by about 12-18 months. Poor growth, blood in the stool, forceful or bilious vomiting, or choking would call for investigation.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Physiologic gastroesophageal reflux in infants (immature LES tone)",
+   "discipline": "Physiology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0022",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0313",
+    "C0319"
+   ],
+   "source_qids": [
+    1647
+   ],
+   "stem": "A 49-year-old man who received a heart transplant 5 months ago develops fever and diarrhea. Colon biopsy shows ulcers with enlarged cells that contain nuclear and cytoplasmic inclusions. He starts intravenous treatment with the first-line drug, and the diarrhea improves. Two weeks later he has a new fever and painful mouth ulcers. Laboratory results show an absolute neutrophil count of 380/mm3, platelets of 82,000/mm3, and normal aminotransferases and creatinine. Which of the following best explains the laboratory findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Partial inhibition of human DNA polymerase in dividing precursor cells",
+     "why": "Correct: ganciclovir triphosphate is not fully selective for the viral enzyme."
+    },
+    {
+     "letter": "B",
+     "text": "Binding of a pyrophosphate analog to calcium and magnesium",
+     "why": "This describes foscarnet, which causes electrolyte loss and kidney injury."
+    },
+    {
+     "letter": "C",
+     "text": "Formation of toxic hydrazine metabolites in hepatocytes",
+     "why": "This describes isoniazid, and his aminotransferases are normal."
+    },
+    {
+     "letter": "D",
+     "text": "Inhibition of mitochondrial DNA polymerase gamma",
+     "why": "This describes older nucleoside reverse transcriptase inhibitors, which cause lactic acidosis, neuropathy and pancreatitis."
+    },
+    {
+     "letter": "E",
+     "text": "Precipitation of drug crystals in the renal tubules",
+     "why": "This describes intravenous acyclovir, and his creatinine is normal."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Cells with nuclear and cytoplasmic inclusions indicate CMV colitis, and the first-line drug is ganciclovir. It is a guanosine analog that blocks CMV DNA polymerase but also inhibits the human enzyme to a lesser degree. Rapidly dividing marrow precursors suffer most, giving neutropenia, thrombocytopenia and anemia. Blood counts are monitored during treatment.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Ganciclovir (CMV DNA polymerase inhibitor; bone marrow suppression)",
+   "discipline": "Pharmacology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0023",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0263",
+    "C0324"
+   ],
+   "source_qids": [
+    15213
+   ],
+   "stem": "A 47-year-old woman has sudden weakness of the right arm and difficulty speaking. For 6 years she has had worsening constipation, and food often sticks in her chest. She grew up in a house with adobe walls in rural Bolivia and moved to the United States at age 30. She drinks a glass of wine on weekends and works in a factory that makes cobalt alloys. Abdominal x-ray shows a markedly dilated sigmoid colon. ECG shows right bundle branch block and frequent ventricular ectopic beats. Echocardiography is most likely to show which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Asymmetric thickening of the interventricular septum",
+     "why": "Hypertrophic cardiomyopathy does not affect the bowel."
+    },
+    {
+     "letter": "B",
+     "text": "Diffuse thinning and dilation of both ventricles without a focal lesion",
+     "why": "Cobalt or alcohol cardiomyopathy looks like this, but neither explains megacolon and dysphagia."
+    },
+    {
+     "letter": "C",
+     "text": "Fusion of the mitral commissures with a small valve opening",
+     "why": "Rheumatic mitral stenosis can cause embolism but not megacolon."
+    },
+    {
+     "letter": "D",
+     "text": "Thin-walled aneurysm of the left ventricular apex",
+     "why": "Correct: typical of chronic Chagas disease, and a source of mural thrombus."
+    },
+    {
+     "letter": "E",
+     "text": "Vegetation on the tricuspid valve",
+     "why": "Right-sided endocarditis sends emboli to the lungs, not the brain."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Chronic Trypanosoma cruzi infection damages both the heart and the enteric plexuses. The combination of dysphagia, megacolon, conduction disease and embolic stroke in someone who grew up in rural South America points to Chagas disease. The typical cardiac lesion is a localized apical aneurysm, which holds thrombus and triggers ventricular arrhythmia. Cobalt exposure would cause diffuse dilation and would leave the bowel normal.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "Chagas disease (Trypanosoma cruzi: cardiomyopathy, megaesophagus, megacolon)",
+   "discipline": "Microbiology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0024",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0036",
+    "C0325",
+    "C0327"
+   ],
+   "source_qids": [
+    1576
+   ],
+   "stem": "A 61-year-old woman who received a kidney transplant 3 months ago has had fever, dry cough and increasing dyspnea for 10 days. She takes tacrolimus, mycophenolate, prednisone and trimethoprim-sulfamethoxazole. Oxygen saturation is 88%. CT shows diffuse ground-glass opacities without nodules or cavities. Fluid from bronchoalveolar lavage contains scattered cells several times larger than their neighbors, each with a single dark nuclear inclusion surrounded by a clear zone. Gram, silver and modified acid-fast stains are negative. The organism has the same type of envelope and genome as the cause of which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Brain abscess treated with sulfonamides in an immunocompromised patient",
+     "why": "This is Nocardia, a branching weakly acid-fast bacterium; the stains are negative and she takes trimethoprim-sulfamethoxazole."
+    },
+    {
+     "letter": "B",
+     "text": "Common cold in a school-aged child",
+     "why": "Rhinovirus is a nonenveloped RNA virus."
+    },
+    {
+     "letter": "C",
+     "text": "Dermatomal vesicular rash in an older adult",
+     "why": "Correct: varicella zoster virus is also a herpesvirus, enveloped with double-stranded DNA."
+    },
+    {
+     "letter": "D",
+     "text": "Outbreaks of fever, sore throat and conjunctivitis at a summer camp",
+     "why": "Adenovirus has double-stranded DNA but no envelope."
+    },
+    {
+     "letter": "E",
+     "text": "Seasonal outbreaks of fever and myalgia controlled by a yearly vaccine",
+     "why": "Influenza virus is enveloped, but its genome is segmented RNA."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Very large cells with a dark nuclear inclusion and clear halo (owl's eye) are infected with CMV, a common cause of pneumonitis in the first months after transplant. CMV is a herpesvirus: enveloped with linear double-stranded DNA, like varicella zoster, herpes simplex and Epstein-Barr viruses. Trimethoprim-sulfamethoxazole protects against Pneumocystis and most Nocardia but not CMV.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "CMV colitis / CMV reactivation in AIDS",
+   "discipline": "Microbiology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0025",
+   "created": "2026-12-23",
+   "concept_ids": [
+    "C0119",
+    "C0120"
+   ],
+   "source_qids": [
+    15228
+   ],
+   "stem": "A 52-year-old man has a painless lump below the angle of the left jaw that has grown over 2 months. He has never smoked and seldom drinks alcohol. He has no nasal blockage, nosebleeds or hearing change. Laryngoscopy shows a 2-cm firm mass at the base of the tongue. Biopsy of the mass shows squamous cell carcinoma with strong nuclear and cytoplasmic staining for p16. Which of the following viral products most directly explains the p16 overexpression?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Envelope glycoprotein that binds CD21 on B cells",
+     "why": "This is EBV gp350, which allows entry; EBV carcinoma arises in the nasopharynx."
+    },
+    {
+     "letter": "B",
+     "text": "Latent membrane protein that mimics CD40 signaling",
+     "why": "This is EBV LMP-1; EBV carcinoma arises in the nasopharynx, often with ear effusion or nasal blockage."
+    },
+    {
+     "letter": "C",
+     "text": "Protein that activates viral thymidine kinase genes",
+     "why": "Herpes simplex virus does not cause this cancer."
+    },
+    {
+     "letter": "D",
+     "text": "Transactivator of viral transcription that binds TAR RNA",
+     "why": "HIV Tat raises cancer risk only indirectly."
+    },
+    {
+     "letter": "E",
+     "text": "Early protein that binds and inactivates the Rb protein",
+     "why": "Correct: HPV E7 removes Rb, which releases p16 from its normal repression."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Squamous cell carcinoma of the base of the tongue or tonsil in a nonsmoker is usually caused by HPV-16. HPV E7 inactivates Rb; without Rb feedback the cell makes large amounts of p16, so p16 staining serves as a marker of HPV-related cancer. E6 adds to this by degrading p53. EBV is linked to carcinoma of the nasopharynx, so name the anatomic site before choosing the virus.",
+   "fact_check": "Passed (second-pass review 2026-12-23)",
+   "concept": "HPV oncogenesis (E6 degrades p53, E7 inhibits Rb; genome integration)",
+   "discipline": "Microbiology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
   }
  ]
 }
