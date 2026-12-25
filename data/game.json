@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:54:29",
+ "generated_at": "2026-12-25T18:33:26",
  "systems": {
   "neuro": {
    "n": "Behavioral & Neuro",
@@ -31,6 +31,10 @@
   },
   "cardio": {
    "n": "Cardio",
+   "s": ""
+  },
+  "humdev": {
+   "n": "Human Dev",
    "s": ""
   }
  },
@@ -750,6 +754,7 @@
    "concept_id": "C0030",
    "decks": [
     "repro",
+    "traps",
     "due"
    ],
    "src": "pair",
@@ -2275,7 +2280,8 @@
    "system": "gi",
    "concept_id": "C0096",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0061"
@@ -2296,7 +2302,8 @@
    "system": "gi",
    "concept_id": "C0097",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0061"
@@ -2317,7 +2324,8 @@
    "system": "gi",
    "concept_id": "C0099",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0062"
@@ -2338,7 +2346,8 @@
    "system": "gi",
    "concept_id": "C0096",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0063"
@@ -2359,7 +2368,8 @@
    "system": "gi",
    "concept_id": "C0098",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0063"
@@ -3038,7 +3048,8 @@
    "system": "gi",
    "concept_id": "C0143",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0082"
@@ -3059,7 +3070,8 @@
    "system": "gi",
    "concept_id": "C0096",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0082"
@@ -3081,7 +3093,8 @@
    "concept_id": "C0143",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0083"
@@ -3103,7 +3116,8 @@
    "concept_id": "C0114",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0083"
@@ -3124,7 +3138,8 @@
    "system": "gi",
    "concept_id": "C0100",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0084"
@@ -3587,7 +3602,8 @@
    "concept_id": "C0168",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0099"
@@ -3609,7 +3625,8 @@
    "concept_id": "C0167",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0099"
@@ -3630,7 +3647,8 @@
    "system": "gi",
    "concept_id": "C0169",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0100"
@@ -3824,7 +3842,8 @@
    "concept_id": "C0143",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "307-15"
@@ -3846,7 +3865,8 @@
    "concept_id": "C0167",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "10583-15"
@@ -3889,7 +3909,8 @@
    "system": "gi",
    "concept_id": "C0143",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0143"
@@ -3910,7 +3931,8 @@
    "system": "gi",
    "concept_id": "C0167",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0167"
@@ -4394,7 +4416,8 @@
    "concept_id": "C0197",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0121"
@@ -4415,7 +4438,8 @@
    "system": "gi",
    "concept_id": "C0200",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0122"
@@ -4436,7 +4460,8 @@
    "system": "gi",
    "concept_id": "C0198",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0123"
@@ -4941,7 +4966,8 @@
    "concept_id": "C0220",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0143"
@@ -4962,7 +4988,8 @@
    "system": "gi",
    "concept_id": "C0222",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0144"
@@ -5135,7 +5162,8 @@
    "concept_id": "C0234",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0152"
@@ -5157,7 +5185,8 @@
    "concept_id": "C0230",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0152"
@@ -5178,7 +5207,8 @@
    "system": "gi",
    "concept_id": "C0231",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0153"
@@ -5199,7 +5229,8 @@
    "system": "multi",
    "concept_id": "C0232",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0154"
@@ -5263,7 +5294,8 @@
    "concept_id": "C0195",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "14837-16"
@@ -5285,7 +5317,8 @@
    "concept_id": "C0219",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "126-16"
@@ -5330,7 +5363,8 @@
    "concept_id": "C0230",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "12049-16"
@@ -5351,7 +5385,8 @@
    "system": "gi",
    "concept_id": "C0195",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0195"
@@ -5372,7 +5407,8 @@
    "system": "gi",
    "concept_id": "C0219",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0219"
@@ -5415,7 +5451,8 @@
    "system": "multi",
    "concept_id": "C0230",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "core",
    "ref": "C0230"
@@ -5653,7 +5690,8 @@
    "concept_id": "C0245",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0163"
@@ -5674,7 +5712,8 @@
    "system": "renal",
    "concept_id": "C0246",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0164"
@@ -5695,7 +5734,8 @@
    "system": "gi",
    "concept_id": "C0244",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0165"
@@ -5716,7 +5756,8 @@
    "system": "gi",
    "concept_id": "C0247",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0166"
@@ -6579,7 +6620,8 @@
    "system": "gi",
    "concept_id": "C0099",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0196"
@@ -6600,7 +6642,8 @@
    "system": "gi",
    "concept_id": "C0098",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0196"
@@ -6664,7 +6707,8 @@
    "concept_id": "C0114",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0200"
@@ -6769,7 +6813,8 @@
    "system": "cardio",
    "concept_id": "C0236",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "pair",
    "ref": "D0205"
@@ -6790,7 +6835,8 @@
    "system": "cardio",
    "concept_id": "C0284",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "pair",
    "ref": "D0205"
@@ -6812,7 +6858,8 @@
    "concept_id": "C0285",
    "decks": [
     "cardio",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0206"
@@ -6833,7 +6880,8 @@
    "system": "cardio",
    "concept_id": "C0238",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "pair",
    "ref": "D0207"
@@ -6855,7 +6903,8 @@
    "concept_id": "C0096",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0208"
@@ -6877,7 +6926,8 @@
    "concept_id": "C0100",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0208"
@@ -7069,7 +7119,8 @@
    "concept_id": "C0244",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "14880-17"
@@ -7091,7 +7142,8 @@
    "concept_id": "C0099",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "14879-17"
@@ -7113,7 +7165,8 @@
    "concept_id": "C0284",
    "decks": [
     "cardio",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "8333-17"
@@ -7135,7 +7188,8 @@
    "concept_id": "C0096",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "14915-17"
@@ -7178,7 +7232,8 @@
    "system": "gi",
    "concept_id": "C0244",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0244"
@@ -7199,7 +7254,8 @@
    "system": "gi",
    "concept_id": "C0099",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0099"
@@ -7220,7 +7276,8 @@
    "system": "cardio",
    "concept_id": "C0284",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "core",
    "ref": "C0284"
@@ -7691,7 +7748,8 @@
    "concept_id": "C0310",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0229"
@@ -7713,7 +7771,8 @@
    "concept_id": "C0307",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0229"
@@ -7734,7 +7793,8 @@
    "system": "gi",
    "concept_id": "C0311",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0230"
@@ -7755,7 +7815,8 @@
    "system": "gi",
    "concept_id": "C0308",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0231"
@@ -7776,7 +7837,8 @@
    "system": "neuro",
    "concept_id": "C0309",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0232"
@@ -7945,7 +8007,8 @@
    "concept_id": "C0319",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0237"
@@ -7966,7 +8029,8 @@
    "system": "multi",
    "concept_id": "C0321",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0238"
@@ -7987,7 +8051,8 @@
    "system": "cardio",
    "concept_id": "C0320",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "pair",
    "ref": "D0239"
@@ -8093,7 +8158,8 @@
    "concept_id": "C0263",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0242"
@@ -8115,7 +8181,8 @@
    "concept_id": "C0324",
    "decks": [
     "cardio",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0242"
@@ -8137,7 +8204,8 @@
    "concept_id": "C0036",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0243"
@@ -8158,7 +8226,8 @@
    "system": "renal",
    "concept_id": "C0330",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0244"
@@ -8179,7 +8248,8 @@
    "system": "renal",
    "concept_id": "C0328",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0245"
@@ -8200,7 +8270,8 @@
    "system": "gi",
    "concept_id": "C0036",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0245"
@@ -8221,7 +8292,8 @@
    "system": "renal",
    "concept_id": "C0329",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0246"
@@ -8242,7 +8314,8 @@
    "system": "renal",
    "concept_id": "C0326",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0246"
@@ -9167,7 +9240,8 @@
    "concept_id": "C0120",
    "decks": [
     "blood",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0275"
@@ -9189,7 +9263,8 @@
    "concept_id": "C0119",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0275"
@@ -9210,7 +9285,8 @@
    "system": "multi",
    "concept_id": "C0379",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0276"
@@ -9231,7 +9307,8 @@
    "system": "multi",
    "concept_id": "C0380",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0276"
@@ -9549,7 +9626,8 @@
    "concept_id": "C0307",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "107774-18"
@@ -9571,7 +9649,8 @@
    "concept_id": "C0313",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "1647-18"
@@ -9593,7 +9672,8 @@
    "concept_id": "C0263",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "15213-18"
@@ -9615,7 +9695,8 @@
    "concept_id": "C0036",
    "decks": [
     "gi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "1576-18"
@@ -9637,7 +9718,8 @@
    "concept_id": "C0119",
    "decks": [
     "multi",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "15228-18"
@@ -9680,7 +9762,8 @@
    "system": "gi",
    "concept_id": "C0307",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0307"
@@ -9701,7 +9784,8 @@
    "system": "multi",
    "concept_id": "C0313",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "core",
    "ref": "C0313"
@@ -9722,7 +9806,8 @@
    "system": "multi",
    "concept_id": "C0263",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "core",
    "ref": "C0263"
@@ -9765,7 +9850,8 @@
    "system": "multi",
    "concept_id": "C0119",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "core",
    "ref": "C0119"
@@ -10296,7 +10382,8 @@
    "concept_id": "C0427",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0304"
@@ -10318,7 +10405,8 @@
    "concept_id": "C0304",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0304"
@@ -10339,7 +10427,8 @@
    "system": "renal",
    "concept_id": "C0428",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0305"
@@ -11143,7 +11232,8 @@
    "system": "gi",
    "concept_id": "C0476",
    "decks": [
-    "gi"
+    "gi",
+    "traps"
    ],
    "src": "pair",
    "ref": "D0338"
@@ -11164,7 +11254,8 @@
    "system": "gi",
    "concept_id": "C0437",
    "decks": [
-    "gi"
+    "gi",
+    "traps"
    ],
    "src": "pair",
    "ref": "D0338"
@@ -11635,7 +11726,8 @@
    "concept_id": "C0499",
    "decks": [
     "repro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0353"
@@ -11657,7 +11749,8 @@
    "concept_id": "C0497",
    "decks": [
     "repro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0353"
@@ -11976,7 +12069,8 @@
    "concept_id": "C0519",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0366"
@@ -11998,7 +12092,8 @@
    "concept_id": "C0520",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0366"
@@ -12145,7 +12240,8 @@
    "system": "renal",
    "concept_id": "C0530",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0371"
@@ -12166,7 +12262,8 @@
    "system": "multi",
    "concept_id": "C0521",
    "decks": [
-    "multi"
+    "multi",
+    "due"
    ],
    "src": "pair",
    "ref": "D0371"
@@ -12188,7 +12285,8 @@
    "concept_id": "C0530",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0372"
@@ -13543,7 +13641,8 @@
    "system": "neuro",
    "concept_id": "C0592",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0421"
@@ -13564,7 +13663,8 @@
    "system": "neuro",
    "concept_id": "C0406",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0421"
@@ -13585,7 +13685,8 @@
    "system": "msk",
    "concept_id": "C0403",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0422"
@@ -13606,7 +13707,8 @@
    "system": "neuro",
    "concept_id": "C0592",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0422"
@@ -13628,7 +13730,8 @@
    "concept_id": "C0260",
    "decks": [
     "neuro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0423"
@@ -14267,7 +14370,8 @@
    "concept_id": "C0427",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "487-19"
@@ -14465,7 +14569,8 @@
    "concept_id": "C0497",
    "decks": [
     "repro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "1660-20"
@@ -14509,7 +14614,8 @@
    "concept_id": "C0519",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "491-20"
@@ -14531,7 +14637,8 @@
    "concept_id": "C0530",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "804-20"
@@ -14729,7 +14836,8 @@
    "concept_id": "C0592",
    "decks": [
     "neuro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "11676-21"
@@ -14878,7 +14986,8 @@
    "system": "renal",
    "concept_id": "C0427",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "core",
    "ref": "C0427"
@@ -15046,7 +15155,8 @@
    "system": "repro",
    "concept_id": "C0497",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "core",
    "ref": "C0497"
@@ -15088,7 +15198,8 @@
    "system": "renal",
    "concept_id": "C0519",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "core",
    "ref": "C0519"
@@ -15109,7 +15220,8 @@
    "system": "renal",
    "concept_id": "C0530",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "core",
    "ref": "C0530"
@@ -15235,7 +15347,8 @@
    "system": "neuro",
    "concept_id": "C0592",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "core",
    "ref": "C0592"
@@ -15281,6 +15394,4955 @@
    ],
    "src": "core",
    "ref": "C0083"
+  },
+  {
+   "id": "G0714",
+   "q": [
+    "SHARP, pinpoint abdominal pain that is worse with movement comes from",
+    "Parietal peritoneum",
+    [
+     "Visceral peritoneum",
+     "Stretched bowel wall",
+     "Mesenteric plexus"
+    ],
+    "Somatic nerves give the exact site.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0615",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0445"
+  },
+  {
+   "id": "G0715",
+   "q": [
+    "Early appendicitis is felt at the umbilicus because visceral fibers enter at",
+    "T10",
+    [
+     "T4",
+     "L1",
+     "S2"
+    ],
+    "The pain is dull and midline.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0617",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0445"
+  },
+  {
+   "id": "G0716",
+   "q": [
+    "Child with right lower pain; large mesenteric nodes, normal appendix, Yersinia",
+    "Mesenteric adenitis",
+    [
+     "Acute appendicitis",
+     "Intussusception",
+     "Meckel diverticulitis"
+    ],
+    "It mimics appendicitis but needs no surgery.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0618",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0446"
+  },
+  {
+   "id": "G0717",
+   "q": [
+    "Antidote for benzodiazepine overdose",
+    "Flumazenil",
+    [
+     "Naloxone",
+     "Cyproheptadine",
+     "Physostigmine"
+    ],
+    "Competitive blocker at the GABA-A receptor.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0620",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0447"
+  },
+  {
+   "id": "G0718",
+   "q": [
+    "Coma with PINPOINT pupils and slow breathing: antidote",
+    "Naloxone",
+    [
+     "Flumazenil",
+     "Atropine",
+     "Physostigmine"
+    ],
+    "Opioid overdose.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0621",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0447"
+  },
+  {
+   "id": "G0719",
+   "q": [
+    "Best drug group for MOTION SICKNESS",
+    "H1 or muscarinic blockers",
+    [
+     "5-HT3 blockers",
+     "NK1 blockers",
+     "Prokinetics"
+    ],
+    "Meclizine and scopolamine act on vestibular input.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0188",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0448"
+  },
+  {
+   "id": "G0720",
+   "q": [
+    "Colitis with a THICK wall, cobblestones and a normal rectum",
+    "Crohn disease",
+    [
+     "Ulcerative colitis",
+     "Ischemic colitis",
+     "Collagenous colitis"
+    ],
+    "Transmural and patchy. It can be bloody.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0118",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0449"
+  },
+  {
+   "id": "G0721",
+   "q": [
+    "Continuous mucosal inflammation that ALWAYS involves the rectum",
+    "Ulcerative colitis",
+    [
+     "Crohn disease",
+     "Amebic colitis",
+     "Celiac disease"
+    ],
+    "Mucosa and submucosa only.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0378",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0449"
+  },
+  {
+   "id": "G0722",
+   "q": [
+    "Watery diarrhea with a NORMAL-looking colon and a thick subepithelial band",
+    "Collagenous colitis",
+    [
+     "Ulcerative colitis",
+     "Crohn disease",
+     "Ischemic colitis"
+    ],
+    "Usually middle-aged women.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0600",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0450"
+  },
+  {
+   "id": "G0723",
+   "q": [
+    "Varices and big spleen with a NORMAL liver biopsy",
+    "Portal vein thrombosis",
+    [
+     "Budd-Chiari syndrome",
+     "Alcoholic cirrhosis",
+     "Right heart failure"
+    ],
+    "The block is before the liver.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0623",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0451"
+  },
+  {
+   "id": "G0724",
+   "q": [
+    "Painful big liver, ascites and CENTRILOBULAR congestion in polycythemia vera",
+    "Budd-Chiari syndrome",
+    [
+     "Portal vein thrombosis",
+     "Splenic vein thrombosis",
+     "Hepatic adenoma"
+    ],
+    "The hepatic veins are blocked.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0455",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0451"
+  },
+  {
+   "id": "G0725",
+   "q": [
+    "ISOLATED gastric fundal varices after pancreatitis",
+    "Splenic vein thrombosis",
+    [
+     "Portal vein thrombosis",
+     "Budd-Chiari syndrome",
+     "Cirrhosis"
+    ],
+    "The short gastric veins carry the flow.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0438",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0452"
+  },
+  {
+   "id": "G0726",
+   "q": [
+    "Antibiotic used to speed gastric emptying by acting on motilin receptors",
+    "Erythromycin",
+    [
+     "Ondansetron",
+     "Rifaximin",
+     "Metronidazole"
+    ],
+    "Used in gastroparesis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0487",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0453"
+  },
+  {
+   "id": "G0727",
+   "q": [
+    "Travel, fever, no appetite, then DARK urine and jaundice within days",
+    "Hepatitis A",
+    [
+     "Primary biliary cholangitis",
+     "Hemochromatosis",
+     "Gilbert syndrome"
+    ],
+    "Self-limited; never chronic.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0472",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0454"
+  },
+  {
+   "id": "G0728",
+   "q": [
+    "Colon cancer that is FLAT, multifocal and loses p53 early",
+    "Colitis-associated cancer",
+    [
+     "Sporadic colon cancer",
+     "Familial polyposis cancer",
+     "Carcinoid tumor"
+    ],
+    "Arises after years of ulcerative colitis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0624",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0455"
+  },
+  {
+   "id": "G0729",
+   "q": [
+    "Groin hernia BELOW the inguinal ligament in an older woman",
+    "Femoral hernia",
+    [
+     "Direct inguinal hernia",
+     "Indirect inguinal hernia",
+     "Obturator hernia"
+    ],
+    "High risk of incarceration.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0630",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0456"
+  },
+  {
+   "id": "G0730",
+   "q": [
+    "Polyp histology with the HIGHEST risk of colon cancer",
+    "Villous adenoma",
+    [
+     "Tubular adenoma",
+     "Hyperplastic polyp",
+     "Juvenile polyp"
+    ],
+    "Large size and dysplasia add risk.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0625",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0457"
+  },
+  {
+   "id": "G0731",
+   "q": [
+    "Most common NONneoplastic colon polyp",
+    "Hyperplastic polyp",
+    [
+     "Tubular adenoma",
+     "Villous adenoma",
+     "Sessile serrated polyp"
+    ],
+    "Usually small, in the rectosigmoid.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0631",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0457"
+  },
+  {
+   "id": "G0732",
+   "q": [
+    "DOUBLE BUBBLE with no distal gas; failed recanalization",
+    "Duodenal atresia",
+    [
+     "Hirschsprung disease",
+     "Pyloric stenosis",
+     "Jejunal atresia"
+    ],
+    "Linked to Down syndrome.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0632",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0458"
+  },
+  {
+   "id": "G0733",
+   "q": [
+    "Newborn with a tight rectum and a burst of gas on rectal exam",
+    "Hirschsprung disease",
+    [
+     "Duodenal atresia",
+     "Meconium ileus",
+     "Malrotation"
+    ],
+    "Neural crest cells did not reach the distal colon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0258",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0458"
+  },
+  {
+   "id": "G0734",
+   "q": [
+    "Hyperparathyroidism plus a PITUITARY tumor: look for a tumor of the",
+    "Pancreas",
+    [
+     "Adrenal medulla",
+     "Thyroid C cells",
+     "Colon"
+    ],
+    "MEN1: the 3 Ps.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0499",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0460"
+  },
+  {
+   "id": "G0735",
+   "q": [
+    "Gene for medullary thyroid cancer with pheochromocytoma",
+    "RET",
+    [
+     "MEN1",
+     "VHL",
+     "NF1"
+    ],
+    "A gain-of-function proto-oncogene.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0633",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0460"
+  },
+  {
+   "id": "G0736",
+   "q": [
+    "Early right-sided colon cancer, NO polyposis, relatives with endometrial cancer",
+    "Lynch syndrome",
+    [
+     "Familial adenomatous polyposis",
+     "Peutz-Jeghers syndrome",
+     "Li-Fraumeni syndrome"
+    ],
+    "Mismatch repair genes MSH2 and MLH1.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0635",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0461"
+  },
+  {
+   "id": "G0737",
+   "q": [
+    "Hundreds of colon polyps by age 20; cancer risk near 100%",
+    "Familial adenomatous polyposis",
+    [
+     "Lynch syndrome",
+     "Juvenile polyp",
+     "Cowden syndrome"
+    ],
+    "Germline APC mutation.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0231",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0461"
+  },
+  {
+   "id": "G0738",
+   "q": [
+    "ALT 800, NORMAL alkaline phosphatase, anti-smooth muscle antibody",
+    "Autoimmune hepatitis",
+    [
+     "Primary sclerosing cholangitis",
+     "Primary biliary cholangitis",
+     "Biliary stricture"
+    ],
+    "Plasma cells around the portal tracts.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0090",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0462"
+  },
+  {
+   "id": "G0739",
+   "q": [
+    "Before starting infliximab, screen for",
+    "Latent tuberculosis",
+    [
+     "Celiac disease",
+     "G6PD deficiency",
+     "Colon cancer"
+    ],
+    "TNF-alpha keeps granulomas intact.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0639",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0463"
+  },
+  {
+   "id": "G0740",
+   "q": [
+    "Antibody that depletes B cells through CD20",
+    "Rituximab",
+    [
+     "Infliximab",
+     "Nivolumab",
+     "Muromonab"
+    ],
+    "Watch for hepatitis B reactivation.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0641",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0463"
+  },
+  {
+   "id": "G0741",
+   "q": [
+    "Physiologic newborn jaundice: production up, conjugation down, and recycling",
+    "Increased",
+    [
+     "Decreased",
+     "Unchanged",
+     "Absent"
+    ],
+    "A gut with few bacteria reabsorbs more bilirubin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0593",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0464"
+  },
+  {
+   "id": "G0742",
+   "q": [
+    "Repair pathway that fails with BRCA1 or BRCA2 mutation",
+    "Homologous recombination",
+    [
+     "Mismatch repair",
+     "Nucleotide excision repair",
+     "Base excision repair"
+    ],
+    "It repairs double-strand breaks.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0634",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0465"
+  },
+  {
+   "id": "G0743",
+   "q": [
+    "SEVERE pain with each stool and streaks of blood",
+    "Anal fissure",
+    [
+     "Internal hemorrhoid",
+     "Rectal cancer",
+     "Diverticular bleeding"
+    ],
+    "Distal to the dentate line, posterior midline.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0645",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0466"
+  },
+  {
+   "id": "G0744",
+   "q": [
+    "LATERAL anal fissure should make you think of",
+    "Crohn disease",
+    [
+     "Constipation",
+     "Ulcerative colitis",
+     "Hemorrhoids"
+    ],
+    "Usual fissures lie in the posterior midline.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0647",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0467"
+  },
+  {
+   "id": "G0745",
+   "q": [
+    "First nodes for cancer of the VULVA or lower anal canal",
+    "Superficial inguinal",
+    [
+     "External iliac",
+     "Internal iliac",
+     "Para-aortic"
+    ],
+    "They drain skin below the umbilicus.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0648",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0468"
+  },
+  {
+   "id": "G0746",
+   "q": [
+    "First nodes for cancer of the PROSTATE",
+    "Internal iliac",
+    [
+     "Superficial inguinal",
+     "Para-aortic",
+     "Inferior mesenteric"
+    ],
+    "Deep pelvic organ, so the nodes cannot be felt.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0649",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0468"
+  },
+  {
+   "id": "G0747",
+   "q": [
+    "First nodes for cancer of the TESTIS or ovary",
+    "Para-aortic",
+    [
+     "Superficial inguinal",
+     "Deep inguinal",
+     "External iliac"
+    ],
+    "Gonads come from the abdomen.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0650",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0469"
+  },
+  {
+   "id": "G0748",
+   "q": [
+    "Family with sarcoma, breast, brain and adrenal cancers at a young age: gene",
+    "TP53",
+    [
+     "APC",
+     "RB1",
+     "BRCA1"
+    ],
+    "Li-Fraumeni syndrome.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0651",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0470"
+  },
+  {
+   "id": "G0749",
+   "q": [
+    "Diarrhea that STOPS with fasting, with bloating after milk",
+    "Lactase deficiency",
+    [
+     "Carcinoid syndrome",
+     "VIPoma",
+     "Cholera"
+    ],
+    "Osmotic diarrhea needs the food.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0205",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0471"
+  },
+  {
+   "id": "G0750",
+   "q": [
+    "LAST gene step from adenoma to carcinoma in sporadic colon cancer",
+    "TP53",
+    [
+     "APC",
+     "KRAS",
+     "MSH2"
+    ],
+    "Order: APC, KRAS, p53.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0232",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0472"
+  },
+  {
+   "id": "G0751",
+   "q": [
+    "Ileocecal granulomas with NECROTIC centers",
+    "Intestinal tuberculosis",
+    [
+     "Crohn disease",
+     "Ulcerative colitis",
+     "Yersinia ileitis"
+    ],
+    "Crohn granulomas do not caseate.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0368",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0473"
+  },
+  {
+   "id": "G0752",
+   "q": [
+    "FLASK-SHAPED colon ulcers after travel",
+    "Entamoeba histolytica",
+    [
+     "Crohn disease",
+     "Clostridioides difficile",
+     "Giardia"
+    ],
+    "May cause a liver abscess.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0377",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0474"
+  },
+  {
+   "id": "G0753",
+   "q": [
+    "PAINLESS hemorrhoids above the dentate line drain toward the",
+    "Inferior mesenteric vein",
+    [
+     "Internal pudendal vein",
+     "External iliac vein",
+     "Left renal vein"
+    ],
+    "Superior rectal vein, then portal system.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0646",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0475"
+  },
+  {
+   "id": "G0754",
+   "q": [
+    "PAINFUL hemorrhoids below the dentate line drain to the",
+    "Internal pudendal vein",
+    [
+     "Inferior mesenteric vein",
+     "Splenic vein",
+     "External iliac vein"
+    ],
+    "Inferior rectal vein, then caval system.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0658",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0475"
+  },
+  {
+   "id": "G0755",
+   "q": [
+    "DELAYED chemotherapy vomiting (days 2-5) is driven by",
+    "Substance P",
+    [
+     "Serotonin",
+     "Histamine",
+     "Motilin"
+    ],
+    "Block NK1 receptors with aprepitant.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0660",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0476"
+  },
+  {
+   "id": "G0756",
+   "q": [
+    "ACUTE chemotherapy vomiting (first 24 hours) is driven by",
+    "Serotonin",
+    [
+     "Substance P",
+     "Motilin",
+     "Acetylcholine"
+    ],
+    "Block 5-HT3 receptors with ondansetron.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0187",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0476"
+  },
+  {
+   "id": "G0757",
+   "q": [
+    "Drug that lowers B cells, T cells, antibodies AND IL-2",
+    "Azathioprine",
+    [
+     "Rituximab",
+     "Tacrolimus",
+     "Infliximab"
+    ],
+    "It blocks purine synthesis in all dividing cells.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0666",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0477"
+  },
+  {
+   "id": "G0758",
+   "q": [
+    "Transplant drug that blocks IL-2 transcription through calcineurin",
+    "Tacrolimus",
+    [
+     "Azathioprine",
+     "Sirolimus",
+     "Rituximab"
+    ],
+    "NFAT stays phosphorylated.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0667",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0478"
+  },
+  {
+   "id": "G0759",
+   "q": [
+    "Bowel outside the abdomen WITHOUT a sac, right of the umbilicus",
+    "Gastroschisis",
+    [
+     "Omphalocele",
+     "Diaphragmatic hernia",
+     "Umbilical hernia"
+    ],
+    "Omphalocele has a sac and is midline.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0668",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0479"
+  },
+  {
+   "id": "G0760",
+   "q": [
+    "Newborn with a SCAPHOID abdomen and bowel in the left chest: failed closure of",
+    "Pleuroperitoneal fold",
+    [
+     "Ventral body wall",
+     "Tracheoesophageal septum",
+     "Pleuropericardial membrane"
+    ],
+    "Congenital diaphragmatic hernia.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0246",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0480"
+  },
+  {
+   "id": "G0761",
+   "q": [
+    "Aortic dissection in a SHORT girl with streak ovaries",
+    "Turner syndrome",
+    [
+     "Marfan syndrome",
+     "Ehlers-Danlos syndrome",
+     "Down syndrome"
+    ],
+    "Bicuspid aortic valve and horseshoe kidney too.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0670",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0481"
+  },
+  {
+   "id": "G0762",
+   "q": [
+    "Aortic dissection in a TALL patient with lens dislocation",
+    "Marfan syndrome",
+    [
+     "Turner syndrome",
+     "Homocystinuria",
+     "Klinefelter syndrome"
+    ],
+    "Fibrillin-1 defect.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0671",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0481"
+  },
+  {
+   "id": "G0763",
+   "q": [
+    "Valve lesion typical of Turner syndrome",
+    "Bicuspid aortic valve",
+    [
+     "Mitral valve prolapse",
+     "Mitral stenosis",
+     "Tricuspid atresia"
+    ],
+    "Aortic, not mitral.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0673",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0482"
+  },
+  {
+   "id": "G0764",
+   "q": [
+    "Midsystolic click in a patient with Marfan syndrome",
+    "Mitral valve prolapse",
+    [
+     "Bicuspid aortic valve",
+     "Mitral stenosis",
+     "Aortic stenosis"
+    ],
+    "Myxomatous leaflets bulge into the atrium.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0672",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0482"
+  },
+  {
+   "id": "G0765",
+   "q": [
+    "46,XY undervirilized with HYPERTENSION and low testosterone",
+    "17-alpha-hydroxylase deficiency",
+    [
+     "5-alpha reductase deficiency",
+     "21-hydroxylase deficiency",
+     "Androgen insensitivity"
+    ],
+    "Mineralocorticoids rise.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0678",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0483"
+  },
+  {
+   "id": "G0766",
+   "q": [
+    "Embryonic origin of the ANTERIOR pituitary",
+    "Surface ectoderm",
+    [
+     "Neural tube",
+     "Neural crest",
+     "Endoderm"
+    ],
+    "It grows from the Rathke pouch.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0682",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0484"
+  },
+  {
+   "id": "G0767",
+   "q": [
+    "Embryonic origin of the POSTERIOR pituitary",
+    "Neural tube",
+    [
+     "Surface ectoderm",
+     "Neural crest",
+     "Mesoderm"
+    ],
+    "It grows down from the diencephalon.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0686",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0484"
+  },
+  {
+   "id": "G0768",
+   "q": [
+    "Embryonic origin of melanocytes and Schwann cells",
+    "Neural crest",
+    [
+     "Surface ectoderm",
+     "Neural tube",
+     "Mesoderm"
+    ],
+    "Migrating cells.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0685",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0485"
+  },
+  {
+   "id": "G0769",
+   "q": [
+    "Ligament that carries the OVARIAN vessels",
+    "Infundibulopelvic",
+    [
+     "Cardinal",
+     "Round",
+     "Uterosacral"
+    ],
+    "Also called the suspensory ligament.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0688",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0486"
+  },
+  {
+   "id": "G0770",
+   "q": [
+    "Ligament that carries the UTERINE vessels",
+    "Cardinal",
+    [
+     "Infundibulopelvic",
+     "Round",
+     "Uteroovarian"
+    ],
+    "The ureter passes under the artery here.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0690",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0486"
+  },
+  {
+   "id": "G0771",
+   "q": [
+    "SUDDEN one-sided pelvic pain, 6-cm cyst, no fever, normal white count",
+    "Ovarian torsion",
+    [
+     "Tubo-ovarian abscess",
+     "Appendicitis",
+     "Endometriosis"
+    ],
+    "No blood flow on Doppler.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0689",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0487"
+  },
+  {
+   "id": "G0772",
+   "q": [
+    "Pelvic pain with FEVER, discharge and an adnexal mass after chlamydia",
+    "Tubo-ovarian abscess",
+    [
+     "Ovarian torsion",
+     "Ectopic pregnancy",
+     "Endometrioma"
+    ],
+    "A complication of pelvic inflammatory disease.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0694",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0487"
+  },
+  {
+   "id": "G0773",
+   "q": [
+    "Sudden pelvic pain, adnexal mass and a POSITIVE pregnancy test",
+    "Ectopic pregnancy",
+    [
+     "Ovarian torsion",
+     "Ruptured follicle",
+     "Endometrioma"
+    ],
+    "The test separates it from torsion.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0695",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0488"
+  },
+  {
+   "id": "G0774",
+   "q": [
+    "Gynecomastia, tall, small FIRM testes, LOW testosterone",
+    "Klinefelter syndrome",
+    [
+     "Androgen insensitivity",
+     "Kallmann syndrome",
+     "Prolactinoma"
+    ],
+    "FSH and LH are high.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0697",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0490"
+  },
+  {
+   "id": "G0775",
+   "q": [
+    "Gynecomastia and scant body hair with HIGH testosterone and high LH",
+    "Androgen insensitivity",
+    [
+     "Klinefelter syndrome",
+     "Exogenous androgens",
+     "Kallmann syndrome"
+    ],
+    "The receptor does not respond.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0701",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0490"
+  },
+  {
+   "id": "G0776",
+   "q": [
+    "How a woman with Turner syndrome can become pregnant",
+    "Donor-egg in vitro fertilization",
+    [
+     "Clomiphene",
+     "Pulsatile GnRH",
+     "Bromocriptine"
+    ],
+    "There are no eggs, but the uterus works.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0670",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0491"
+  },
+  {
+   "id": "G0777",
+   "q": [
+    "PULSATILE GnRH treats infertility caused by",
+    "Hypothalamic GnRH deficiency",
+    [
+     "Ovarian failure",
+     "Tubal blockage",
+     "Mullerian agenesis"
+    ],
+    "Continuous GnRH would suppress LH and FSH.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0703",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0491"
+  },
+  {
+   "id": "G0778",
+   "q": [
+    "Cell that secretes hCG after implantation",
+    "Syncytiotrophoblast",
+    [
+     "Cytotrophoblast",
+     "Decidual cell",
+     "Hofbauer cell"
+    ],
+    "Serum hCG can be found by about day 8.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0705",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0492"
+  },
+  {
+   "id": "G0779",
+   "q": [
+    "Stage of the embryo that implants on day 6-7",
+    "Blastocyst",
+    [
+     "Morula",
+     "Zygote",
+     "Gastrula"
+    ],
+    "The morula enters the uterus on day 3-4.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0706",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0492"
+  },
+  {
+   "id": "G0780",
+   "q": [
+    "Nerves in the prostate fascia whose injury causes erectile dysfunction",
+    "Cavernous nerves",
+    [
+     "Pudendal nerve",
+     "Genitofemoral nerve",
+     "Obturator nerve"
+    ],
+    "Parasympathetic, from the prostatic plexus.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0707",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0493"
+  },
+  {
+   "id": "G0781",
+   "q": [
+    "46,XY boy with a normal penis but ALSO a uterus: missing hormone",
+    "Antimullerian hormone",
+    [
+     "Testosterone",
+     "Dihydrotestosterone",
+     "Luteinizing hormone"
+    ],
+    "Made by Sertoli cells.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0712",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0494"
+  },
+  {
+   "id": "G0782",
+   "q": [
+    "Hormone that keeps the epididymis and vas deferens in the embryo",
+    "Testosterone",
+    [
+     "Dihydrotestosterone",
+     "Antimullerian hormone",
+     "Inhibin B"
+    ],
+    "The wolffian ducts need it.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0714",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0494"
+  },
+  {
+   "id": "G0783",
+   "q": [
+    "Hormone needed to form the PENIS, scrotum and prostate",
+    "Dihydrotestosterone",
+    [
+     "Antimullerian hormone",
+     "Inhibin B",
+     "Estradiol"
+    ],
+    "Made by 5-alpha reductase.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0677",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0495"
+  },
+  {
+   "id": "G0784",
+   "q": [
+    "Substance that directly triggers epinephrine release from chromaffin cells",
+    "Acetylcholine",
+    [
+     "ACTH",
+     "Angiotensin II",
+     "Norepinephrine"
+    ],
+    "From preganglionic sympathetic fibers.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0715",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0497"
+  },
+  {
+   "id": "G0785",
+   "q": [
+    "Main driver of the pale, foamy ZONA FASCICULATA",
+    "ACTH",
+    [
+     "Acetylcholine",
+     "Angiotensin II",
+     "Potassium"
+    ],
+    "It secretes cortisol.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0716",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0497"
+  },
+  {
+   "id": "G0786",
+   "q": [
+    "Transmitter of sympathetic postganglionic fibers to SWEAT glands",
+    "Acetylcholine",
+    [
+     "Norepinephrine",
+     "Epinephrine",
+     "Dopamine"
+    ],
+    "The exception; other organs get norepinephrine.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0717",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0498"
+  },
+  {
+   "id": "G0787",
+   "q": [
+    "No puberty and NO SENSE OF SMELL",
+    "Kallmann syndrome",
+    [
+     "Klinefelter syndrome",
+     "Craniopharyngioma",
+     "Turner syndrome"
+    ],
+    "GnRH neurons did not migrate; LH and FSH low.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0718",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0499"
+  },
+  {
+   "id": "G0788",
+   "q": [
+    "Muscular man, small SOFT testes, high testosterone, LOW LH",
+    "Exogenous androgens",
+    [
+     "Klinefelter syndrome",
+     "Androgen insensitivity",
+     "Leydig cell failure"
+    ],
+    "Feedback shuts off LH and sperm production.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0699",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0500"
+  },
+  {
+   "id": "G0789",
+   "q": [
+    "Newborn girl AND her mother were both virilized",
+    "Aromatase deficiency",
+    [
+     "21-hydroxylase deficiency",
+     "5-alpha reductase deficiency",
+     "17-hydroxylase deficiency"
+    ],
+    "Placental androgens reach the mother.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0680",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0501"
+  },
+  {
+   "id": "G0790",
+   "q": [
+    "Virilized newborn girl with SALT WASTING; mother normal",
+    "21-hydroxylase deficiency",
+    [
+     "Aromatase deficiency",
+     "17-hydroxylase deficiency",
+     "5-alpha reductase deficiency"
+    ],
+    "17-hydroxyprogesterone is high.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0679",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0501"
+  },
+  {
+   "id": "G0791",
+   "q": [
+    "Fetus with NO fluid, small lungs and contracted limbs; mother on lisinopril",
+    "ACE inhibitor fetopathy",
+    [
+     "Placental insufficiency",
+     "Fetal alcohol syndrome",
+     "Rubella infection"
+    ],
+    "Low angiotensin II means little urine.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0719",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0502"
+  },
+  {
+   "id": "G0792",
+   "q": [
+    "Blood pressure drug that is SAFE in pregnancy",
+    "Labetalol",
+    [
+     "Lisinopril",
+     "Losartan",
+     "Aliskiren"
+    ],
+    "Nifedipine and methyldopa are also safe.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0720",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0503"
+  },
+  {
+   "id": "G0793",
+   "q": [
+    "Two uterine horns, miscarriages, NORMAL periods: failed",
+    "Lateral duct fusion",
+    [
+     "Vertical duct fusion",
+     "Duct formation",
+     "Mesonephric fusion"
+    ],
+    "Bicornuate uterus.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0723",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0504"
+  },
+  {
+   "id": "G0794",
+   "q": [
+    "Cyclic pain and NO periods from a transverse vaginal septum: failed",
+    "Vertical duct fusion",
+    [
+     "Lateral duct fusion",
+     "Ovarian descent",
+     "Gonad formation"
+    ],
+    "The ducts did not meet the urogenital sinus.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0725",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0504"
+  },
+  {
+   "id": "G0795",
+   "q": [
+    "No uterus, normal ovaries, breasts and pubic hair, 46,XX",
+    "Mullerian agenesis",
+    [
+     "Turner syndrome",
+     "Androgen insensitivity",
+     "Bicornuate uterus"
+    ],
+    "Check the kidneys.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0724",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0505"
+  },
+  {
+   "id": "G0796",
+   "q": [
+    "Other name for the PARAMESONEPHRIC ducts",
+    "Mullerian ducts",
+    [
+     "Wolffian ducts",
+     "Gartner ducts",
+     "Vitelline ducts"
+    ],
+    "They form tubes, uterus and upper vagina.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0723",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0506"
+  },
+  {
+   "id": "G0797",
+   "q": [
+    "Amenorrhea, breasts, no uterus and SCANT pubic hair",
+    "Androgen insensitivity",
+    [
+     "Mullerian agenesis",
+     "Turner syndrome",
+     "Kallmann syndrome"
+    ],
+    "46,XY with testes.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0701",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0507"
+  },
+  {
+   "id": "G0798",
+   "q": [
+    "Spina bifida and anencephaly: which step failed?",
+    "Neural tube closure",
+    [
+     "Neural crest migration",
+     "Cortical neuron migration",
+     "Notochord formation"
+    ],
+    "Folate dependent; closed by week 4.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0729",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0508"
+  },
+  {
+   "id": "G0799",
+   "q": [
+    "Hirschsprung disease: which step failed?",
+    "Neural crest migration",
+    [
+     "Neural tube closure",
+     "Bowel recanalization",
+     "Midgut rotation"
+    ],
+    "Crest migrates; the tube closes.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0685",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0508"
+  },
+  {
+   "id": "G0800",
+   "q": [
+    "Teratogen that causes small ears, THYMUS and outflow tract defects",
+    "Isotretinoin",
+    [
+     "Methotrexate",
+     "Valproate",
+     "Lithium"
+    ],
+    "A vitamin A derivative; it disturbs HOX genes.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0731",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0509"
+  },
+  {
+   "id": "G0801",
+   "q": [
+    "Enzyme blocked by methotrexate",
+    "Dihydrofolate reductase",
+    [
+     "Thymidylate synthase",
+     "Xanthine oxidase",
+     "Methionine synthase"
+    ],
+    "Low folate function: neural tube defects.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0730",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0509"
+  },
+  {
+   "id": "G0802",
+   "q": [
+    "Ligament that joins the ovary to the UTERUS",
+    "Uteroovarian ligament",
+    [
+     "Suspensory ligament",
+     "Cardinal ligament",
+     "Uterosacral ligament"
+    ],
+    "It contains no major named vessel.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0733",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0510"
+  },
+  {
+   "id": "G0803",
+   "q": [
+    "Embryonic origin of thyroid FOLLICULAR cells",
+    "Endoderm",
+    [
+     "Neural crest",
+     "Mesoderm",
+     "Surface ectoderm"
+    ],
+    "Thyroid C cells come from neural crest.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0683",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0511"
+  },
+  {
+   "id": "G0804",
+   "q": [
+    "Embryonic origin of the adrenal CORTEX",
+    "Mesoderm",
+    [
+     "Neural crest",
+     "Endoderm",
+     "Surface ectoderm"
+    ],
+    "The medulla is neural crest.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0684",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0512"
+  },
+  {
+   "id": "G0805",
+   "q": [
+    "ONE-SIDED flank pain after hysterectomy, urinating normally",
+    "Tied ureter",
+    [
+     "Bladder tear",
+     "Uterine artery bleed",
+     "Ovarian torsion"
+    ],
+    "The other kidney compensates.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0734",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0513"
+  },
+  {
+   "id": "G0806",
+   "q": [
+    "Swollen, painful belly and LOW urine output after hysterectomy",
+    "Bladder tear",
+    [
+     "One tied ureter",
+     "Wound infection",
+     "Femoral nerve injury"
+    ],
+    "Urine leaks into the abdomen.",
+    0
+   ],
+   "system": "renal",
+   "concept_id": "C0735",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0513"
+  },
+  {
+   "id": "G0807",
+   "q": [
+    "Structure that passes UNDER the uterine artery",
+    "Ureter",
+    [
+     "Ovarian artery",
+     "Round ligament",
+     "Obturator nerve"
+    ],
+    "Water under the bridge.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0734",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0514"
+  },
+  {
+   "id": "G0808",
+   "q": [
+    "PAINFUL third-trimester bleeding with a firm uterus",
+    "Placental abruption",
+    [
+     "Placenta previa",
+     "Vasa previa",
+     "Cervical polyp"
+    ],
+    "Hypertension and cocaine raise the risk.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0737",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0515"
+  },
+  {
+   "id": "G0809",
+   "q": [
+    "PAINLESS third-trimester bleeding with a soft uterus",
+    "Placenta previa",
+    [
+     "Placental abruption",
+     "Uterine rupture",
+     "Normal labor"
+    ],
+    "Do not do a digital exam.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0739",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0515"
+  },
+  {
+   "id": "G0810",
+   "q": [
+    "Prior cesarean, sudden pain in labor, fetal head moves back UP",
+    "Uterine rupture",
+    [
+     "Placental abruption",
+     "Placenta previa",
+     "Placenta accreta"
+    ],
+    "Loss of fetal station.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0741",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0516"
+  },
+  {
+   "id": "G0811",
+   "q": [
+    "Mood stabilizer linked to EBSTEIN anomaly",
+    "Lithium",
+    [
+     "Valproate",
+     "Lamotrigine",
+     "Carbamazepine"
+    ],
+    "It harms the heart, not the neural tube.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0345",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0517"
+  },
+  {
+   "id": "G0812",
+   "q": [
+    "Mood stabilizer linked to NEURAL TUBE defects",
+    "Valproate",
+    [
+     "Lithium",
+     "Olanzapine",
+     "Lamotrigine"
+    ],
+    "It disturbs folate metabolism.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0346",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0517"
+  },
+  {
+   "id": "G0813",
+   "q": [
+    "Tremor and mood change with LIVER disease; parents healthy",
+    "Wilson disease",
+    [
+     "Huntington disease",
+     "Friedreich ataxia",
+     "Parkinson disease"
+    ],
+    "Look for corneal rings with a slit lamp.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0476",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0518"
+  },
+  {
+   "id": "G0814",
+   "q": [
+    "Repeat expanded in Friedreich ataxia",
+    "GAA",
+    [
+     "CAG",
+     "CGG",
+     "CTG"
+    ],
+    "CAG is Huntington disease.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0744",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0518"
+  },
+  {
+   "id": "G0815",
+   "q": [
+    "Lipid drug class that can RAISE triglycerides",
+    "Bile acid resins",
+    [
+     "Fibrates",
+     "Niacin",
+     "Statins"
+    ],
+    "Cholestyramine, colestipol, colesevelam.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0525",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0519"
+  },
+  {
+   "id": "G0816",
+   "q": [
+    "Gemfibrozil belongs to which class?",
+    "Fibrates",
+    [
+     "Bile acid resins",
+     "Statins",
+     "PCSK9 inhibitors"
+    ],
+    "It activates PPAR-alpha and lowers triglycerides.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0508",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0519"
+  },
+  {
+   "id": "G0817",
+   "q": [
+    "Lipid drug that RAISES HDL the most and causes flushing",
+    "Niacin",
+    [
+     "Cholestyramine",
+     "Ezetimibe",
+     "Gemfibrozil"
+    ],
+    "It also lowers triglycerides.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0511",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0520"
+  },
+  {
+   "id": "G0818",
+   "q": [
+    "Side effect of scopolamine for seasickness",
+    "Dry mouth",
+    [
+     "Diarrhea",
+     "Frequent urination",
+     "Small pupils"
+    ],
+    "Muscarinic blockade.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0165",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0521"
+  },
+  {
+   "id": "G0819",
+   "q": [
+    "Bloody stool after HYPOTENSION; splenic flexure or rectosigmoid",
+    "Ischemic colitis",
+    [
+     "Diverticulitis",
+     "Ulcerative colitis",
+     "Crohn disease"
+    ],
+    "Watershed areas.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0251",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0522"
+  },
+  {
+   "id": "G0820",
+   "q": [
+    "Fever, left lower quadrant pain, high white count, NO gross blood",
+    "Acute diverticulitis",
+    [
+     "Ischemic colitis",
+     "Colon cancer",
+     "Ulcerative colitis"
+    ],
+    "Small perforation of a pouch.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0256",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0522"
+  },
+  {
+   "id": "G0821",
+   "q": [
+    "Laxatives that act on ENTERIC NERVES",
+    "Bisacodyl and senna",
+    [
+     "Polyethylene glycol and lactulose",
+     "Docusate and mineral oil",
+     "Psyllium and methylcellulose"
+    ],
+    "Stimulant laxatives.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0745",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0523"
+  },
+  {
+   "id": "G0822",
+   "q": [
+    "How polyethylene glycol works",
+    "Holds water in the lumen",
+    [
+     "Excites enteric nerves",
+     "Opens chloride channels",
+     "Coats the stool"
+    ],
+    "Osmotic, like lactulose and magnesium.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0653",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0523"
+  },
+  {
+   "id": "G0823",
+   "q": [
+    "Laxative that lowers the surface tension of stool",
+    "Docusate",
+    [
+     "Bisacodyl",
+     "Lubiprostone",
+     "Lactulose"
+    ],
+    "A surfactant softener.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0746",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0524"
+  },
+  {
+   "id": "G0824",
+   "q": [
+    "Dark skin with LOW blood pressure and high potassium",
+    "Addison disease",
+    [
+     "Hemochromatosis",
+     "Wilson disease",
+     "Cushing syndrome"
+    ],
+    "ACTH and melanocyte-stimulating hormone rise together.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0473",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0525"
+  },
+  {
+   "id": "G0825",
+   "q": [
+    "Bronze skin with a LARGE liver, diabetes and arrhythmia",
+    "Hemochromatosis",
+    [
+     "Addison disease",
+     "Amyloidosis",
+     "Porphyria cutanea tarda"
+    ],
+    "Iron overload, HFE gene.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0437",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0525"
+  },
+  {
+   "id": "G0826",
+   "q": [
+    "Stiff heart, LARGE TONGUE, nephrotic syndrome",
+    "Amyloidosis",
+    [
+     "Hemochromatosis",
+     "Sarcoidosis",
+     "Chagas disease"
+    ],
+    "Congo red shows apple-green birefringence.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0749",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0526"
+  },
+  {
+   "id": "G0827",
+   "q": [
+    "High testosterone with LOW LH",
+    "Taking androgens",
+    [
+     "Androgen insensitivity",
+     "Klinefelter syndrome",
+     "Leydig cell failure"
+    ],
+    "In androgen insensitivity LH is high.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0699",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0527"
+  },
+  {
+   "id": "G0828",
+   "q": [
+    "Neck cyst at the SIDE, in front of the sternocleidomastoid",
+    "Branchial cleft cyst",
+    [
+     "Thyroglossal duct cyst",
+     "Goiter",
+     "Cervical rib"
+    ],
+    "A pharyngeal groove did not close.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0751",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0528"
+  },
+  {
+   "id": "G0829",
+   "q": [
+    "MIDLINE neck cyst that moves with swallowing",
+    "Thyroglossal duct cyst",
+    [
+     "Branchial cleft cyst",
+     "Cystic hygroma",
+     "Ectopic thymus"
+    ],
+    "Remnant of thyroid descent.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0754",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0528"
+  },
+  {
+   "id": "G0830",
+   "q": [
+    "Structure that forms the thymus and INFERIOR parathyroids",
+    "Third pharyngeal pouch",
+    [
+     "Fourth pharyngeal pouch",
+     "Second pharyngeal cleft",
+     "First pharyngeal arch"
+    ],
+    "The fourth pouch forms the superior ones.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0752",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0529"
+  },
+  {
+   "id": "G0831",
+   "q": [
+    "hCG over 100,000 with a uterus too LARGE for dates",
+    "Hydatidiform mole",
+    [
+     "Ectopic pregnancy",
+     "Fibroids",
+     "Endometrioma"
+    ],
+    "Swollen villi; snowstorm on ultrasound.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0755",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0530"
+  },
+  {
+   "id": "G0832",
+   "q": [
+    "CYCLIC pelvic pain, painful sex and a chocolate cyst",
+    "Endometriosis",
+    [
+     "Ectopic pregnancy",
+     "Ovarian torsion",
+     "Dermoid cyst"
+    ],
+    "The pregnancy test is negative.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0696",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0531"
+  },
+  {
+   "id": "G0833",
+   "q": [
+    "Signaling pathway of GROWTH HORMONE and prolactin",
+    "JAK-STAT",
+    [
+     "Cyclic AMP",
+     "IP3 and DAG",
+     "Receptor tyrosine kinase"
+    ],
+    "Also cytokines, erythropoietin and G-CSF.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0757",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0532"
+  },
+  {
+   "id": "G0834",
+   "q": [
+    "Signaling pathway of TSH, ACTH, LH and FSH",
+    "Cyclic AMP",
+    [
+     "JAK-STAT",
+     "IP3 and DAG",
+     "Nuclear receptor"
+    ],
+    "They act through Gs.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0759",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0532"
+  },
+  {
+   "id": "G0835",
+   "q": [
+    "Receptor type for thyroid hormone and cortisol",
+    "Intracellular, binds DNA",
+    [
+     "JAK-STAT coupled",
+     "Gs coupled",
+     "Tyrosine kinase"
+    ],
+    "They change transcription.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0758",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0533"
+  },
+  {
+   "id": "G0836",
+   "q": [
+    "Signaling pathway of GnRH, TRH and oxytocin",
+    "IP3 and DAG",
+    [
+     "Cyclic AMP",
+     "JAK-STAT",
+     "Cyclic GMP"
+    ],
+    "They act through Gq and phospholipase C.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0760",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0534"
+  },
+  {
+   "id": "G0837",
+   "q": [
+    "Teratogen that damages the fetal KIDNEY in mid to late pregnancy",
+    "ACE inhibitor",
+    [
+     "Valproate",
+     "Lithium",
+     "Isotretinoin"
+    ],
+    "Oligohydramnios follows.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0719",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0535"
+  },
+  {
+   "id": "G0838",
+   "q": [
+    "Teratogen that causes a small NOSE and stippled epiphyses",
+    "Warfarin",
+    [
+     "Valproate",
+     "Lithium",
+     "Phenytoin"
+    ],
+    "Use heparin in pregnancy.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0157",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0536"
+  },
+  {
+   "id": "G0839",
+   "q": [
+    "Cause of a 45,X or 47,XXY karyotype",
+    "Nondisjunction",
+    [
+     "Skewed X-inactivation",
+     "Uniparental disomy",
+     "Frameshift mutation"
+    ],
+    "Wrong number means failed separation.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0761",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0537"
+  },
+  {
+   "id": "G0840",
+   "q": [
+    "46,XX carrier who SHOWS an X-linked recessive disease",
+    "Skewed X-inactivation",
+    [
+     "Nondisjunction",
+     "Imprinting",
+     "Mosaic trisomy"
+    ],
+    "The normal X is silenced in most cells.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0394",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0537"
+  },
+  {
+   "id": "G0841",
+   "q": [
+    "Two chromosome 15 copies from the MOTHER cause",
+    "Prader-Willi syndrome",
+    [
+     "Angelman syndrome",
+     "Turner syndrome",
+     "Down syndrome"
+    ],
+    "The active paternal genes are missing.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0392",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0538"
+  },
+  {
+   "id": "G0842",
+   "q": [
+    "High FSH with NORMAL LH and testosterone; one testis never came down",
+    "Cryptorchidism",
+    [
+     "Klinefelter syndrome",
+     "Kallmann syndrome",
+     "Androgen insensitivity"
+    ],
+    "Heat harms Sertoli cells, not Leydig cells.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0765",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0539"
+  },
+  {
+   "id": "G0843",
+   "q": [
+    "Missing cerebellar VERMIS with a cystic fourth ventricle",
+    "Dandy-Walker malformation",
+    [
+     "Chiari II malformation",
+     "Chiari I malformation",
+     "Holoprosencephaly"
+    ],
+    "Large posterior fossa.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0768",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0540"
+  },
+  {
+   "id": "G0844",
+   "q": [
+    "Hindbrain herniation with lumbosacral MYELOMENINGOCELE",
+    "Chiari II malformation",
+    [
+     "Dandy-Walker malformation",
+     "Chiari I malformation",
+     "Lissencephaly"
+    ],
+    "Often with hydrocephalus.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0766",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0540"
+  },
+  {
+   "id": "G0845",
+   "q": [
+    "Ovarian mass with HAIR, teeth and yellow sebum",
+    "Mature cystic teratoma",
+    [
+     "Endometrioma",
+     "Mucinous cystadenoma",
+     "Yolk sac tumor"
+    ],
+    "The most common ovarian germ cell tumor.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0142",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0541"
+  },
+  {
+   "id": "G0846",
+   "q": [
+    "Ovarian mass with many thin-walled pockets of MUCIN",
+    "Mucinous cystadenoma",
+    [
+     "Mature teratoma",
+     "Endometrioma",
+     "Ovarian fibroma"
+    ],
+    "A surface epithelial tumor.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0770",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0542"
+  },
+  {
+   "id": "G0847",
+   "q": [
+    "Placenta does not separate after delivery; prior cesareans",
+    "Placenta accreta",
+    [
+     "Placental abruption",
+     "Vasa previa",
+     "Uterine atony"
+    ],
+    "Placenta attaches to muscle without normal decidua.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0738",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0543"
+  },
+  {
+   "id": "G0848",
+   "q": [
+    "Organ most often invaded by an ANTERIOR placenta percreta",
+    "Bladder",
+    [
+     "Rectum",
+     "Ureter",
+     "Uterosacral ligament"
+    ],
+    "It lies in front of the uterus.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0738",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0544"
+  },
+  {
+   "id": "G0849",
+   "q": [
+    "46,XY, female outside, VAS DEFERENS present, NO breasts",
+    "5-alpha reductase deficiency",
+    [
+     "Androgen insensitivity",
+     "Swyer syndrome",
+     "Mullerian agenesis"
+    ],
+    "Virilizes at puberty.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0677",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0545"
+  },
+  {
+   "id": "G0850",
+   "q": [
+    "46,XY with STREAK gonads and a UTERUS",
+    "Loss of SRY",
+    [
+     "5-alpha reductase deficiency",
+     "Androgen insensitivity",
+     "Mullerian agenesis"
+    ],
+    "No testis, so no antimullerian hormone.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0774",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0546"
+  },
+  {
+   "id": "G0851",
+   "q": [
+    "Karyotype in mullerian agenesis",
+    "46,XX",
+    [
+     "46,XY",
+     "45,X",
+     "47,XXY"
+    ],
+    "The ovaries are normal.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0724",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0547"
+  },
+  {
+   "id": "G0852",
+   "q": [
+    "Hormone that holds back LH in men",
+    "Testosterone",
+    [
+     "Inhibin B",
+     "Antimullerian hormone",
+     "Androgen-binding protein"
+    ],
+    "Inhibin B holds back FSH only.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0713",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0548"
+  },
+  {
+   "id": "G0853",
+   "q": [
+    "Prostate drug that SHRINKS the gland and lowers libido",
+    "Finasteride",
+    [
+     "Tamsulosin",
+     "Oxybutynin",
+     "Tadalafil"
+    ],
+    "Takes months to work.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0775",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0549"
+  },
+  {
+   "id": "G0854",
+   "q": [
+    "Prostate drug that works in DAYS and may cause dizziness",
+    "Tamsulosin",
+    [
+     "Finasteride",
+     "Leuprolide",
+     "Flutamide"
+    ],
+    "Relaxes smooth muscle through alpha-1.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0458",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0549"
+  },
+  {
+   "id": "G0855",
+   "q": [
+    "Drug that BLOCKS the androgen receptor",
+    "Flutamide",
+    [
+     "Finasteride",
+     "Leuprolide",
+     "Anastrozole"
+    ],
+    "Used in prostate cancer.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0778",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0550"
+  },
+  {
+   "id": "G0856",
+   "q": [
+    "Epigastric pain for an hour after a FATTY meal, no fever, then gone",
+    "Biliary colic",
+    [
+     "Acute cholecystitis",
+     "Acute pancreatitis",
+     "Ascending cholangitis"
+    ],
+    "Cholecystokinin squeezes on a stone.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0782",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0551"
+  },
+  {
+   "id": "G0857",
+   "q": [
+    "Right upper pain over 6 hours with FEVER and Murphy sign",
+    "Acute cholecystitis",
+    [
+     "Biliary colic",
+     "Peptic ulcer",
+     "Hepatitis A"
+    ],
+    "A stone stays stuck in the cystic duct.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0197",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0551"
+  },
+  {
+   "id": "G0858",
+   "q": [
+    "Alveolar cell that makes surfactant and REPAIRS the lining",
+    "Type II pneumocyte",
+    [
+     "Type I pneumocyte",
+     "Club cell",
+     "Alveolar macrophage"
+    ],
+    "It can become type I.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0591",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0552"
+  },
+  {
+   "id": "G0859",
+   "q": [
+    "Cells that dominate the late phase of allergic ASTHMA",
+    "Eosinophils",
+    [
+     "Neutrophils",
+     "Club cells",
+     "Type II pneumocytes"
+    ],
+    "Driven by IL-5.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0785",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0553"
+  },
+  {
+   "id": "G0860",
+   "q": [
+    "Plexus between the circular and longitudinal muscle layers",
+    "Myenteric (Auerbach)",
+    [
+     "Submucosal (Meissner)",
+     "Celiac",
+     "Pudendal"
+    ],
+    "It controls motility.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0787",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0554"
+  },
+  {
+   "id": "G0861",
+   "q": [
+    "Best biopsy site in Hirschsprung disease",
+    "Submucosa of the narrow segment",
+    [
+     "Submucosa of the wide segment",
+     "Muscle of the wide segment",
+     "Mucosa of the narrow segment"
+    ],
+    "The wide part has normal ganglion cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0258",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0554"
+  },
+  {
+   "id": "G0862",
+   "q": [
+    "Duct from the ILEUM to the umbilicus",
+    "Vitelline duct",
+    [
+     "Urachus",
+     "Umbilical vein",
+     "Thyroglossal duct"
+    ],
+    "Remnants: Meckel diverticulum, cyst, fistula.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0790",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0556"
+  },
+  {
+   "id": "G0863",
+   "q": [
+    "URINE leaking from a newborn's umbilicus",
+    "Patent urachus",
+    [
+     "Patent vitelline duct",
+     "Omphalocele",
+     "Umbilical hernia"
+    ],
+    "It joins the bladder to the umbilicus.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0791",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0556"
+  },
+  {
+   "id": "G0864",
+   "q": [
+    "Aortic arch that forms the DUCTUS and pulmonary arteries",
+    "Sixth",
+    [
+     "Fourth",
+     "Third",
+     "First"
+    ],
+    "Sixth: pulmonary.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0793",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0557"
+  },
+  {
+   "id": "G0865",
+   "q": [
+    "Aortic arch that forms part of the AORTIC ARCH (left side)",
+    "Fourth",
+    [
+     "Sixth",
+     "Third",
+     "Second"
+    ],
+    "On the right it forms the proximal subclavian.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0795",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0557"
+  },
+  {
+   "id": "G0866",
+   "q": [
+    "CONTINUOUS machinery murmur and bounding pulses",
+    "Patent ductus arteriosus",
+    [
+     "Bicuspid aortic valve",
+     "Coarctation of the aorta",
+     "Ventricular septal defect"
+    ],
+    "Heard below the left clavicle.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0728",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0558"
+  },
+  {
+   "id": "G0867",
+   "q": [
+    "Amenorrhea, SHORT, no breasts, uterus present",
+    "Turner syndrome",
+    [
+     "Mullerian agenesis",
+     "Androgen insensitivity",
+     "Imperforate hymen"
+    ],
+    "Streak ovaries, high FSH.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0670",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0559"
+  },
+  {
+   "id": "G0868",
+   "q": [
+    "Newborn with SNEEZING, sweating, diarrhea and a high-pitched cry",
+    "Opioid withdrawal",
+    [
+     "Cocaine exposure",
+     "Fetal alcohol syndrome",
+     "Hypoglycemia"
+    ],
+    "Treat with morphine or methadone.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0743",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0560"
+  },
+  {
+   "id": "G0869",
+   "q": [
+    "Drug in pregnancy most linked to placental ABRUPTION",
+    "Cocaine",
+    [
+     "Heroin",
+     "Marijuana",
+     "Methadone"
+    ],
+    "It constricts placental vessels.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0797",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0560"
+  },
+  {
+   "id": "G0870",
+   "q": [
+    "CORKSCREW duodenum on contrast study; green vomiting after normal first days",
+    "Malrotation with volvulus",
+    [
+     "Duodenal atresia",
+     "Pyloric stenosis",
+     "Annular pancreas"
+    ],
+    "An emergency: the bowel twists on its artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0400",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0459"
+  },
+  {
+   "id": "G0871",
+   "q": [
+    "Pain that MOVES from the umbilicus to the right lower quadrant over hours",
+    "Acute appendicitis",
+    [
+     "Ovarian torsion",
+     "Ectopic pregnancy",
+     "Kidney stone"
+    ],
+    "Torsion is sudden and one-sided from the start.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0616",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0489"
+  },
+  {
+   "id": "G0872",
+   "q": [
+    "Source of estrogen when a pituitary mass shuts down the testes",
+    "Adrenal androgens, aromatized",
+    [
+     "Leydig cells",
+     "Sertoli cells",
+     "Pituitary gonadotrophs"
+    ],
+    "Low testosterone lets breast tissue grow.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0698",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0496"
+  },
+  {
+   "id": "G0873",
+   "q": [
+    "Contrast enema: NARROW rectum, wide colon above it",
+    "Hirschsprung disease",
+    [
+     "Malrotation",
+     "Duodenal atresia",
+     "Meconium ileus"
+    ],
+    "The change in width is the transition zone.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0258",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0555"
+  },
+  {
+   "id": "G0874",
+   "q": [
+    "Appendix pain MOVES to the McBurney point when it reaches the",
+    "Parietal peritoneum",
+    [
+     "Cecal nerve endings",
+     "Psoas muscle",
+     "Ileocecal valve"
+    ],
+    "Cecal fibers are visceral: vague, at the umbilicus.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0615",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "11775-22"
+  },
+  {
+   "id": "G0875",
+   "q": [
+    "Bloody right-sided colitis with a THICKENED, cobblestoned wall",
+    "Crohn disease",
+    [
+     "Ulcerative colitis",
+     "Pseudomembranous colitis",
+     "Amebic colitis"
+    ],
+    "Ulcerative colitis does not thicken the wall.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0118",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "407-22"
+  },
+  {
+   "id": "G0876",
+   "q": [
+    "Compared with sporadic cancer, colon cancer in ulcerative colitis is more often",
+    "Multifocal",
+    [
+     "Low grade",
+     "Polyp-derived",
+     "APC-first"
+    ],
+    "Flat, high grade, early p53.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0624",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "411-22"
+  },
+  {
+   "id": "G0877",
+   "q": [
+    "Kayser-Fleischer ring: other organ damage to expect",
+    "Basal ganglia atrophy",
+    [
+     "Diabetes mellitus",
+     "Emphysema",
+     "Renal cancer"
+    ],
+    "Diabetes goes with iron, not copper.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0476",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "398-22"
+  },
+  {
+   "id": "G0878",
+   "q": [
+    "Wall of an acquired sigmoid pouch: what is missing?",
+    "Muscularis propria",
+    [
+     "Nothing, all layers present",
+     "Submucosa",
+     "Mucosa"
+    ],
+    "All layers would mean a true diverticulum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0256",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "415-22"
+  },
+  {
+   "id": "G0879",
+   "q": [
+    "Biopsy with anti-smooth muscle antibody and very high ALT",
+    "Plasma cells at portal tracts",
+    [
+     "Fibrosis around bile ducts",
+     "Ground-glass hepatocytes",
+     "Neutrophils and Mallory bodies"
+    ],
+    "Duct fibrosis is primary sclerosing cholangitis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0090",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "18693-22"
+  },
+  {
+   "id": "G0880",
+   "q": [
+    "Few gut bacteria in a newborn do what to enterohepatic bilirubin recycling?",
+    "Increase it",
+    [
+     "Decrease it",
+     "Leave it unchanged",
+     "Stop it"
+    ],
+    "Less urobilinogen forms, so more is reabsorbed.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0593",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "21081-22"
+  },
+  {
+   "id": "G0881",
+   "q": [
+    "Hard nodes felt in the GROIN: likely primary site",
+    "Anal opening",
+    [
+     "Prostate",
+     "Testis",
+     "Upper rectum"
+    ],
+    "The prostate drains to internal iliac nodes.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0648",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1631-22"
+  },
+  {
+   "id": "G0882",
+   "q": [
+    "Histology that explains a Crohn STRICTURE",
+    "Fibrosis and muscle hypertrophy",
+    [
+     "Flask-shaped ulcers",
+     "Caseating granulomas",
+     "Crypt abscesses only"
+    ],
+    "Flask-shaped ulcers are amebiasis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0118",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "409-22"
+  },
+  {
+   "id": "G0883",
+   "q": [
+    "Band ligation of INTERNAL hemorrhoids closes branches that drain to the",
+    "Inferior mesenteric vein",
+    [
+     "External pudendal artery",
+     "Internal pudendal vein",
+     "External iliac vein"
+    ],
+    "Hemorrhoids are veins; above the line = portal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0646",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "11840-22"
+  },
+  {
+   "id": "G0884",
+   "q": [
+    "Azathioprine: effect on T cells and IL-2",
+    "Both decrease",
+    [
+     "Neither changes",
+     "Only IL-2 decreases",
+     "Both increase"
+    ],
+    "No T cell effect is the rituximab pattern.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0666",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "18704-22"
+  },
+  {
+   "id": "G0885",
+   "q": [
+    "Aortic dissection plus streak ovaries: other finding",
+    "Horseshoe kidney",
+    [
+     "Mitral valve prolapse",
+     "Lens dislocation",
+     "Wilms tumor"
+    ],
+    "Mitral prolapse is Marfan syndrome.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0670",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "256-23"
+  },
+  {
+   "id": "G0886",
+   "q": [
+    "20-year-old, known 6-cm cyst, sudden right lower pain, NO fever",
+    "Ovarian torsion",
+    [
+     "Tubo-ovarian abscess",
+     "Appendicitis",
+     "Endometriosis"
+    ],
+    "An abscess would give fever and a high white count.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0689",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "19886-23"
+  },
+  {
+   "id": "G0887",
+   "q": [
+    "Dark purple INNERMOST adrenal cells are activated by",
+    "Acetylcholine",
+    [
+     "ACTH",
+     "Angiotensin II",
+     "Epinephrine"
+    ],
+    "ACTH acts on the cortex.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0715",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "8424-23"
+  },
+  {
+   "id": "G0888",
+   "q": [
+    "Oligohydramnios from an ACE inhibitor: mechanism",
+    "Less angiotensin II formed",
+    [
+     "Less oxygen delivery",
+     "Less prostaglandin",
+     "Beta receptor blockade"
+    ],
+    "The fetal kidney makes little urine.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0719",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "12262-23"
+  },
+  {
+   "id": "G0889",
+   "q": [
+    "Two uterine horns on hysterosalpingogram: failed step",
+    "Paramesonephric lateral fusion",
+    [
+     "Fusion with urogenital sinus",
+     "Mesonephric fusion",
+     "Paramesonephric formation"
+    ],
+    "The sinus defect gives a vaginal septum.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0723",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1831-23"
+  },
+  {
+   "id": "G0890",
+   "q": [
+    "Fetal defect expected with METHOTREXATE",
+    "Open vertebral arches",
+    [
+     "Failed neural crest migration",
+     "Absent thyroid",
+     "Brain calcification"
+    ],
+    "Folate is needed to CLOSE the neural tube.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0729",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "15637-23"
+  },
+  {
+   "id": "G0891",
+   "q": [
+    "Clot in the RIGHT ovarian vein spreads next into the",
+    "Inferior vena cava",
+    [
+     "Right internal iliac vein",
+     "Right renal vein",
+     "Right uterine vein"
+    ],
+    "Gonadal veins run up, not to the iliacs.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0028",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "11920-23"
+  },
+  {
+   "id": "G0892",
+   "q": [
+    "Hysterectomy, right back pain, urinating without difficulty: injured structure",
+    "Ureter",
+    [
+     "Bladder",
+     "Uterine artery",
+     "External iliac artery"
+    ],
+    "Normal urination does not clear one ureter.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0734",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "11781-23"
+  },
+  {
+   "id": "G0893",
+   "q": [
+    "Stillborn with ANENCEPHALY; mother has bipolar disorder: likely drug",
+    "Valproate",
+    [
+     "Lithium",
+     "Isotretinoin",
+     "Heroin"
+    ],
+    "Open skull = neural tube defect.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0346",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "496-23"
+  },
+  {
+   "id": "G0894",
+   "q": [
+    "Bilirubin EXCRETION by the hepatocyte in Gilbert syndrome",
+    "Normal",
+    [
+     "Decreased",
+     "Increased",
+     "Absent"
+    ],
+    "Only conjugation is reduced.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0553",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "21115-23"
+  },
+  {
+   "id": "G0895",
+   "q": [
+    "Which lipid drug RAISES triglycerides?",
+    "Cholestyramine",
+    [
+     "Niacin",
+     "Gemfibrozil",
+     "Atorvastatin"
+    ],
+    "Gemfibrozil is a fibrate, not a resin.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0525",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "163-23"
+  },
+  {
+   "id": "G0896",
+   "q": [
+    "A lateral neck cyst forms because this did not disappear",
+    "Pharyngeal groove",
+    [
+     "Mandibular prominence",
+     "Pharyngeal pouch",
+     "Thyroglossal duct"
+    ],
+    "Groove is another word for branchial cleft.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0751",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "107859-23"
+  },
+  {
+   "id": "G0897",
+   "q": [
+    "Drug for short stature in Turner syndrome signals through",
+    "JAK-STAT",
+    [
+     "cAMP and protein kinase A",
+     "DAG and protein kinase C",
+     "IP3 and calcium"
+    ],
+    "The drug is growth hormone.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0757",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1720-24"
+  },
+  {
+   "id": "G0898",
+   "q": [
+    "Usual genetic cause of Turner syndrome",
+    "Meiotic nondisjunction",
+    [
+     "Skewed X-inactivation",
+     "Balanced translocation",
+     "Uniparental disomy"
+    ],
+    "One X cannot be skewed.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0761",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1810-24"
+  },
+  {
+   "id": "G0899",
+   "q": [
+    "Sentinel node for cancer of the labia majora",
+    "Inguinofemoral",
+    [
+     "External iliac",
+     "Obturator",
+     "Para-aortic"
+    ],
+    "External iliac is the second stop.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0648",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "20169-24"
+  },
+  {
+   "id": "G0900",
+   "q": [
+    "Undescended testis, high FSH, NORMAL LH: what is low?",
+    "Inhibin B",
+    [
+     "Testosterone",
+     "GnRH",
+     "DHEA"
+    ],
+    "Low testosterone would raise LH.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0765",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "217-24"
+  },
+  {
+   "id": "G0901",
+   "q": [
+    "High alpha-fetoprotein and a cyst over the lumbosacral spine: failed step",
+    "Primary neurulation",
+    [
+     "Neural crest migration",
+     "Vermis formation",
+     "Primitive streak regression"
+    ],
+    "Brain and cord come from the tube.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0729",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "21405-24"
+  },
+  {
+   "id": "G0902",
+   "q": [
+    "Twisted ovary cut open: yellow grease and strands of HAIR",
+    "Mature cystic teratoma",
+    [
+     "Endometrioma",
+     "Ovarian fibroma",
+     "Mucinous cystadenoma"
+    ],
+    "The blood is from torsion, not a chocolate cyst.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0142",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "20083-24"
+  },
+  {
+   "id": "G0903",
+   "q": [
+    "Structure at risk when the placenta invades through a CESAREAN SCAR",
+    "Bladder",
+    [
+     "Uterosacral ligament",
+     "Infundibulopelvic ligament",
+     "Sigmoid colon"
+    ],
+    "The scar is anterior and low.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0738",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "19901-24"
+  },
+  {
+   "id": "G0904",
+   "q": [
+    "46,XY girl, no uterus, epididymis present, no breasts: what is missing?",
+    "Dihydrotestosterone",
+    [
+     "SRY gene",
+     "Antimullerian hormone",
+     "Androgen receptor"
+    ],
+    "Without SRY there would be a uterus.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0677",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "107781-24"
+  },
+  {
+   "id": "G0905",
+   "q": [
+    "Inactive FSH receptors in a man: what falls?",
+    "Inhibin B",
+    [
+     "LH",
+     "Testosterone",
+     "FSH"
+    ],
+    "LH and testosterone are a separate loop.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0051",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "216-24"
+  },
+  {
+   "id": "G0906",
+   "q": [
+    "Cell whose overactivity causes smoking-related EMPHYSEMA",
+    "Neutrophil",
+    [
+     "Type II pneumocyte",
+     "Mast cell",
+     "Club cell"
+    ],
+    "It releases elastase.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0520",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "488-24"
+  },
+  {
+   "id": "G0907",
+   "q": [
+    "Which segment is DISEASED in Hirschsprung disease?",
+    "The narrow one",
+    [
+     "The dilated one",
+     "Both",
+     "The cecum"
+    ],
+    "The dilated bowel above is normal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0258",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "331-24"
+  },
+  {
+   "id": "G0908",
+   "q": [
+    "Cyst tied to the ileum and the umbilicus: related anomaly",
+    "Meckel diverticulum",
+    [
+     "Patent urachus",
+     "Omphalocele",
+     "Malrotation"
+    ],
+    "The urachus goes to the bladder.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0790",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "322-24"
+  },
+  {
+   "id": "G0909",
+   "q": [
+    "Vessel tied for a continuous murmur comes from which aortic arch?",
+    "Sixth",
+    [
+     "Fourth",
+     "Third",
+     "Second"
+    ],
+    "The ductus is a sixth arch vessel.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0793",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1751-24"
+  },
+  {
+   "id": "G0910",
+   "q": [
+    "Pain on EXTENDING the right hip in appendicitis suggests what position?",
+    "Retrocecal appendix",
+    [
+     "Pelvic appendix",
+     "Subhepatic appendix",
+     "Perforated appendix"
+    ],
+    "Psoas sign.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0615",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0615"
+  },
+  {
+   "id": "G0911",
+   "q": [
+    "Fat that wraps around the bowel in Crohn disease",
+    "Creeping fat",
+    [
+     "Epiploic fat",
+     "Brown fat",
+     "Omental cake"
+    ],
+    "A sign of transmural inflammation.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0118",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0118"
+  },
+  {
+   "id": "G0912",
+   "q": [
+    "Gene and protein defect in Wilson disease",
+    "ATP7B copper transporter",
+    [
+     "HFE iron sensor",
+     "ATP7A gut transporter",
+     "SERPINA1 inhibitor"
+    ],
+    "ATP7A is Menkes disease.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0476",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0476"
+  },
+  {
+   "id": "G0913",
+   "q": [
+    "Where colonic diverticula push through the wall",
+    "Where vasa recta enter",
+    [
+     "At the taeniae coli",
+     "At the ileocecal valve",
+     "At lymphoid follicles"
+    ],
+    "Natural weak points in the muscle.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0256",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0256"
+  },
+  {
+   "id": "G0914",
+   "q": [
+    "Immunoglobulin that is typically high in autoimmune hepatitis",
+    "IgG",
+    [
+     "IgM",
+     "IgA",
+     "IgE"
+    ],
+    "IgM is typical of primary biliary cholangitis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0090",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0090"
+  },
+  {
+   "id": "G0915",
+   "q": [
+    "Jaundice on the FIRST DAY of life is",
+    "Always pathologic",
+    [
+     "Physiologic",
+     "Breast milk jaundice",
+     "Normal in preterms"
+    ],
+    "Think of hemolysis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0593",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0593"
+  },
+  {
+   "id": "G0916",
+   "q": [
+    "Exception: penile part that drains to DEEP inguinal nodes",
+    "Glans penis",
+    [
+     "Scrotal skin",
+     "Foreskin",
+     "Penile shaft skin"
+    ],
+    "Skin drains to superficial nodes.",
+    0
+   ],
+   "system": "blood",
+   "concept_id": "C0648",
+   "decks": [
+    "blood"
+   ],
+   "src": "core",
+   "ref": "C0648"
+  },
+  {
+   "id": "G0917",
+   "q": [
+    "Drug that makes azathioprine toxic by blocking xanthine oxidase",
+    "Allopurinol",
+    [
+     "Probenecid",
+     "Methotrexate",
+     "Colchicine"
+    ],
+    "6-mercaptopurine builds up.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0666",
+   "decks": [
+    "blood"
+   ],
+   "src": "core",
+   "ref": "C0666"
+  },
+  {
+   "id": "G0918",
+   "q": [
+    "Artery that stops the ascent of a horseshoe kidney",
+    "Inferior mesenteric artery",
+    [
+     "Superior mesenteric artery",
+     "Celiac trunk",
+     "Renal artery"
+    ],
+    "The fused poles catch under it.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0670",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0670"
+  },
+  {
+   "id": "G0919",
+   "q": [
+    "First vessels to close when the ovary twists",
+    "Ovarian veins",
+    [
+     "Ovarian arteries",
+     "Uterine arteries",
+     "Internal iliac veins"
+    ],
+    "Thin walls close first, so the ovary swells.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0689",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0689"
+  },
+  {
+   "id": "G0920",
+   "q": [
+    "Enzyme that turns norepinephrine into epinephrine; induced by cortisol",
+    "PNMT",
+    [
+     "COMT",
+     "Tyrosine hydroxylase",
+     "Dopamine beta-hydroxylase"
+    ],
+    "Found in the adrenal medulla.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0715",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0715"
+  },
+  {
+   "id": "G0921",
+   "q": [
+    "Sequence caused by severe oligohydramnios",
+    "Potter sequence",
+    [
+     "Pierre Robin sequence",
+     "DiGeorge sequence",
+     "Prune belly sequence"
+    ],
+    "Small lungs, flat face, limb defects.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0719",
+   "decks": [
+    "renal"
+   ],
+   "src": "core",
+   "ref": "C0719"
+  },
+  {
+   "id": "G0922",
+   "q": [
+    "Organ to image in anyone with a mullerian anomaly",
+    "Kidneys",
+    [
+     "Pancreas",
+     "Heart",
+     "Thyroid"
+    ],
+    "One kidney may be absent.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0723",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0723"
+  },
+  {
+   "id": "G0923",
+   "q": [
+    "Maternal serum marker that is HIGH in open neural tube defects",
+    "Alpha-fetoprotein",
+    [
+     "Inhibin A",
+     "Estriol",
+     "CA-125"
+    ],
+    "It leaks from the open tube.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0729",
+   "decks": [
+    "neuro"
+   ],
+   "src": "core",
+   "ref": "C0729"
+  },
+  {
+   "id": "G0924",
+   "q": [
+    "Vein that receives the LEFT gonadal vein",
+    "Left renal vein",
+    [
+     "Inferior vena cava",
+     "Left internal iliac vein",
+     "Splenic vein"
+    ],
+    "The right one enters the cava directly.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0028",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0028"
+  },
+  {
+   "id": "G0925",
+   "q": [
+    "Ultrasound sign of a tied ureter",
+    "Hydronephrosis",
+    [
+     "Empty bladder",
+     "Free pelvic air",
+     "Echogenic liver"
+    ],
+    "The renal pelvis dilates.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0734",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0734"
+  },
+  {
+   "id": "G0926",
+   "q": [
+    "Common trigger of jaundice in Gilbert syndrome",
+    "Fasting or stress",
+    [
+     "High-fat meals",
+     "Antibiotics",
+     "Sun exposure"
+    ],
+    "Benign; no treatment.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0553",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0553"
+  },
+  {
+   "id": "G0927",
+   "q": [
+    "Vitamins that resins may block from absorption",
+    "Fat-soluble (A, D, E, K)",
+    [
+     "B vitamins",
+     "Vitamin C only",
+     "Folate and B12 only"
+    ],
+    "Resins trap bile acids.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0525",
+   "decks": [
+    "cardio"
+   ],
+   "src": "core",
+   "ref": "C0525"
+  },
+  {
+   "id": "G0928",
+   "q": [
+    "Inactive X chromosome seen in the cells of a man with 47,XXY",
+    "Barr body",
+    [
+     "Heinz body",
+     "Howell-Jolly body",
+     "Dohle body"
+    ],
+    "One X is silenced.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0697",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0697"
+  },
+  {
+   "id": "G0929",
+   "q": [
+    "Potassium-sparing diuretic that causes gynecomastia",
+    "Spironolactone",
+    [
+     "Amiloride",
+     "Triamterene",
+     "Eplerenone"
+    ],
+    "It blocks androgen receptors.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0698",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0698"
+  },
+  {
+   "id": "G0930",
+   "q": [
+    "Laxative linked to melanosis coli (brown colon)",
+    "Senna",
+    [
+     "Docusate",
+     "Polyethylene glycol",
+     "Psyllium"
+    ],
+    "From long-term use.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0745",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0745"
+  },
+  {
+   "id": "G0931",
+   "q": [
+    "First-line treatment of hereditary hemochromatosis",
+    "Phlebotomy",
+    [
+     "Penicillamine",
+     "Low-iron diet only",
+     "Plasmapheresis"
+    ],
+    "Deferoxamine if phlebotomy is not possible.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0748",
+   "decks": [
+    "cardio"
+   ],
+   "src": "core",
+   "ref": "C0748"
+  },
+  {
+   "id": "G0932",
+   "q": [
+    "Hormone released by the liver when growth hormone acts",
+    "IGF-1",
+    [
+     "Insulin",
+     "Somatostatin",
+     "Glucagon"
+    ],
+    "It drives bone growth.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0757",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0757"
+  },
+  {
+   "id": "G0933",
+   "q": [
+    "Failure of homologous chromosomes to separate happens in",
+    "Meiosis I",
+    [
+     "Meiosis II",
+     "Mitosis",
+     "S phase"
+    ],
+    "In meiosis II sister chromatids fail to separate.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0761",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0761"
+  },
+  {
+   "id": "G0934",
+   "q": [
+    "Cancer risk that rises with an undescended testis",
+    "Germ cell tumor",
+    [
+     "Prostate cancer",
+     "Leydig cell tumor",
+     "Penile cancer"
+    ],
+    "Surgery in infancy lowers the risk.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0765",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0765"
+  },
+  {
+   "id": "G0935",
+   "q": [
+    "Teratoma made mostly of thyroid tissue",
+    "Struma ovarii",
+    [
+     "Dermoid plug",
+     "Brenner tumor",
+     "Krukenberg tumor"
+    ],
+    "It may cause hyperthyroidism.",
+    0
+   ],
+   "system": "repro",
+   "concept_id": "C0142",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0142"
+  },
+  {
+   "id": "G0936",
+   "q": [
+    "Order of rising depth of placental invasion",
+    "Accreta, increta, percreta",
+    [
+     "Increta, accreta, percreta",
+     "Percreta, increta, accreta",
+     "Accreta, percreta, increta"
+    ],
+    "Attach, into, through.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0738",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0738"
+  },
+  {
+   "id": "G0937",
+   "q": [
+    "Hormone ratio that is HIGH in 5-alpha reductase deficiency",
+    "Testosterone to DHT",
+    [
+     "DHT to testosterone",
+     "Estradiol to estrone",
+     "LH to FSH"
+    ],
+    "DHT cannot be made.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0677",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0677"
+  },
+  {
+   "id": "G0938",
+   "q": [
+    "Protein from Sertoli cells that keeps testosterone high in the tubules",
+    "Androgen-binding protein",
+    [
+     "Inhibin B",
+     "Albumin",
+     "Transferrin"
+    ],
+    "Needed for sperm production.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0051",
+   "decks": [
+    "repro",
+    "due"
+   ],
+   "src": "core",
+   "ref": "C0051"
+  },
+  {
+   "id": "G0939",
+   "q": [
+    "Lung zone most affected by smoking-related emphysema",
+    "Upper lobes",
+    [
+     "Lower lobes",
+     "Lingula only",
+     "Perihilar zone only"
+    ],
+    "Alpha-1 antitrypsin deficiency: lower lobes.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0520",
+   "decks": [
+    "renal"
+   ],
+   "src": "core",
+   "ref": "C0520"
+  },
+  {
+   "id": "G0940",
+   "q": [
+    "Syndrome linked to Hirschsprung disease",
+    "Down syndrome",
+    [
+     "Turner syndrome",
+     "Marfan syndrome",
+     "Klinefelter syndrome"
+    ],
+    "RET mutations are also linked.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0258",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0258"
+  },
+  {
+   "id": "G0941",
+   "q": [
+    "Ectopic tissue that makes a Meckel diverticulum bleed",
+    "Gastric mucosa",
+    [
+     "Thyroid tissue",
+     "Colonic mucosa",
+     "Endometrium"
+    ],
+    "Acid ulcerates the ileum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0790",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0790"
+  },
+  {
+   "id": "G0942",
+   "q": [
+    "Drug that CLOSES a patent ductus in a preterm infant",
+    "Indomethacin",
+    [
+     "Alprostadil",
+     "Digoxin",
+     "Furosemide"
+    ],
+    "It lowers prostaglandin E2.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0793",
+   "decks": [
+    "cardio"
+   ],
+   "src": "core",
+   "ref": "C0793"
+  },
+  {
+   "id": "G0943",
+   "q": [
+    "Weeks after conception when most major birth defects arise",
+    "Weeks 3 to 8",
+    [
+     "Weeks 1 to 2",
+     "Weeks 12 to 20",
+     "Weeks 28 to 36"
+    ],
+    "Organ formation.",
+    1
+   ],
+   "system": "humdev",
+   "concept_id": "C0773",
+   "decks": [
+    "humdev"
+   ],
+   "src": "core",
+   "ref": "C0773"
+  },
+  {
+   "id": "G0944",
+   "q": [
+    "Yellow EYELID plaques contain",
+    "Lipid-laden macrophages",
+    [
+     "Urate crystals",
+     "Mucin",
+     "Iron granules"
+    ],
+    "Seen in high cholesterol and cholestasis.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0780",
+   "decks": [
+    "msk"
+   ],
+   "src": "core",
+   "ref": "C0780"
+  },
+  {
+   "id": "G0945",
+   "q": [
+    "Drug to AVOID in a newborn of an opioid-dependent mother",
+    "Naloxone",
+    [
+     "Morphine",
+     "Vitamin K",
+     "Hepatitis B vaccine"
+    ],
+    "It can trigger seizures from sudden withdrawal.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0743",
+   "decks": [
+    "neuro"
+   ],
+   "src": "core",
+   "ref": "C0743"
   }
  ]
 }

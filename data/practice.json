@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:54:29",
+ "generated_at": "2026-12-25T18:33:26",
  "questions": [
   {
    "id": "P0001",
@@ -2313,6 +2313,1855 @@
    "system": "Blood & Lymphoreticular/Immune Systems",
    "system_key": "blood",
    "system_short": "Blood & Immune"
+  },
+  {
+   "id": "P0050",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0615",
+    "C0617"
+   ],
+   "source_qids": [
+    11775
+   ],
+   "stem": "A 44-year-old woman develops a dull ache in the middle of her upper abdomen with nausea 2 hours after dinner. Eight hours later the pain is sharp, sits exactly below the right costal margin and is worse when she breathes in deeply. She has a fever and holds still on the examination table. Which of the following best explains the pain she has now?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Visceral fibers that enter the cord at T7-T9",
+     "why": "These explain the first pain: dull, midline and poorly localized."
+    },
+    {
+     "letter": "B",
+     "text": "Phrenic nerve fibers from C3-C5",
+     "why": "These refer pain to the shoulder."
+    },
+    {
+     "letter": "C",
+     "text": "Somatic fibers from the inflamed parietal peritoneum",
+     "why": "Correct: they give sharp pain at the exact site, worse with movement."
+    },
+    {
+     "letter": "D",
+     "text": "Vagal afferent fibers",
+     "why": "These carry nausea and reflex signals, not sharp localized pain."
+    },
+    {
+     "letter": "E",
+     "text": "Neurons of the submucosal plexus",
+     "why": "These control secretion and blood flow in the bowel wall."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Distension of the gallbladder first gives visceral pain: dull, midline and accompanied by nausea. When inflammation reaches the parietal peritoneum, somatic nerves of the abdominal wall report sharp pain at the exact site. The same change happens in appendicitis, where pain moves from the umbilicus to the right lower quadrant. The organ gives vague pain; the peritoneum gives precise pain.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Somatic abdominal pain (parietal peritoneum: sharp, localized)",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0051",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0118",
+    "C0378",
+    "C0368"
+   ],
+   "source_qids": [
+    407,
+    409
+   ],
+   "stem": "A 29-year-old man has had bloody diarrhea and right-sided cramps for 2 years. Colonoscopy shows a normal rectum and deep linear ulcers in the cecum and ascending colon. Six months later he develops a bowel obstruction, and a narrowed segment of colon is removed. He was born in the United States and has not traveled. Which of the following will most likely be found in the specimen?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Thick wall with granulomas that have necrotic centers",
+     "why": "Necrotic centers suggest intestinal tuberculosis."
+    },
+    {
+     "letter": "B",
+     "text": "Thin wall with inflammation of the mucosa and submucosa only",
+     "why": "This is ulcerative colitis, which also involves the rectum."
+    },
+    {
+     "letter": "C",
+     "text": "Flask-shaped ulcers that contain ingested red blood cells in trophozoites",
+     "why": "This is amebiasis, usually seen after travel."
+    },
+    {
+     "letter": "D",
+     "text": "Yellow plaques made of fibrin and neutrophils",
+     "why": "These pseudomembranes follow antibiotic use and C difficile infection."
+    },
+    {
+     "letter": "E",
+     "text": "Thick, fibrotic wall with granulomas that have no necrosis",
+     "why": "Correct: transmural disease with fibrosis, typical of a Crohn stricture."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Crohn disease limited to the colon can cause bloody stools, so blood alone does not mean ulcerative colitis. A normal rectum, right-sided disease and a stricture all point to Crohn. Transmural inflammation heals with fibrosis and smooth muscle hypertrophy, which thicken the wall and narrow the lumen. Crohn granulomas, when present, have no necrosis.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Crohn disease",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0052",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0624",
+    "C0124",
+    "C0231"
+   ],
+   "source_qids": [
+    411
+   ],
+   "stem": "A 41-year-old man has had ulcerative colitis of the whole colon for 15 years and also has primary sclerosing cholangitis. Surveillance colonoscopy shows no polyps, but random biopsies of flat mucosa find poorly differentiated adenocarcinoma in the cecum and a second cancer in the descending colon. Which of the following best describes how these tumors developed?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Early p53 mutation in inflamed flat mucosa, with APC loss late",
+     "why": "Correct: this order is typical of colitis-associated cancer."
+    },
+    {
+     "letter": "B",
+     "text": "Early APC loss in a polyp, then KRAS mutation, with p53 loss late",
+     "why": "This is the sequence in sporadic cancer."
+    },
+    {
+     "letter": "C",
+     "text": "Inherited loss of one APC allele",
+     "why": "This gives hundreds of polyps from the teenage years."
+    },
+    {
+     "letter": "D",
+     "text": "Inherited loss of one mismatch repair allele",
+     "why": "This is Lynch syndrome, which does not need chronic inflammation."
+    },
+    {
+     "letter": "E",
+     "text": "Activating mutation of the RET gene",
+     "why": "This occurs in medullary thyroid cancer."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Years of inflammation damage DNA across the whole colon, so cancers arise from flat dysplasia at several sites. p53 is lost early and APC late, which reverses the sporadic order. These tumors are often poorly differentiated or mucinous. This is why patients with long-standing colitis need regular colonoscopy with biopsies even when no polyp is seen.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Colitis-associated colorectal cancer (flat, multifocal, early p53, late APC)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0053",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0476",
+    "C0437"
+   ],
+   "source_qids": [
+    398
+   ],
+   "stem": "A 19-year-old woman is evaluated because her handwriting has become small and shaky over the past year. She has also been irritable and has dropped out of college. Hemoglobin is 9.8 g/dL with a high reticulocyte count and a negative direct Coombs test. AST and ALT are twice normal. Serum ceruloplasmin is low, and 24-hour urinary copper excretion is high. Injury to which of the following best explains her writing problem?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Pancreatic islets",
+     "why": "Iron damages the islets in hemochromatosis and causes diabetes."
+    },
+    {
+     "letter": "B",
+     "text": "Posterior columns of the spinal cord",
+     "why": "These are damaged in vitamin B12 deficiency and cause loss of position sense."
+    },
+    {
+     "letter": "C",
+     "text": "Anterior horn cells",
+     "why": "Their loss causes weakness with muscle wasting."
+    },
+    {
+     "letter": "D",
+     "text": "Putamen",
+     "why": "Correct: copper collects in the basal ganglia, chiefly the lentiform nucleus."
+    },
+    {
+     "letter": "E",
+     "text": "Optic chiasm",
+     "why": "Compression here causes loss of the outer visual fields."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Low ceruloplasmin with high urinary copper is Wilson disease. Free copper leaves the damaged liver, injures red cells (Coombs-negative hemolysis) and settles in the cornea and the basal ganglia, which causes tremor, dystonia and parkinsonism. Diabetes and bronze skin belong to hemochromatosis, an iron disease. Copper goes to the eye and brain; iron goes to the pancreas, skin and heart.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Wilson disease (low ceruloplasmin, Kayser-Fleischer rings)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0054",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0256",
+    "C0257"
+   ],
+   "source_qids": [
+    415
+   ],
+   "stem": "A 71-year-old man passes a large amount of bright red blood without pain. Bleeding stops on its own. Colonoscopy shows many small pouches in the sigmoid colon at the points where blood vessels enter the wall. Which of the following structures has a wall built from the same layers as these pouches?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Meckel diverticulum",
+     "why": "A true diverticulum with every layer of the bowel wall."
+    },
+    {
+     "letter": "B",
+     "text": "Zenker diverticulum",
+     "why": "Correct: like sigmoid pouches, it consists of mucosa and submucosa only."
+    },
+    {
+     "letter": "C",
+     "text": "Normal appendix",
+     "why": "It has all layers, including muscularis."
+    },
+    {
+     "letter": "D",
+     "text": "Enteric duplication cyst",
+     "why": "It has a smooth muscle coat of its own."
+    },
+    {
+     "letter": "E",
+     "text": "Normal gallbladder",
+     "why": "It has a muscular layer."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Sigmoid diverticula are acquired. High pressure pushes mucosa and submucosa out through weak points in the muscle, so the pouch has no muscularis propria. A Zenker diverticulum forms in the same way above the cricopharyngeal muscle. Structures present from birth, such as a Meckel diverticulum and the appendix, keep every layer.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Colonic diverticulosis (false diverticula: mucosa and submucosa only)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0055",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0090",
+    "C0402",
+    "C0088"
+   ],
+   "source_qids": [
+    18693
+   ],
+   "stem": "A 46-year-old woman with Hashimoto thyroiditis has had fatigue and joint pain for 2 months. ALT is 720 U/L, AST is 655 U/L and alkaline phosphatase is 102 U/L (normal 45-115). Serum IgG is twice normal. Tests for viral hepatitis are negative, and anti-smooth muscle antibodies are present. Which of the following pairs best describes the main target and the infiltrate in her liver?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Large bile ducts; rings of concentric fibrosis",
+     "why": "Primary sclerosing cholangitis, which raises alkaline phosphatase."
+    },
+    {
+     "letter": "B",
+     "text": "Small bile ducts; lymphocytes and granulomas",
+     "why": "Primary biliary cholangitis, with antimitochondrial antibodies and high alkaline phosphatase."
+    },
+    {
+     "letter": "C",
+     "text": "Hepatocytes around portal tracts; lymphocytes and plasma cells",
+     "why": "Correct: interface hepatitis of autoimmune hepatitis."
+    },
+    {
+     "letter": "D",
+     "text": "Hepatocytes around central veins; little inflammation",
+     "why": "Acetaminophen toxicity."
+    },
+    {
+     "letter": "E",
+     "text": "Swollen hepatocytes with Mallory bodies; neutrophils",
+     "why": "Alcoholic hepatitis, in which AST is above ALT and rarely over 500."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The pattern of liver enzymes shows which cell is under attack. Very high ALT and AST with normal alkaline phosphatase means hepatocytes, not bile ducts. With anti-smooth muscle antibodies and high IgG this is autoimmune hepatitis, and the biopsy shows lymphocytes and plasma cells at the edge of the portal tracts. Bile duct diseases raise alkaline phosphatase instead.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Autoimmune hepatitis (anti-smooth muscle)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0056",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0593"
+   ],
+   "source_qids": [
+    21081
+   ],
+   "stem": "A healthy 3-day-old girl is breastfed about 6 times a day. She looks slightly yellow. Total bilirubin is 9 mg/dL and direct bilirubin is 0.4 mg/dL. She and her mother have the same blood type. The nurse advises feeding 8 to 12 times a day. More frequent feeding lowers bilirubin mainly through which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Faster conversion of bilirubin to water-soluble isomers",
+     "why": "This is the effect of phototherapy."
+    },
+    {
+     "letter": "B",
+     "text": "Higher activity of glucuronyl transferase within hours",
+     "why": "The enzyme matures over days to weeks and is not switched on by milk."
+    },
+    {
+     "letter": "C",
+     "text": "Slower breakdown of fetal red cells",
+     "why": "Feeding does not change red cell life span."
+    },
+    {
+     "letter": "D",
+     "text": "Lower uptake of bilirubin by hepatocytes",
+     "why": "This would raise serum bilirubin."
+    },
+    {
+     "letter": "E",
+     "text": "Less bilirubin reabsorbed from the intestine",
+     "why": "Correct: milk moves meconium out before its bilirubin is taken up again."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Newborn jaundice has three causes: more bilirubin made, less conjugated, and more recycled from the gut. The newborn gut has few bacteria to change bilirubin into urobilinogen, so it is deconjugated and absorbed again. Frequent feeding speeds the passage of meconium and cuts this enterohepatic circulation. All three changes push bilirubin up.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Physiologic neonatal jaundice (low glucuronyl transferase activity)",
+   "discipline": "Physiology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0057",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0648",
+    "C0649",
+    "C0650"
+   ],
+   "source_qids": [
+    1631,
+    20169
+   ],
+   "stem": "A 58-year-old retired chimney sweep has a hard ulcer on the skin of the scrotum. Biopsy shows squamous cell carcinoma. Both testes feel normal. Which of the following lymph nodes will most likely receive metastatic cells first?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Superficial inguinal nodes",
+     "why": "Correct: they drain the skin of the scrotum."
+    },
+    {
+     "letter": "B",
+     "text": "External iliac nodes",
+     "why": "They receive lymph from the inguinal nodes, so they are the second stop."
+    },
+    {
+     "letter": "C",
+     "text": "Internal iliac nodes",
+     "why": "They drain deep pelvic organs such as the prostate."
+    },
+    {
+     "letter": "D",
+     "text": "Para-aortic nodes",
+     "why": "They drain the testes, which began life in the abdomen."
+    },
+    {
+     "letter": "E",
+     "text": "Inferior mesenteric nodes",
+     "why": "They drain the hindgut, including the upper rectum."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The scrotum is skin, so it drains to the superficial inguinal nodes. The same nodes serve the vulva, the anal canal below the dentate line and the skin below the umbilicus. The testis lies inside the scrotum but came from the posterior abdominal wall, so it drains to the para-aortic nodes. Deep pelvic organs drain to iliac nodes that cannot be felt.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Superficial inguinal nodes (skin below the umbilicus, vulva, scrotum, anus below the dentate line)",
+   "discipline": "Anatomy",
+   "system": "Blood & Lymphoreticular/Immune Systems",
+   "system_key": "blood",
+   "system_short": "Blood & Immune"
+  },
+  {
+   "id": "P0058",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0646",
+    "C0658"
+   ],
+   "source_qids": [
+    11840
+   ],
+   "stem": "A 48-year-old woman has painless bright red bleeding after bowel movements. Anoscopy shows swollen veins above the dentate line. A few drops of a sclerosing drug are injected into them, and a small amount escapes into the blood that drains the lesion. Through its main venous pathway, the drug will first reach the small vessels of which of the following organs?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Lungs",
+     "why": "This is the first stop for blood from external hemorrhoids, which drain to the caval system."
+    },
+    {
+     "letter": "B",
+     "text": "Kidneys",
+     "why": "They receive arterial blood after the heart."
+    },
+    {
+     "letter": "C",
+     "text": "Spleen",
+     "why": "It sends blood into the portal system but does not receive it."
+    },
+    {
+     "letter": "D",
+     "text": "Liver",
+     "why": "Correct: superior rectal vein, inferior mesenteric vein, then portal vein."
+    },
+    {
+     "letter": "E",
+     "text": "Pancreas",
+     "why": "It drains into the portal system but does not receive rectal blood."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hemorrhoids are swollen veins, and the dentate line decides where they drain. Above it, blood flows through the superior rectal vein to the inferior mesenteric vein and the portal vein, so the liver comes first. Below it, blood flows through the inferior rectal and internal pudendal veins to the vena cava and the lungs. Internal hemorrhoids have visceral nerves and do not hurt.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Internal hemorrhoids (above the dentate line; superior rectal to inferior mesenteric vein; painless)",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0059",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0666",
+    "C0641"
+   ],
+   "source_qids": [
+    18704
+   ],
+   "stem": "A 40-year-old woman with lupus nephritis has taken azathioprine for a year with stable blood counts. Three weeks ago another physician prescribed allopurinol for gout. She now has fever and mouth ulcers. Leukocyte count is 1,400/mm3, platelet count is 62,000/mm3 and hemoglobin is 8.6 g/dL. Which of the following best explains these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Antibody binding to CD20 with loss of B cells",
+     "why": "This is rituximab, which spares T cells, red cells and platelets."
+    },
+    {
+     "letter": "B",
+     "text": "False purine nucleotides that stop DNA synthesis in all dividing cells",
+     "why": "Correct: allopurinol slows the breakdown of 6-mercaptopurine, so its toxic nucleotides build up."
+    },
+    {
+     "letter": "C",
+     "text": "Blocked calcineurin with less IL-2 made by T cells",
+     "why": "This is cyclosporine or tacrolimus, which do not suppress the marrow."
+    },
+    {
+     "letter": "D",
+     "text": "Blocked dihydrofolate reductase",
+     "why": "This is methotrexate."
+    },
+    {
+     "letter": "E",
+     "text": "Neutralized TNF-alpha",
+     "why": "This is infliximab, which raises infection risk without pancytopenia as a rule."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Azathioprine is turned into 6-mercaptopurine and then into false purine nucleotides that halt DNA synthesis. Xanthine oxidase helps to clear 6-mercaptopurine, and allopurinol blocks that enzyme. The drug acts on every dividing cell, so B cells, T cells and marrow precursors all fall. Drugs that aim at one marker, such as CD20, affect one cell line.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Azathioprine and 6-mercaptopurine (purine synthesis block; fewer B and T cells)",
+   "discipline": "Pharmacology",
+   "system": "Blood & Lymphoreticular/Immune Systems",
+   "system_key": "blood",
+   "system_short": "Blood & Immune"
+  },
+  {
+   "id": "P0060",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0670",
+    "C0671"
+   ],
+   "source_qids": [
+    256
+   ],
+   "stem": "A 24-year-old woman is evaluated because she has never had a menstrual period. She is 145 cm (4 ft 9 in) tall and has a broad chest and little breast development. Blood pressure is 158/92 mm Hg in the right arm and 108/70 mm Hg in the right leg. A click is heard early in systole at the right upper sternal border. Which of the following is most likely to be found on further testing?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Mitral valve leaflets that bulge into the left atrium",
+     "why": "Mitral valve prolapse is typical of Marfan syndrome; her valve problem is aortic."
+    },
+    {
+     "letter": "B",
+     "text": "Lenses displaced upward",
+     "why": "This is Marfan syndrome, in which patients are tall and have normal ovaries."
+    },
+    {
+     "letter": "C",
+     "text": "Kidneys joined at their lower poles",
+     "why": "Correct: horseshoe kidney is common in Turner syndrome."
+    },
+    {
+     "letter": "D",
+     "text": "Enlarged ovaries with many small follicles",
+     "why": "In Turner syndrome the ovaries are fibrous streaks."
+    },
+    {
+     "letter": "E",
+     "text": "Absent uterus with normal ovaries",
+     "why": "This is mullerian agenesis, with normal breast development."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Short stature, primary amenorrhea, coarctation and a bicuspid aortic valve make up Turner syndrome (45,X). Kidney malformations, especially horseshoe kidney, occur in up to half of patients. The Turner valve lesion is aortic; mitral valve prolapse and lens dislocation belong to Marfan syndrome. Both syndromes carry a risk of aortic dissection, which is why they are confused.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Turner syndrome (45,X: streak ovaries, bicuspid aortic valve, coarctation, horseshoe kidney)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0061",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0689",
+    "C0694",
+    "C0695"
+   ],
+   "source_qids": [
+    19886
+   ],
+   "stem": "A 33-year-old woman wakes with sudden, severe left lower abdominal pain and vomits three times. She had two shorter attacks yesterday. She was treated for pelvic inflammatory disease 5 years ago. An ultrasound last month showed a 7-cm left ovarian cyst. Temperature is 37.1 C (98.8 F), leukocyte count is 8,600/mm3, and a pregnancy test is negative. Which of the following is the most likely cause of her pain?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Pus collected around the tube and ovary",
+     "why": "A tubo-ovarian abscess causes fever and leukocytosis and builds up over days."
+    },
+    {
+     "letter": "B",
+     "text": "Rupture of a pregnancy in the fallopian tube",
+     "why": "The pregnancy test would be positive."
+    },
+    {
+     "letter": "C",
+     "text": "Bleeding of endometrial tissue on the ovary with each cycle",
+     "why": "Endometriosis causes repeated cyclic pain."
+    },
+    {
+     "letter": "D",
+     "text": "Obstruction of the appendix by a fecalith",
+     "why": "Pain would move to the right lower quadrant and fever would follow."
+    },
+    {
+     "letter": "E",
+     "text": "Twisting of the ligament that carries the ovarian vessels",
+     "why": "Correct: ovarian torsion; brief earlier attacks reflect partial twisting."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Sudden one-sided pain with vomiting in a woman with a large ovarian cyst is torsion. The ovary twists around the infundibulopelvic ligament, which first blocks the veins and then the artery. A past pelvic infection is a distraction. Without fever or leukocytosis, a tubo-ovarian abscess is unlikely. Doppler ultrasound and prompt surgery can save the ovary.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Ovarian torsion (sudden unilateral pain, adnexal mass, no Doppler flow)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0062",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0715",
+    "C0716"
+   ],
+   "source_qids": [
+    8424
+   ],
+   "stem": "Healthy volunteers receive either placebo or a drug that blocks nicotinic acetylcholine receptors on autonomic ganglion-type cells. One hand is then placed in ice water, and blood is sampled from an adrenal vein. The secretion of which of the following hormones is most directly reduced by the drug?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Epinephrine",
+     "why": "Correct: chromaffin cells are driven by acetylcholine from preganglionic fibers."
+    },
+    {
+     "letter": "B",
+     "text": "Cortisol",
+     "why": "The zona fasciculata is driven by ACTH."
+    },
+    {
+     "letter": "C",
+     "text": "Aldosterone",
+     "why": "The zona glomerulosa is driven by angiotensin II and potassium."
+    },
+    {
+     "letter": "D",
+     "text": "Dehydroepiandrosterone",
+     "why": "The zona reticularis is driven by ACTH."
+    },
+    {
+     "letter": "E",
+     "text": "Corticosterone",
+     "why": "This cortical steroid depends on ACTH."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The adrenal medulla is a modified sympathetic ganglion made of neural crest cells. Preganglionic sympathetic fibers release acetylcholine onto nicotinic receptors of chromaffin cells, which release epinephrine into the blood. The three layers of the cortex answer to blood-borne signals: angiotensin II for the glomerulosa and ACTH for the fasciculata and reticularis. On a slide, the medulla is the dark innermost layer.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Adrenal medulla chromaffin cells (stimulated by preganglionic acetylcholine)",
+   "discipline": "Physiology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0063",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0719",
+    "C0721"
+   ],
+   "source_qids": [
+    12262
+   ],
+   "stem": "A 31-year-old woman with diabetes learns that she is 22 weeks pregnant. She has taken lisinopril every day for 2 years. Ultrasound shows a fetus with very little amniotic fluid. The fetal bladder is small and barely fills. The membranes are intact. Which of the following was the first step that led to the low amniotic fluid?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Poor transfer of oxygen across the placenta",
+     "why": "This slows growth and may lower fluid mildly, but the drug history points to the kidney."
+    },
+    {
+     "letter": "B",
+     "text": "Failure of the fetus to swallow",
+     "why": "This would raise the amount of amniotic fluid."
+    },
+    {
+     "letter": "C",
+     "text": "Blockage of the fetal urethra by a membrane",
+     "why": "The bladder would be large, not small."
+    },
+    {
+     "letter": "D",
+     "text": "Low fetal angiotensin II, so the fetal kidneys filter poorly",
+     "why": "Correct: less filtration means less urine, which is the main source of amniotic fluid."
+    },
+    {
+     "letter": "E",
+     "text": "Closure of the ductus arteriosus",
+     "why": "This is an effect of NSAIDs in the third trimester."
+    }
+   ],
+   "answer": "D",
+   "explanation": "From the second trimester, amniotic fluid is mostly fetal urine. Angiotensin II maintains filtration pressure in the fetal kidney and supports its development. ACE inhibitors and ARBs remove it, so urine output falls and oligohydramnios follows. Without fluid the lungs stay small and the limbs contract (Potter sequence). Labetalol and nifedipine are safe choices.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "ACE inhibitor and ARB fetopathy (kidney dysgenesis, oligohydramnios, Potter sequence)",
+   "discipline": "Pharmacology",
+   "system": "Respiratory & Renal/Urinary Systems",
+   "system_key": "renal",
+   "system_short": "Resp & Renal"
+  },
+  {
+   "id": "P0064",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0723",
+    "C0725",
+    "C0724"
+   ],
+   "source_qids": [
+    1831
+   ],
+   "stem": "A 31-year-old woman has had two breech deliveries before 32 weeks. Her periods have always been regular. MRI shows a single vagina and one cervix. The upper uterus divides into two horns, and there is a deep notch in its outer surface. The right kidney is absent. Which of the following developmental steps was incomplete?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Joining of the paramesonephric ducts with the urogenital sinus",
+     "why": "This leaves a transverse vaginal septum that blocks menstrual flow."
+    },
+    {
+     "letter": "B",
+     "text": "Side-to-side joining of the paramesonephric ducts",
+     "why": "Correct: incomplete joining leaves two horns (bicornuate uterus)."
+    },
+    {
+     "letter": "C",
+     "text": "Breakdown of the wall between the joined ducts",
+     "why": "This leaves a septate uterus, whose outer surface is smooth."
+    },
+    {
+     "letter": "D",
+     "text": "Formation of the paramesonephric ducts",
+     "why": "This leaves no uterus and causes primary amenorrhea."
+    },
+    {
+     "letter": "E",
+     "text": "Regression of the paramesonephric ducts",
+     "why": "These ducts regress in males, under antimullerian hormone."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The two paramesonephric ducts must join side to side to form one uterus. When the upper parts stay apart, the result is a bicornuate uterus with a notch in the outer surface, miscarriages, breech position and early delivery. Regular periods show that the outflow tract is open, which excludes a vertical fusion defect. Kidney anomalies are common because the two systems develop together.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Lateral fusion defects of the mullerian ducts (bicornuate uterus, didelphys)",
+   "discipline": "Anatomy",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0065",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0729",
+    "C0685"
+   ],
+   "source_qids": [
+    15637,
+    496,
+    21405
+   ],
+   "stem": "A 38-year-old woman with bipolar disorder has an unplanned pregnancy while taking a mood stabilizer. Ultrasound at 14 weeks shows a fetus with no skull above the eyes and little brain tissue. Maternal serum alpha-fetoprotein is very high. Which of the following developmental events failed?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Closure of the back end of the neural tube",
+     "why": "This causes spina bifida or myelomeningocele."
+    },
+    {
+     "letter": "B",
+     "text": "Migration of neural crest cells",
+     "why": "This causes defects such as Hirschsprung disease and does not raise alpha-fetoprotein."
+    },
+    {
+     "letter": "C",
+     "text": "Closure of the front end of the neural tube",
+     "why": "Correct: failure at the rostral neuropore causes anencephaly."
+    },
+    {
+     "letter": "D",
+     "text": "Division of the forebrain into two halves",
+     "why": "This is holoprosencephaly; the skull is present."
+    },
+    {
+     "letter": "E",
+     "text": "Lowering of the tricuspid valve leaflets to their normal position",
+     "why": "This is Ebstein anomaly, linked to lithium."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A missing skull and brain is anencephaly, an open neural tube defect of the front neuropore. Fetal protein leaks from the open tube and raises maternal alpha-fetoprotein. Valproate, which is used for bipolar disorder and epilepsy, raises this risk through its effect on folate; methotrexate does the same. The neural tube must close; the neural crest must migrate. Lithium affects the heart.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Neural tube defects (failed neuropore closure by week 4; folate)",
+   "discipline": "Anatomy",
+   "system": "Behavioral Health & Nervous Systems/Special Senses",
+   "system_key": "neuro",
+   "system_short": "Behavioral & Neuro"
+  },
+  {
+   "id": "P0066",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0029",
+    "C0028"
+   ],
+   "source_qids": [
+    11920
+   ],
+   "stem": "A 27-year-old woman has fever and left flank pain 9 days after a cesarean delivery. The fever continues despite antibiotics. CT shows a clot in the LEFT ovarian vein. If the clot grows in the direction of blood flow, which of the following vessels will it enter first?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Inferior vena cava",
+     "why": "The RIGHT ovarian vein enters the inferior vena cava directly."
+    },
+    {
+     "letter": "B",
+     "text": "Left internal iliac vein",
+     "why": "It drains the uterus and vagina, not the ovary."
+    },
+    {
+     "letter": "C",
+     "text": "Left common iliac vein",
+     "why": "It receives the internal and external iliac veins."
+    },
+    {
+     "letter": "D",
+     "text": "Inferior mesenteric vein",
+     "why": "It drains the hindgut into the portal system."
+    },
+    {
+     "letter": "E",
+     "text": "Left renal vein",
+     "why": "Correct: the left gonadal vein drains into the left renal vein."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The gonads form high in the abdomen, so their vessels run up rather than to the iliac vessels. The right gonadal vein joins the inferior vena cava directly. The left one joins the left renal vein, which then crosses to the vena cava. The rule is the same for ovary and testis, and it explains why a varicocele is usually on the left. The internal iliac veins drain the uterus.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Left gonadal vein drains to left renal vein",
+   "discipline": "Anatomy",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0067",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0734",
+    "C0735",
+    "C0690"
+   ],
+   "source_qids": [
+    11781
+   ],
+   "stem": "A 45-year-old woman has left flank pain 2 days after a hysterectomy. She passes a normal amount of clear urine. Blood pressure is 124/78 mm Hg, hemoglobin is unchanged, and the abdomen is soft and flat. Serum creatinine is normal. Ultrasound shows a dilated left renal pelvis and a normal right kidney. Which of the following best explains all of these findings?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Left ureter tied off with the uterine artery",
+     "why": "Correct: the left kidney is blocked while the right one keeps urine output and creatinine normal."
+    },
+    {
+     "letter": "B",
+     "text": "Tear in the dome of the bladder",
+     "why": "Urine would collect in the abdomen, with distension and low urine output."
+    },
+    {
+     "letter": "C",
+     "text": "Slow bleeding from the left uterine artery",
+     "why": "Hemoglobin and blood pressure would fall."
+    },
+    {
+     "letter": "D",
+     "text": "Both ureters tied off",
+     "why": "Urine output would stop and creatinine would rise."
+    },
+    {
+     "letter": "E",
+     "text": "Clot in the left ovarian vein",
+     "why": "This causes fever and does not dilate the kidney by itself."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The ureter passes just under the uterine artery near the cervix, so it can be caught when that artery is tied. The blocked kidney swells and hurts. The other kidney makes enough urine to keep output and creatinine normal. For this reason normal urination never rules out injury to one ureter. A bladder tear or arterial injury would change the abdomen, the urine output or the blood pressure.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Ureter injury in hysterectomy (under the uterine artery; flank pain, normal urination)",
+   "discipline": "Anatomy",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0068",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0553",
+    "C0496"
+   ],
+   "source_qids": [
+    21115
+   ],
+   "stem": "A 22-year-old man notices yellow eyes after fasting for 2 days before a wrestling match. He feels well. Total bilirubin is 2.9 mg/dL and direct bilirubin is 0.2 mg/dL. Hemoglobin, reticulocyte count and liver enzymes are normal. Which of the following pairs best describes the handling of bilirubin by his hepatocytes and the look of his liver?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Low conjugation with low excretion; normal liver",
+     "why": "Excretion into bile works normally in Gilbert syndrome."
+    },
+    {
+     "letter": "B",
+     "text": "Normal conjugation with low excretion; black liver",
+     "why": "Dubin-Johnson syndrome, in which direct bilirubin is high."
+    },
+    {
+     "letter": "C",
+     "text": "Normal conjugation with low excretion; normal liver",
+     "why": "Rotor syndrome, in which direct bilirubin is high."
+    },
+    {
+     "letter": "D",
+     "text": "Low conjugation with normal excretion; normal liver",
+     "why": "Correct: Gilbert syndrome affects only glucuronyl transferase."
+    },
+    {
+     "letter": "E",
+     "text": "Absent conjugation; yellow staining of the brain",
+     "why": "Crigler-Najjar syndrome type 1, seen in newborns with very high bilirubin."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Nearly all of his bilirubin is indirect, so the fault lies before or at conjugation. With no hemolysis and normal liver enzymes this is Gilbert syndrome: mildly low glucuronyl transferase activity that shows during fasting, illness or stress. The cell stores and excretes bilirubin normally, so the liver looks normal. When excretion is the problem, the bilirubin is direct.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Bilirubin glucuronyl transferase (Gilbert, Crigler-Najjar)",
+   "discipline": "Biochemistry/Genetics",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0069",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0525",
+    "C0508"
+   ],
+   "source_qids": [
+    163
+   ],
+   "stem": "A 52-year-old woman stops two different statins because of muscle pain. LDL cholesterol is 188 mg/dL, HDL cholesterol is 41 mg/dL and fasting triglycerides are 390 mg/dL. Which of the following drugs should be avoided because it could make one of these values worse?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Fenofibrate",
+     "why": "Fibrates lower triglycerides strongly."
+    },
+    {
+     "letter": "B",
+     "text": "Colesevelam",
+     "why": "Correct: bile acid resins raise liver production of triglycerides and VLDL."
+    },
+    {
+     "letter": "C",
+     "text": "Ezetimibe",
+     "why": "It lowers LDL and changes triglycerides little."
+    },
+    {
+     "letter": "D",
+     "text": "Omega-3 fatty acids",
+     "why": "They lower triglycerides."
+    },
+    {
+     "letter": "E",
+     "text": "Evolocumab",
+     "why": "This PCSK9 antibody lowers LDL without raising triglycerides."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Resins such as colesevelam, colestipol and cholestyramine trap bile acids in the gut. The liver uses cholesterol to make new bile acids, so LDL falls, but it also makes more triglyceride. Resins are therefore a poor choice when triglycerides are high. Do not mix them up with fibrates (gemfibrozil, fenofibrate), which activate PPAR-alpha and lower triglycerides the most.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Bile acid sequestrants (cholestyramine)",
+   "discipline": "Pharmacology",
+   "system": "Cardiovascular System",
+   "system_key": "cardio",
+   "system_short": "Cardio"
+  },
+  {
+   "id": "P0070",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0751",
+    "C0754",
+    "C0752"
+   ],
+   "source_qids": [
+    107859
+   ],
+   "stem": "A 20-year-old woman has a soft lump on the right side of her neck that appeared after a cold. It lies along the front edge of the upper sternocleidomastoid muscle and does not move when she swallows. The removed lump is a cyst lined by squamous epithelium with lymphoid tissue in its wall. The cyst formed from which of the following embryonic structures?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Third pharyngeal pouch",
+     "why": "It forms the thymus and the inferior parathyroid glands."
+    },
+    {
+     "letter": "B",
+     "text": "Thyroglossal duct",
+     "why": "Its cysts lie in the midline and move with swallowing."
+    },
+    {
+     "letter": "C",
+     "text": "Second pharyngeal groove",
+     "why": "Correct: a groove (cleft) that does not close leaves a branchial cleft cyst."
+    },
+    {
+     "letter": "D",
+     "text": "First pharyngeal arch",
+     "why": "It forms the jaw, the malleus and the incus."
+    },
+    {
+     "letter": "E",
+     "text": "Fourth pharyngeal pouch",
+     "why": "It forms the superior parathyroid glands."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A lateral neck cyst in front of the sternocleidomastoid is a branchial cleft cyst. Groove and cleft are two names for the same outer fold, which is lined by ectoderm; the second one normally disappears. Pouches are the inner folds and form the thymus and parathyroid glands. A thyroglossal duct cyst lies in the midline.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Branchial cleft cyst (lateral neck, anterior to the sternocleidomastoid; unobliterated pharyngeal groove)",
+   "discipline": "Anatomy",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0071",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0697",
+    "C0701"
+   ],
+   "source_qids": [
+    1055
+   ],
+   "stem": "A 33-year-old man and his wife have not conceived after 2 years. He is 193 cm (6 ft 4 in) tall and has sparse facial hair and mild breast enlargement. Both testes are in the scrotum, very small and firm. No sperm are seen on semen analysis. FSH and LH are three times normal, and testosterone is low. Which of the following is the most likely cause?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "A faulty androgen receptor",
+     "why": "Testosterone would be high, not low."
+    },
+    {
+     "letter": "B",
+     "text": "Failed migration of GnRH neurons",
+     "why": "FSH and LH would be low."
+    },
+    {
+     "letter": "C",
+     "text": "Use of testosterone gel",
+     "why": "LH would be suppressed and testosterone would not be low."
+    },
+    {
+     "letter": "D",
+     "text": "Absent vas deferens on both sides",
+     "why": "Hormone levels and testis size would be normal."
+    },
+    {
+     "letter": "E",
+     "text": "An extra X chromosome",
+     "why": "Correct: Klinefelter syndrome with scarred tubules and primary testicular failure."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gynecomastia with poor virilization fits both Klinefelter syndrome and partial androgen insensitivity. The testosterone level separates them: low in Klinefelter, high in androgen insensitivity. Tall stature and small, firm testes also fit 47,XXY. Scarred tubules make little inhibin and damaged Leydig cells make little testosterone, so both FSH and LH rise.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Klinefelter syndrome (47,XXY: small firm testes, high FSH and LH, low testosterone)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0072",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0698",
+    "C0681"
+   ],
+   "source_qids": [
+    19002
+   ],
+   "stem": "A 45-year-old man had radiation for a pituitary tumor 3 years ago. He now has low libido and tender breast tissue on both sides. LH is undetectable, testosterone is very low, and prolactin is normal. Cortisol secretion is normal. The estrogen that stimulates his breast tissue is most likely made from hormones released by which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Adrenal cortex",
+     "why": "Correct: DHEA and androstenedione are turned into estrogen in fat and other tissues."
+    },
+    {
+     "letter": "B",
+     "text": "Leydig cells",
+     "why": "Without LH they make almost no testosterone or estrogen."
+    },
+    {
+     "letter": "C",
+     "text": "Sertoli cells",
+     "why": "They need testosterone from Leydig cells to make estradiol."
+    },
+    {
+     "letter": "D",
+     "text": "Remaining pituitary cells",
+     "why": "The pituitary does not make steroid hormones."
+    },
+    {
+     "letter": "E",
+     "text": "Liver",
+     "why": "It clears estrogen; its failure causes gynecomastia in cirrhosis."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Breast tissue grows when estrogen outweighs androgen. Loss of LH shuts down the testis, but the adrenal cortex keeps releasing DHEA and androstenedione. Aromatase in fat turns them into estrogens, and too little testosterone is left to oppose them. Prolactin does not have to be high for a pituitary lesion to cause gynecomastia.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Gynecomastia (high estrogen to androgen ratio; adrenal precursors aromatized)",
+   "discipline": "Physiology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0073",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0745",
+    "C0653"
+   ],
+   "source_qids": [
+    18542
+   ],
+   "stem": "An 81-year-old man takes long-term morphine for cancer pain and has a hard stool every 5 days. Daily polyethylene glycol has not helped enough. His physician adds a drug that acts on nerves in the wall of the colon to start strong contractions. Which of the following drugs was most likely added?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Lactulose",
+     "why": "An osmotic laxative, like polyethylene glycol."
+    },
+    {
+     "letter": "B",
+     "text": "Docusate",
+     "why": "A surfactant that softens stool."
+    },
+    {
+     "letter": "C",
+     "text": "Lubiprostone",
+     "why": "It opens chloride channels in the epithelium."
+    },
+    {
+     "letter": "D",
+     "text": "Bisacodyl",
+     "why": "Correct: a stimulant laxative, like senna."
+    },
+    {
+     "letter": "E",
+     "text": "Psyllium",
+     "why": "A bulk-forming fiber."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Bisacodyl and senna are the two common stimulant laxatives. They activate enteric nerves in the colon and increase peristalsis. Polyethylene glycol, lactulose and magnesium salts are osmotic. Docusate wets the stool, and lubiprostone increases fluid secretion through chloride channels.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Stimulant laxatives (bisacodyl, senna: enteric nerves)",
+   "discipline": "Pharmacology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0074",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0748",
+    "C0437",
+    "C0473"
+   ],
+   "source_qids": [
+    394
+   ],
+   "stem": "A 49-year-old man has had palpitations and shortness of breath for 4 months. He also reports erectile dysfunction and pain in the knuckles of both hands. His skin is bronze, although he avoids the sun. Blood pressure is 134/82 mm Hg lying and standing. The liver edge is firm and 4 cm below the ribs. Echocardiogram shows a stiff left ventricle. Which of the following would most likely be seen in a biopsy of the heart?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Pink material between myocytes that turns apple green with Congo red and polarized light",
+     "why": "Amyloidosis, which does not bronze the skin."
+    },
+    {
+     "letter": "B",
+     "text": "Blue granules inside myocytes with Prussian blue stain",
+     "why": "Correct: iron deposits of hemochromatosis."
+    },
+    {
+     "letter": "C",
+     "text": "Granulomas without necrosis",
+     "why": "Sarcoidosis, which causes heart block and lung disease."
+    },
+    {
+     "letter": "D",
+     "text": "Myocyte vacuoles filled with glycogen",
+     "why": "Pompe disease, which appears in infancy."
+    },
+    {
+     "letter": "E",
+     "text": "Normal heart muscle",
+     "why": "Expected in Addison disease, but his blood pressure is normal and the liver is large."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Bronze skin suggests two diseases. In Addison disease blood pressure is low and drops on standing. In hemochromatosis the liver is large, and there may be diabetes, joint disease, low testosterone and heart disease. Iron in the heart first causes stiffness and rhythm problems and later dilation. Prussian blue stains the iron.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Iron cardiomyopathy (diastolic dysfunction, sinus node disease)",
+   "discipline": "Pathology",
+   "system": "Cardiovascular System",
+   "system_key": "cardio",
+   "system_short": "Cardio"
+  },
+  {
+   "id": "P0075",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0757",
+    "C0759"
+   ],
+   "source_qids": [
+    1720
+   ],
+   "stem": "A 47-year-old man with acromegaly still has high IGF-1 levels after surgery. He starts pegvisomant, which binds the growth hormone receptor without activating it. Which of the following steps inside liver cells is most directly reduced by this drug?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Conversion of ATP to cyclic AMP",
+     "why": "This serves TSH, ACTH, LH, FSH, PTH and glucagon."
+    },
+    {
+     "letter": "B",
+     "text": "Release of calcium by inositol triphosphate",
+     "why": "This serves GnRH, TRH, oxytocin and angiotensin II."
+    },
+    {
+     "letter": "C",
+     "text": "Phosphorylation of STAT by a kinase attached to the receptor",
+     "why": "Correct: the growth hormone receptor signals through JAK and STAT."
+    },
+    {
+     "letter": "D",
+     "text": "Binding of a hormone-receptor complex to DNA",
+     "why": "This serves steroid and thyroid hormones."
+    },
+    {
+     "letter": "E",
+     "text": "Self-phosphorylation of a receptor that is itself a tyrosine kinase",
+     "why": "This serves insulin and IGF-1."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The growth hormone receptor has no enzyme activity of its own. When hormone binds, attached JAK molecules phosphorylate the receptor and STAT, and STAT enters the nucleus and turns on the IGF-1 gene. Prolactin, erythropoietin, G-CSF and many cytokines use the same path. The other anterior pituitary hormones act through cyclic AMP.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "JAK-STAT signaling (growth hormone, prolactin, cytokines, erythropoietin)",
+   "discipline": "Physiology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0076",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0761",
+    "C0394",
+    "C0670"
+   ],
+   "source_qids": [
+    1810
+   ],
+   "stem": "A 9-year-old girl with short stature and a webbed neck has a 45,X karyotype in all cells tested. She also has red-green color blindness, an X-linked recessive trait. Her father has normal color vision. Her mother is a carrier with normal vision. Which of the following best explains the findings in this girl?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Loss of the mother's X, so her only X came from her father",
+     "why": "She would have normal color vision, because his X is normal."
+    },
+    {
+     "letter": "B",
+     "text": "Skewed inactivation of the normal X chromosome",
+     "why": "This needs two X chromosomes, and she has one."
+    },
+    {
+     "letter": "C",
+     "text": "Two copies of the same maternal X chromosome",
+     "why": "The karyotype would show 46 chromosomes."
+    },
+    {
+     "letter": "D",
+     "text": "A new frameshift mutation in the color vision gene",
+     "why": "This would not explain 45,X, and her mother already carries the trait."
+    },
+    {
+     "letter": "E",
+     "text": "Loss of the father's sex chromosome, so her only X came from her mother",
+     "why": "Correct: a sperm without a sex chromosome results from nondisjunction, and the maternal X carries the trait."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Turner syndrome is a missing sex chromosome, usually from nondisjunction. A single X behaves as it does in a male, so any recessive trait on it is expressed. Because she shows her mother's trait, her X is maternal and the paternal sex chromosome is missing. Skewed X-inactivation explains symptoms in a 46,XX carrier and cannot occur with one X.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Nondisjunction (meiosis I or II; aneuploidy; mosaicism if mitotic)",
+   "discipline": "Biochemistry/Genetics",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0077",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0765",
+    "C0051",
+    "C0052"
+   ],
+   "source_qids": [
+    217
+   ],
+   "stem": "A 26-year-old man has a low sperm count. His left testis was brought down into the scrotum when he was 11 years old. He has normal muscle mass, beard growth and libido. FSH is high, while LH and testosterone are normal. Which of the following best explains why only FSH is abnormal?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Heat damaged his Sertoli cells more than his Leydig cells",
+     "why": "Correct: inhibin B is low, while testosterone is preserved."
+    },
+    {
+     "letter": "B",
+     "text": "Heat damaged his Leydig cells more than his Sertoli cells",
+     "why": "Testosterone would be low and LH high."
+    },
+    {
+     "letter": "C",
+     "text": "His hypothalamus releases too much GnRH",
+     "why": "LH would be high as well."
+    },
+    {
+     "letter": "D",
+     "text": "His androgen receptors respond poorly",
+     "why": "LH and testosterone would both be high."
+    },
+    {
+     "letter": "E",
+     "text": "His pituitary FSH cells formed a tumor",
+     "why": "This is rare and does not fit the history of an undescended testis."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Each pituitary hormone has its own brake. Inhibin B from Sertoli cells holds back FSH, and testosterone from Leydig cells holds back LH. Heat in an undescended testis injures the tubules and Sertoli cells, so inhibin B falls and FSH rises. Leydig cells tolerate heat, so testosterone and LH stay normal. High FSH alone means a Sertoli cell problem.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Cryptorchidism (low inhibin B, high FSH, normal LH and testosterone; cancer risk)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0078",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0142",
+    "C0696"
+   ],
+   "source_qids": [
+    20083
+   ],
+   "stem": "A 24-year-old woman has a pelvic x-ray after a fall. It shows a tooth-shaped calcification on the right. Ultrasound finds a 6-cm ovarian cyst. The cyst is removed and contains thick yellow, greasy material and a tuft of hair. From which of the following did this mass arise?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Endometrial tissue outside the uterus",
+     "why": "An endometrioma contains old brown blood without hair or teeth."
+    },
+    {
+     "letter": "B",
+     "text": "Surface epithelium of the ovary",
+     "why": "This gives serous and mucinous tumors."
+    },
+    {
+     "letter": "C",
+     "text": "Granulosa cells",
+     "why": "These tumors make estrogen and show Call-Exner bodies."
+    },
+    {
+     "letter": "D",
+     "text": "Germ cell",
+     "why": "Correct: a mature cystic teratoma contains tissue from all three germ layers."
+    },
+    {
+     "letter": "E",
+     "text": "Trophoblast",
+     "why": "Choriocarcinoma is a bloody tumor with high hCG."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hair, sebum and teeth in an ovarian mass mean a mature cystic teratoma (dermoid cyst), the most common ovarian germ cell tumor. It is benign and often found by chance, but its weight can twist the ovary. A chocolate cyst is filled with uniform dark brown fluid. In a specimen that is bloody from torsion, look for hair or greasy material.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Mature cystic teratoma (dermoid cyst)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0079",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0738",
+    "C0739"
+   ],
+   "source_qids": [
+    19901
+   ],
+   "stem": "A 34-year-old woman at 30 weeks gestation has blood in her urine. Her two previous children were born by cesarean delivery. She has no pain or fever, and urine culture is negative. Ultrasound shows the placenta low on the front wall of the uterus, with no clear border between it and the next organ. Which of the following is the most likely cause of the blood?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Placental tissue growing through the uterine wall into the rectum",
+     "why": "The rectum lies behind the uterus, and the placenta is in front."
+    },
+    {
+     "letter": "B",
+     "text": "Placental tissue growing through the uterine wall into the bladder",
+     "why": "Correct: anterior placenta percreta over a cesarean scar."
+    },
+    {
+     "letter": "C",
+     "text": "Early separation of the placenta",
+     "why": "This causes pain, a firm uterus and vaginal bleeding."
+    },
+    {
+     "letter": "D",
+     "text": "Pressure of the uterus on the right ureter",
+     "why": "Mild dilation is common in pregnancy, but it does not blur the placental border."
+    },
+    {
+     "letter": "E",
+     "text": "Fetal vessels crossing the cervix",
+     "why": "Vasa previa bleeds from the vagina when the membranes rupture."
+    }
+   ],
+   "answer": "B",
+   "explanation": "A cesarean scar lies low on the front wall of the uterus and lacks normal decidua. A placenta that implants there can grow into the muscle (increta) or through it (percreta). The bladder lies directly in front, so it is the organ most often invaded, and hematuria may be the first sign. The rectum and uterosacral ligaments lie behind the uterus.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Placenta accreta spectrum (prior cesarean scar; anterior placenta may invade the bladder)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0080",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0677",
+    "C0701",
+    "C0774"
+   ],
+   "source_qids": [
+    107781
+   ],
+   "stem": "A 13-year-old who was raised as a girl notices a deeper voice, growing muscles and an enlarging clitoris. There is no breast development. Firm masses are felt in both labia. Ultrasound shows no uterus. The karyotype is 46,XY. Which of the following laboratory patterns is most likely?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Testosterone high; dihydrotestosterone high; LH high",
+     "why": "Androgen insensitivity, in which breasts develop and virilization does not occur."
+    },
+    {
+     "letter": "B",
+     "text": "Testosterone low; FSH and LH high; uterus present",
+     "why": "Loss of SRY with streak gonads; a uterus would be seen."
+    },
+    {
+     "letter": "C",
+     "text": "Testosterone normal for a boy; dihydrotestosterone low",
+     "why": "Correct: 5-alpha reductase deficiency."
+    },
+    {
+     "letter": "D",
+     "text": "Testosterone low; blood pressure and sodium high; potassium low",
+     "why": "17-alpha-hydroxylase deficiency, which prevents puberty."
+    },
+    {
+     "letter": "E",
+     "text": "Testosterone low; FSH and LH low",
+     "why": "Central hypogonadism; there would be no virilization."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Work through the hormones one at a time. No uterus means that antimullerian hormone worked, so testes are present. Virilization at puberty means that testosterone and its receptor work. Female external genitalia at birth means that DHT was missing. In androgen insensitivity the receptor fails, so breasts grow and there is no virilization. Loss of SRY would leave a uterus.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "5-alpha reductase deficiency (no DHT; 46,XY with internal male ducts)",
+   "discipline": "Physiology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0081",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0051",
+    "C0052"
+   ],
+   "source_qids": [
+    216
+   ],
+   "stem": "A 30-year-old man had chemotherapy with cyclophosphamide 2 years ago. He now has a very low sperm count. FSH is 26 mIU/mL (normal 2-12). LH and testosterone are normal. The blood level of which of the following is most likely low?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Testosterone",
+     "why": "It is stated to be normal, as Leydig cells resist this drug better."
+    },
+    {
+     "letter": "B",
+     "text": "Gonadotropin-releasing hormone",
+     "why": "Normal LH shows that it is being released."
+    },
+    {
+     "letter": "C",
+     "text": "Luteinizing hormone",
+     "why": "It is normal; if its feedback were lost, it would rise, not fall."
+    },
+    {
+     "letter": "D",
+     "text": "Dihydrotestosterone",
+     "why": "It is made from testosterone, which is normal."
+    },
+    {
+     "letter": "E",
+     "text": "Inhibin B",
+     "why": "Correct: injured tubules and Sertoli cells make less of it, which frees FSH."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Alkylating drugs destroy the dividing germ cells and injure the seminiferous tubules. Sertoli cells then release less inhibin B, the brake on FSH, so FSH rises. Losing a brake always raises the pituitary hormone. Leydig cells and the LH-testosterone loop are separate and stay normal.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Sertoli cells and the blood-testis barrier",
+   "discipline": "Histology/Cell biology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0082",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0520",
+    "C0591"
+   ],
+   "source_qids": [
+    488
+   ],
+   "stem": "A 57-year-old man with a 40 pack-year smoking history has worsening breathlessness. CT shows enlarged airspaces in the center of the lobules, mainly in the upper lobes. Fluid washed from his airways is compared with fluid from a healthy nonsmoker. An increase in which of the following pairs of cell and product best explains the damage in his lungs?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Neutrophils and elastase",
+     "why": "Correct: elastase digests alveolar walls when it outweighs alpha-1 antitrypsin."
+    },
+    {
+     "letter": "B",
+     "text": "Type II pneumocytes and surfactant",
+     "why": "These cells repair alveoli and lower surface tension; they do not destroy walls."
+    },
+    {
+     "letter": "C",
+     "text": "Mast cells and histamine",
+     "why": "These act in allergic asthma."
+    },
+    {
+     "letter": "D",
+     "text": "Eosinophils and major basic protein",
+     "why": "These damage airway epithelium in asthma."
+    },
+    {
+     "letter": "E",
+     "text": "Goblet cells and mucin",
+     "why": "These cause the cough and sputum of chronic bronchitis, not loss of alveolar walls."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Smoke activates alveolar macrophages, which attract neutrophils. Both release proteases, above all neutrophil elastase, and smoke oxidants disable alpha-1 antitrypsin. The balance tips toward destruction of alveolar walls. Smoking causes centriacinar disease in the upper lobes; inherited alpha-1 antitrypsin deficiency causes panacinar disease in the lower lobes. Type II cells do the repair.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Centriacinar emphysema (smoking; upper lobes)",
+   "discipline": "Pathology",
+   "system": "Respiratory & Renal/Urinary Systems",
+   "system_key": "renal",
+   "system_short": "Resp & Renal"
+  },
+  {
+   "id": "P0083",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0258",
+    "C0787"
+   ],
+   "source_qids": [
+    331
+   ],
+   "stem": "A 3-day-old boy with Down syndrome has not passed meconium. The abdomen is swollen. A contrast enema shows a narrow rectum and a wide sigmoid colon. A biopsy that includes submucosa is taken from the WIDE part of the sigmoid colon and shows normal ganglion cells. Which of the following is the best interpretation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Hirschsprung disease has been ruled out",
+     "why": "The narrow rectum must be sampled first."
+    },
+    {
+     "letter": "B",
+     "text": "Ganglion cells are missing only from the muscle layer in this disease",
+     "why": "Both the submucosal and the myenteric plexus are missing in the narrow part."
+    },
+    {
+     "letter": "C",
+     "text": "The sample should have contained mucosa only",
+     "why": "The mucosa has no nerve plexus, so it cannot answer the question."
+    },
+    {
+     "letter": "D",
+     "text": "The sample came from normal bowel above the diseased segment",
+     "why": "Correct: the wide part is healthy bowel stretched by the obstruction below."
+    },
+    {
+     "letter": "E",
+     "text": "Ganglion cells normally disappear from the wide part later",
+     "why": "Healthy bowel keeps its ganglion cells."
+    }
+   ],
+   "answer": "D",
+   "explanation": "In Hirschsprung disease neural crest cells do not reach the end of the colon. The segment without ganglion cells cannot relax and stays narrow. The bowel above it is normal but widens behind the block. A suction biopsy must therefore come from the narrow rectum and must include submucosa, where the Meissner plexus lies. Down syndrome raises the risk.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Hirschsprung disease (absent ganglion cells)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0084",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0790",
+    "C0791"
+   ],
+   "source_qids": [
+    322
+   ],
+   "stem": "A 2-week-old boy has brown, foul-smelling fluid leaking from his umbilicus. Contrast injected through the opening flows into the ileum. In the embryo, the structure that failed to close normally connected which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "The bladder and the umbilicus",
+     "why": "This is the urachus; urine would leak, and contrast would enter the bladder."
+    },
+    {
+     "letter": "B",
+     "text": "The midgut and the yolk sac",
+     "why": "Correct: this is the vitelline (omphalomesenteric) duct."
+    },
+    {
+     "letter": "C",
+     "text": "The placenta and the liver",
+     "why": "This is the umbilical vein, which becomes the round ligament of the liver."
+    },
+    {
+     "letter": "D",
+     "text": "The internal iliac arteries and the placenta",
+     "why": "These are the umbilical arteries."
+    },
+    {
+     "letter": "E",
+     "text": "The tongue and the thyroid gland",
+     "why": "This is the thyroglossal duct."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Two ducts end at the umbilicus, so the other end tells them apart. The vitelline duct runs to the ileum: stool leaks out if it stays open, and a Meckel diverticulum or a vitelline cyst forms if it closes in part. The urachus runs to the bladder: urine leaks out if it stays open.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Vitelline duct remnants (Meckel diverticulum, vitelline cyst, umbilical fistula)",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0085",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0793",
+    "C0795",
+    "C0728"
+   ],
+   "source_qids": [
+    1751
+   ],
+   "stem": "A girl born at 27 weeks has a continuous murmur below the left clavicle, bounding pulses and worsening lung congestion. Indomethacin is given, and the murmur disappears. The vessel that closed comes from an embryonic aortic arch. Which of the following vessels comes from the same arch?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Arch of the aorta between the left carotid and left subclavian arteries",
+     "why": "This comes from the left fourth arch."
+    },
+    {
+     "letter": "B",
+     "text": "Proximal right subclavian artery",
+     "why": "This comes from the right fourth arch."
+    },
+    {
+     "letter": "C",
+     "text": "Proximal pulmonary artery",
+     "why": "Correct: the sixth arch forms the proximal pulmonary arteries and the ductus arteriosus."
+    },
+    {
+     "letter": "D",
+     "text": "Common carotid artery",
+     "why": "This comes from the third arch."
+    },
+    {
+     "letter": "E",
+     "text": "Maxillary artery",
+     "why": "This comes from the first arch."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A continuous murmur with bounding pulses is a patent ductus arteriosus. The ductus connects the pulmonary artery to the aorta, and both it and the proximal pulmonary arteries come from the sixth arch. The fourth arch forms part of the aortic arch and the right subclavian artery. The third arch forms the carotids. Indomethacin closes the ductus by lowering prostaglandin E2.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Sixth aortic arch (pulmonary arteries, ductus arteriosus)",
+   "discipline": "Anatomy",
+   "system": "Cardiovascular System",
+   "system_key": "cardio",
+   "system_short": "Cardio"
+  },
+  {
+   "id": "P0086",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0773",
+    "C0729"
+   ],
+   "source_qids": [
+    108170
+   ],
+   "stem": "A 28-year-old woman receives a high dose of a drug that kills dividing cells 8 days after conception, before she knows that she is pregnant. The drug is cleared from her body within a day. Which of the following is the most likely outcome for the pregnancy?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Open spine",
+     "why": "The neural tube closes in week 4."
+    },
+    {
+     "letter": "B",
+     "text": "Missing limb segments",
+     "why": "Limbs form in weeks 4 to 8."
+    },
+    {
+     "letter": "C",
+     "text": "Cleft palate",
+     "why": "The palate closes in about weeks 6 to 12."
+    },
+    {
+     "letter": "D",
+     "text": "Low IQ with normal organs",
+     "why": "The brain keeps maturing in the fetal period, so later exposure causes this."
+    },
+    {
+     "letter": "E",
+     "text": "Early loss, or survival without a birth defect",
+     "why": "Correct: in the first 2 weeks the effect is all or none."
+    }
+   ],
+   "answer": "E",
+   "explanation": "In the first 2 weeks after conception the cells are few and not yet specialized. Heavy damage ends the pregnancy; lighter damage is repaired, and development goes on normally. Major malformations follow exposure in weeks 3 to 8, when organs form. The neural tube closes in week 4. After week 8, exposure affects mainly growth and function.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Teratogen timing (weeks 3-8 organogenesis; before week 2 all-or-none)",
+   "discipline": "Anatomy",
+   "system": "Human Development",
+   "system_key": "humdev",
+   "system_short": "Human Dev"
+  },
+  {
+   "id": "P0087",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0780",
+    "C0088"
+   ],
+   "source_qids": [
+    1867
+   ],
+   "stem": "A 51-year-old woman has had itching for a year. She has soft yellow plaques on both upper eyelids. Alkaline phosphatase is 410 U/L, total cholesterol is 340 mg/dL, and antimitochondrial antibodies are present. Which of the following would a biopsy of an eyelid plaque most likely show?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Macrophages filled with lipid",
+     "why": "Correct: foam cells in the dermis are typical of xanthelasma."
+    },
+    {
+     "letter": "B",
+     "text": "Needle-shaped urate crystals with giant cells",
+     "why": "A gouty tophus."
+    },
+    {
+     "letter": "C",
+     "text": "Pools of mucin between collagen fibers",
+     "why": "Pretibial myxedema of Graves disease, found on the shins."
+    },
+    {
+     "letter": "D",
+     "text": "Whorls of keratin in a cyst",
+     "why": "An epidermal inclusion cyst."
+    },
+    {
+     "letter": "E",
+     "text": "Brown iron granules in macrophages",
+     "why": "Hemosiderin, seen after bleeding or with iron overload."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Yellow eyelid plaques are xanthelasma: collections of macrophages filled with cholesterol. They appear with high cholesterol, including the kind caused by chronic cholestasis, when cholesterol cannot leave in bile. Itching, high alkaline phosphatase and antimitochondrial antibodies identify primary biliary cholangitis. Foamy cells on the eyelid should make you think of cholesterol and bile.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Xanthelasma (lipid-laden macrophages; hyperlipidemia or cholestasis)",
+   "discipline": "Pathology",
+   "system": "Musculoskeletal, Skin & Subcutaneous Tissue",
+   "system_key": "msk",
+   "system_short": "MSK & Skin"
+  },
+  {
+   "id": "P0088",
+   "created": "2026-12-25",
+   "concept_ids": [
+    "C0743",
+    "C0797"
+   ],
+   "source_qids": [
+    106226
+   ],
+   "stem": "A 3-day-old boy has a high-pitched cry, trembles, sneezes and yawns often, and has loose stools. He sweats and feeds poorly. His face and limbs look normal. His mother was in a treatment program for substance use during pregnancy. His symptoms are most likely caused by sudden loss of a drug's action on which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Dopamine and norepinephrine reuptake transporters",
+     "why": "Cocaine blocks these; exposed newborns are jittery but do not usually sneeze, sweat and have diarrhea."
+    },
+    {
+     "letter": "B",
+     "text": "GABA-A receptors",
+     "why": "Alcohol or benzodiazepine withdrawal is less common and does not typically cause sneezing and yawning."
+    },
+    {
+     "letter": "C",
+     "text": "Nicotinic acetylcholine receptors",
+     "why": "Nicotine exposure mainly slows fetal growth."
+    },
+    {
+     "letter": "D",
+     "text": "Mu opioid receptors",
+     "why": "Correct: withdrawal from an opioid such as methadone or heroin."
+    },
+    {
+     "letter": "E",
+     "text": "Serotonin 5-HT2A receptors",
+     "why": "Hallucinogens act here and do not cause this syndrome."
+    }
+   ],
+   "answer": "D",
+   "explanation": "A newborn exposed to opioids in the womb goes into withdrawal within the first days of life. The signs cover three systems: nervous (high-pitched cry, tremor), autonomic (sweating, sneezing, yawning) and gut (vomiting, diarrhea). Cocaine can make a newborn jittery, but diarrhea and sneezing point to opioids. Severe cases are treated with morphine or methadone.",
+   "fact_check": "Passed (second-pass review 2026-12-25)",
+   "concept": "Neonatal abstinence syndrome (opioid withdrawal: high-pitched cry, sneezing, diarrhea)",
+   "discipline": "Pathology",
+   "system": "Behavioral Health & Nervous Systems/Special Senses",
+   "system_key": "neuro",
+   "system_short": "Behavioral & Neuro"
   }
  ]
 }
