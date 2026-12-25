@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:18:51",
+ "generated_at": "2026-12-24T19:54:29",
  "questions": [
   {
    "id": "P0001",
@@ -1170,6 +1170,1149 @@
    "system": "Multisystem Processes & Disorders",
    "system_key": "multi",
    "system_short": "Multisystem"
+  },
+  {
+   "id": "P0026",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0105"
+   ],
+   "source_qids": [
+    106040
+   ],
+   "stem": "A 29-year-old woman has donated blood every 8 weeks for the past 3 years. She feels well. She eats little red meat and takes no supplements. Hemoglobin is 13.2 g/dL, mean corpuscular volume is 89 fL, and transferrin saturation is 30% (normal 20-50%). She plans to keep donating at the same rate without taking iron. In which order will these three values most likely become abnormal?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Ferritin, then mean corpuscular volume, then transferrin saturation",
+     "why": "Red cells stay normal in size until iron delivery to the marrow has been low for some time."
+    },
+    {
+     "letter": "B",
+     "text": "Mean corpuscular volume, then ferritin, then transferrin saturation",
+     "why": "Microcytosis is a late sign, because normal red cells circulate for about 120 days."
+    },
+    {
+     "letter": "C",
+     "text": "Ferritin, then transferrin saturation, then mean corpuscular volume",
+     "why": "Correct: stores empty first, transport iron falls next, and cell size changes last."
+    },
+    {
+     "letter": "D",
+     "text": "Mean corpuscular volume, then transferrin saturation, then ferritin",
+     "why": "This reverses the true order."
+    },
+    {
+     "letter": "E",
+     "text": "Transferrin saturation, then ferritin, then mean corpuscular volume",
+     "why": "Stored iron is used to keep serum iron normal, so stores fall before saturation does."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Iron loss is covered first from stores in the liver and macrophages, so ferritin falls while everything else is normal. Once stores are gone, serum iron and transferrin saturation fall. New red cells are then made with too little iron, but microcytosis appears only after they have replaced older normal cells. When a question asks for the earliest change, choose ferritin.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Iron deficiency anemia",
+   "discipline": "Pathology",
+   "system": "Blood & Lymphoreticular/Immune Systems",
+   "system_key": "blood",
+   "system_short": "Blood & Immune"
+  },
+  {
+   "id": "P0027",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0400",
+    "C0071",
+    "C0070"
+   ],
+   "source_qids": [
+    22149
+   ],
+   "stem": "A 12-day-old boy has had three episodes of green vomiting since this morning and now refuses to feed. He was well until today and passed meconium on the first day of life. The abdomen is tense. Ultrasonography shows the superior mesenteric vein wrapped around its companion artery in a whirlpool pattern. At emergency surgery the bowel is twisted on a narrow mesenteric stalk. If surgery had been delayed, which of the following would most likely have become infarcted?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Gallbladder",
+     "why": "It is supplied by the cystic artery, from the hepatic branches of the celiac trunk."
+    },
+    {
+     "letter": "B",
+     "text": "Greater curvature of the stomach",
+     "why": "The gastroepiploic arteries come from the celiac trunk."
+    },
+    {
+     "letter": "C",
+     "text": "Sigmoid colon",
+     "why": "It is hindgut, supplied by the inferior mesenteric artery."
+    },
+    {
+     "letter": "D",
+     "text": "Spleen",
+     "why": "It is supplied by the splenic artery, a branch of the celiac trunk."
+    },
+    {
+     "letter": "E",
+     "text": "Ileum",
+     "why": "Correct: it lies within the territory of the superior mesenteric artery."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Green vomiting in a newborn with twisted mesenteric vessels is midgut volvulus caused by malrotation. The bowel twists around the superior mesenteric artery, which feeds the gut from the distal duodenum to the proximal two-thirds of the transverse colon. Foregut organs depend on the celiac trunk and the hindgut on the inferior mesenteric artery, so both are spared.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Intestinal malrotation with midgut volvulus (twist around the SMA)",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0028",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0257",
+    "C0470",
+    "C0282"
+   ],
+   "source_qids": [
+    328,
+    321
+   ],
+   "stem": "A 26-year-old man has sudden severe abdominal pain after several weeks of fatigue. Surgery shows a perforated ulcer in the ileum about 50 cm from the ileocecal valve. Next to the ulcer is a 4-cm outpouching on the antimesenteric border. The pouch is removed. Which of the following would microscopic examination of the pouch most likely show?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "All layers of the bowel wall, with orderly acid-secreting glands present since birth",
+     "why": "Correct: a true diverticulum with ectopic gastric mucosa."
+    },
+    {
+     "letter": "B",
+     "text": "All layers of the bowel wall, with crowded irregular glands and loss of cell polarity",
+     "why": "This describes dysplasia; ectopic glands look normal and are only in the wrong place."
+    },
+    {
+     "letter": "C",
+     "text": "All layers of the bowel wall, with gastric glands that replaced ileal mucosa after chronic injury",
+     "why": "This describes metaplasia, which is acquired; the gastric tissue here is congenital."
+    },
+    {
+     "letter": "D",
+     "text": "Mucosa and submucosa only, pushed out where vessels pierce the muscle",
+     "why": "This describes a false diverticulum of the colon."
+    },
+    {
+     "letter": "E",
+     "text": "Mucosa and submucosa only, pushed out above the cricopharyngeal muscle",
+     "why": "This describes a Zenker diverticulum."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A pouch on the antimesenteric border of the distal ileum is a Meckel diverticulum, a remnant of the vitelline duct. Because it is part of the original gut tube, it has every layer of the wall. It often contains ectopic gastric mucosa, whose acid ulcerates the neighboring ileum. Ectopia is normal tissue in the wrong place from birth; metaplasia is acquired and dysplasia is disorderly.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "True diverticula (Meckel: all wall layers, ectopic gastric mucosa)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0029",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0412",
+    "C0415",
+    "C0572"
+   ],
+   "source_qids": [
+    21994,
+    436
+   ],
+   "stem": "A 63-year-old woman has lost 9 kg over 3 months and was found to have diabetes 6 weeks ago. Her skin has become yellow and itchy. A smooth, painless mass moves with breathing below the right costal margin. She has smoked one pack of cigarettes daily for 38 years and drinks a glass of wine with dinner. She has never had pancreatitis. CT shows a mass in the head of the pancreas. Which of the following best pairs the expected biopsy finding with her most important risk factor?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cells with enzyme granules arranged in acini; alcohol use",
+     "why": "Acinar cell carcinoma is rare, and modest alcohol use without chronic pancreatitis adds no clear risk."
+    },
+    {
+     "letter": "B",
+     "text": "Cells with enzyme granules arranged in acini; cigarette smoking",
+     "why": "The risk factor is right, but tumors of acinar cells are rare."
+    },
+    {
+     "letter": "C",
+     "text": "Irregular duct-like glands in dense fibrous tissue; alcohol use",
+     "why": "The histology is right, but alcohol matters mainly when it causes chronic pancreatitis."
+    },
+    {
+     "letter": "D",
+     "text": "Irregular duct-like glands in dense fibrous tissue; cigarette smoking",
+     "why": "Correct: ductal adenocarcinoma, with smoking as the leading environmental risk factor."
+    },
+    {
+     "letter": "E",
+     "text": "Nests of uniform cells that stain for chromogranin; cigarette smoking",
+     "why": "This is a neuroendocrine tumor, which is much less common."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Painless jaundice with a palpable gallbladder, weight loss and new diabetes points to cancer of the pancreatic head. More than 85% of pancreatic cancers are ductal adenocarcinomas, even though most of the gland is acinar tissue. Smoking roughly doubles the risk. Alcohol raises risk mainly by causing chronic pancreatitis, which she has never had.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Pancreatic ductal adenocarcinoma",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0030",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0427",
+    "C0304"
+   ],
+   "source_qids": [
+    487
+   ],
+   "stem": "A 66-year-old man has had worsening breathlessness for 5 years. He has smoked 2 packs of cigarettes daily for 40 years. Breath sounds are faint, and the chest is hyperresonant. Total lung capacity is 132% of predicted, residual volume is 190% of predicted, and diffusing capacity is 45% of predicted. His flow-volume loop is drawn with lung volume decreasing from left to right. Compared with a healthy man of the same height, how will his loop appear?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Flat on both the inspiratory and expiratory limbs",
+     "why": "This is a fixed upper airway obstruction, such as tracheal stenosis."
+    },
+    {
+     "letter": "B",
+     "text": "Shifted to the left with a scooped expiratory limb",
+     "why": "Correct: large trapped volumes with slow expiratory flow."
+    },
+    {
+     "letter": "C",
+     "text": "Flat on the inspiratory limb only",
+     "why": "This is a variable obstruction above the thoracic inlet, such as vocal cord paralysis."
+    },
+    {
+     "letter": "D",
+     "text": "Shifted to the right, narrow and steep",
+     "why": "This is restrictive disease such as pulmonary fibrosis, with low lung volumes."
+    },
+    {
+     "letter": "E",
+     "text": "Unchanged in position and shape",
+     "why": "This fits pulmonary vascular disease, which spares airflow."
+    }
+   ],
+   "answer": "B",
+   "explanation": "High total lung capacity and residual volume with a low diffusing capacity indicate emphysema. Loss of alveolar walls lowers elastic recoil, so small airways collapse during expiration and trap air. Because volume runs from high on the left to low on the right, hyperinflation moves the loop to the left, and slow flow scoops out the expiratory limb. Fibrosis does the opposite: small volumes on the right with high flow for the volume.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "COPD and emphysema (scooped flow-volume loop shifted left; high TLC and RV)",
+   "discipline": "Pathology",
+   "system": "Respiratory & Renal/Urinary Systems",
+   "system_key": "renal",
+   "system_short": "Resp & Renal"
+  },
+  {
+   "id": "P0031",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0092",
+    "C0581",
+    "C0462"
+   ],
+   "source_qids": [
+    1547,
+    1738,
+    14939
+   ],
+   "stem": "A 51-year-old woman has had pale, floating, foul-smelling stools for 7 months and has trouble seeing at night. For 2 years she has had dull pain below the breastbone that worsens after meals. She drank a bottle of wine daily for 15 years. Fasting glucose is 188 mg/dL. Hemoglobin, bilirubin, alkaline phosphatase and creatinine are normal. Urinary excretion after an oral D-xylose load is normal. Which of the following is the most likely cause of her stool changes?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Alcohol injury to the absorptive lining of the small bowel",
+     "why": "Mucosal disease lowers D-xylose absorption, and it would not explain the pain or the diabetes."
+    },
+    {
+     "letter": "B",
+     "text": "Failure of the liver to make enough bile acids",
+     "why": "This would cause cholestasis, usually in infancy; her bilirubin and alkaline phosphatase are normal."
+    },
+    {
+     "letter": "C",
+     "text": "Loss of enzyme-producing tissue in the pancreas",
+     "why": "Correct: chronic pancreatitis with exocrine and endocrine failure."
+    },
+    {
+     "letter": "D",
+     "text": "Loss of vitamin D activation in the kidney",
+     "why": "This does not cause fatty stools, and her creatinine is normal."
+    },
+    {
+     "letter": "E",
+     "text": "Loss of villi in the duodenum",
+     "why": "Celiac disease lowers D-xylose absorption and commonly causes iron deficiency."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pain after meals, fatty stools and new diabetes in a person with long-term heavy alcohol use indicate chronic pancreatitis. Acinar tissue is replaced by scar, so lipase is lacking and fat-soluble vitamins such as vitamin A are lost. A normal D-xylose test shows that the bowel lining works, and fecal elastase would be low. Calcifications in the epigastrium are another strong clue.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Chronic pancreatitis (exocrine insufficiency)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0032",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0449",
+    "C0451",
+    "C0450"
+   ],
+   "source_qids": [
+    412
+   ],
+   "stem": "A 38-year-old man has had three attacks of right upper abdominal pain after meals. Four years ago, 90 cm of his terminal ileum was removed because of strictures from Crohn disease. He eats a regular diet and has loose stools that improve with cholestyramine. Hemoglobin, reticulocyte count and bilirubin are normal. Ultrasonography shows stones in a gallbladder that empties normally after a fatty meal. The stones removed at surgery are yellow and consist mostly of cholesterol. Which of the following best explains their formation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bile that stays too long in a poorly contracting gallbladder",
+     "why": "Stasis occurs with parenteral nutrition or spinal cord injury; his gallbladder empties normally."
+    },
+    {
+     "letter": "B",
+     "text": "Bile with too much bilirubin from red cell breakdown",
+     "why": "Hemolysis causes black pigment stones, and his blood count is normal."
+    },
+    {
+     "letter": "C",
+     "text": "Infected bile in which bacterial enzymes release free bilirubin",
+     "why": "This produces brown pigment stones in the bile ducts."
+    },
+    {
+     "letter": "D",
+     "text": "Urine-like concentration of oxalate in bile",
+     "why": "Ileal disease raises oxalate absorption, but this causes kidney stones, not gallstones."
+    },
+    {
+     "letter": "E",
+     "text": "Bile with too few bile acids for the amount of cholesterol",
+     "why": "Correct: bile acids lost in stool cannot keep cholesterol dissolved."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The terminal ileum has the transporters that reclaim bile acids. When it is diseased or removed, bile acids are lost in the stool, which causes watery diarrhea that improves with cholestyramine. The liver cannot fully replace the loss, so bile contains too little bile acid to dissolve its cholesterol. Ileal disease can also lead to pigment stones, but his stones are cholesterol.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Bile acid wasting in terminal ileal disease (cholesterol gallstones, choleretic diarrhea)",
+   "discipline": "Physiology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0033",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0467",
+    "C0469",
+    "C0200"
+   ],
+   "source_qids": [
+    19981
+   ],
+   "stem": "A 72-year-old man has had cramping abdominal pain, vomiting and no bowel movement for 24 hours. He has never had abdominal surgery. BMI is 36 kg/m2. The abdomen is swollen, and there is a firm, tender fullness in the right groin that he had not noticed. CT shows dilated loops of small bowel that end abruptly and collapsed bowel beyond that point. Which of the following is most likely to be seen where the bowel changes caliber?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "A loop of bowel lying outside the peritoneal cavity beside the spermatic cord",
+     "why": "Correct: an incarcerated inguinal hernia."
+    },
+    {
+     "letter": "B",
+     "text": "A stone in the bowel lumen with air in the bile ducts",
+     "why": "This is gallstone ileus; it does not cause a groin lump."
+    },
+    {
+     "letter": "C",
+     "text": "A swirl of mesenteric vessels and fat",
+     "why": "This whirl sign indicates volvulus, which twists inside the abdomen."
+    },
+    {
+     "letter": "D",
+     "text": "One bowel segment inside another in a target pattern",
+     "why": "This is intussusception, which in adults usually has a tumor at its lead point."
+    },
+    {
+     "letter": "E",
+     "text": "Tethered bowel with no visible mass behind an old scar",
+     "why": "Adhesions are the most common cause overall, but he has had no surgery."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Dilated bowel upstream and collapsed bowel downstream indicate mechanical small bowel obstruction. In a person without previous abdominal surgery, look for a hernia, and always examine the groin. CT shows the loop passing outside the peritoneal cavity. A trapped loop can lose its blood supply, so urgent surgery is needed.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Incarcerated groin hernia causing small bowel obstruction",
+   "discipline": "Anatomy",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0034",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0198",
+    "C0474",
+    "C0251"
+   ],
+   "source_qids": [
+    439
+   ],
+   "stem": "A 44-year-old man is hospitalized with severe upper abdominal pain that spreads to his back. Serum triglycerides are 2,300 mg/dL, and lipase is 14 times the upper limit of normal. On the third day he has tingling around the mouth. Serum calcium has fallen from 9.1 to 6.8 mg/dL; albumin, magnesium and creatinine are normal. Which of the following best explains the fall in calcium?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Entry of calcium into bowel wall that has lost its blood supply",
+     "why": "Mesenteric ischemia causes dusky, bleeding bowel; it does not explain the lipase or remove this much calcium."
+    },
+    {
+     "letter": "B",
+     "text": "Failure of the kidney to activate vitamin D",
+     "why": "Creatinine is normal, and this develops slowly."
+    },
+    {
+     "letter": "C",
+     "text": "Loss of calcium bound to albumin",
+     "why": "Albumin is normal."
+    },
+    {
+     "letter": "D",
+     "text": "Binding of calcium by fatty acids released from digested fat",
+     "why": "Correct: saponification in areas of fat necrosis."
+    },
+    {
+     "letter": "E",
+     "text": "Suppressed release of parathyroid hormone by low magnesium",
+     "why": "Magnesium is normal."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Acute pancreatitis releases active lipase into the surrounding fat. The enzyme splits triglycerides, and the free fatty acids bind calcium to form insoluble soaps. These leave chalky white deposits in the mesentery and omentum and can lower serum calcium. Low calcium in pancreatitis is a sign of severe disease.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Acute pancreatitis (premature intra-acinar trypsin activation)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0035",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0175",
+    "C0486"
+   ],
+   "source_qids": [
+    1938
+   ],
+   "stem": "A 47-year-old man has passed about 4 liters of watery stool daily for 3 months. The volume did not change during a 48-hour fast. He has muscle weakness and sometimes feels flushed. Serum potassium is 2.4 mEq/L, and gastric fluid has a pH of 6.9. CT shows a 3-cm mass in the tail of the pancreas. The hormone made by this tumor causes diarrhea through which of the following mechanisms?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Contraction of the gallbladder and release of pancreatic enzymes",
+     "why": "This is cholecystokinin, which does not cause secretory diarrhea or stop acid secretion."
+    },
+    {
+     "letter": "B",
+     "text": "Increase in cyclic AMP in intestinal epithelial cells",
+     "why": "Correct: vasoactive intestinal peptide opens chloride channels, and water follows."
+    },
+    {
+     "letter": "C",
+     "text": "Inactivation of pancreatic lipase by excess gastric acid",
+     "why": "This occurs in gastrinoma; his gastric pH is high."
+    },
+    {
+     "letter": "D",
+     "text": "Retention of unabsorbed sugar in the bowel lumen",
+     "why": "Osmotic diarrhea stops with fasting."
+    },
+    {
+     "letter": "E",
+     "text": "Speeding of bowel transit by serotonin",
+     "why": "Carcinoid syndrome causes flushing and diarrhea, but not absent gastric acid, and usually arises from the ileum with liver metastases."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Large-volume watery diarrhea that continues during fasting is secretory. Together with low potassium and absent gastric acid it indicates a VIPoma. The peptide acts through Gs and cyclic AMP, which makes the epithelium secrete chloride, sodium and water, and it also inhibits gastric acid. Octreotide reduces hormone release.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "VIPoma (watery diarrhea, hypokalemia, achlorhydria)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0036",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0461",
+    "C0490",
+    "C0488"
+   ],
+   "source_qids": [
+    7214
+   ],
+   "stem": "A spleen weighing 820 g (normal about 150 g) is examined after autopsy. The sinuses are widened and filled with blood, and the cords between them are thick and fibrous. The lymphoid follicles are of normal size and widely separated. No blood cell precursors are seen. The person most likely had which of the following conditions?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Infectious mononucleosis",
+     "why": "This expands lymphoid tissue with reactive T cells."
+    },
+    {
+     "letter": "B",
+     "text": "Primary myelofibrosis",
+     "why": "Precursors of red cells, white cells and platelets would fill the spleen."
+    },
+    {
+     "letter": "C",
+     "text": "Alcoholic cirrhosis",
+     "why": "Correct: back-pressure in the splenic vein expands the red pulp."
+    },
+    {
+     "letter": "D",
+     "text": "Rheumatoid arthritis with neutropenia",
+     "why": "Felty syndrome enlarges the lymphoid follicles of the white pulp."
+    },
+    {
+     "letter": "E",
+     "text": "Sickle cell anemia",
+     "why": "By adulthood the spleen is usually small and scarred from repeated infarction."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The red pulp consists of blood-filled sinuses and cords, and the white pulp is lymphoid tissue. Cirrhosis raises portal pressure, and because the splenic vein drains into the portal vein, blood backs up into the red pulp. Immune stimulation enlarges the white pulp instead. The enlarged spleen also traps platelets, which explains low platelet counts in cirrhosis.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Portal hypertension with congestive splenomegaly (red pulp expansion)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0037",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0291",
+    "C0492"
+   ],
+   "source_qids": [
+    880
+   ],
+   "stem": "A 66-year-old man with a 50 pack-year smoking history has new weakness of the left arm. MRI shows two enhancing lesions at the junction of gray and white matter. Biopsy shows sheets of small cells with scant cytoplasm. The cells are positive for cytokeratin, synaptophysin and chromogranin A and negative for glial fibrillary acidic protein. Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Glioblastoma",
+     "why": "This arises from astrocytes and would be positive for glial fibrillary acidic protein."
+    },
+    {
+     "letter": "B",
+     "text": "Meningioma",
+     "why": "This is attached to the dura and lacks synaptophysin."
+    },
+    {
+     "letter": "C",
+     "text": "Metastatic melanoma",
+     "why": "This stains for S100 and HMB-45, not cytokeratin."
+    },
+    {
+     "letter": "D",
+     "text": "Oligodendroglioma",
+     "why": "This is a glial tumor, typically with cells that look like fried eggs."
+    },
+    {
+     "letter": "E",
+     "text": "Metastatic small cell lung carcinoma",
+     "why": "Correct: an epithelial tumor with neuroendocrine markers."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Stains reveal where a tumor began. Glial fibrillary acidic protein marks astrocytes and other glia, so a negative result argues against a glioma. Synaptophysin and chromogranin mark neurons and neuroendocrine cells, and cytokeratin marks epithelium. Together these results indicate a neuroendocrine carcinoma, and in a heavy smoker the source is small cell lung cancer.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Neuroendocrine markers (chromogranin A, synaptophysin)",
+   "discipline": "Pathology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0038",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0497",
+    "C0499"
+   ],
+   "source_qids": [
+    1660
+   ],
+   "stem": "A 33-year-old man has a hard nodule in the right lobe of the thyroid. He also has spells of pounding headache, sweating and palpitations, during which his blood pressure reaches 210/115 mm Hg. His mother had surgery for a thyroid tumor and an adrenal tumor. Serum calcitonin is markedly raised. A mutation is found in the gene responsible for this family's disorder. Which of the following best describes the effect of the mutation?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Constant activation of a receptor tyrosine kinase",
+     "why": "Correct: this is RET, mutated in multiple endocrine neoplasia type 2."
+    },
+    {
+     "letter": "B",
+     "text": "Constant activation of a cytoplasmic serine-threonine kinase",
+     "why": "BRAF mutations occur in papillary thyroid cancer, which does not raise calcitonin."
+    },
+    {
+     "letter": "C",
+     "text": "Loss of a nuclear tumor suppressor that limits endocrine growth",
+     "why": "This is menin; its loss causes pituitary, parathyroid and pancreatic tumors."
+    },
+    {
+     "letter": "D",
+     "text": "Loss of a protein that halts the cell cycle after DNA damage",
+     "why": "This is p53; its loss is typical of anaplastic thyroid cancer."
+    },
+    {
+     "letter": "E",
+     "text": "Overproduction of a mitochondrial protein that blocks apoptosis",
+     "why": "This is BCL2, typical of follicular lymphoma."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Raised calcitonin with a thyroid nodule indicates medullary thyroid carcinoma, and the spells suggest pheochromocytoma. This pair defines multiple endocrine neoplasia type 2, caused by an activating mutation of RET. MEN1 is a different gene: it is a tumor suppressor, and its loss affects the pituitary, parathyroids and pancreas. The pheochromocytoma must be treated before thyroid surgery.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Medullary thyroid carcinoma (RET; calcitonin, amyloid)",
+   "discipline": "Pathology",
+   "system": "Reproductive & Endocrine Systems",
+   "system_key": "repro",
+   "system_short": "Repro & Endo"
+  },
+  {
+   "id": "P0039",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0508",
+    "C0509",
+    "C0451"
+   ],
+   "source_qids": [
+    164
+   ],
+   "stem": "A 53-year-old man takes medicine for a serum triglyceride level of 1,150 mg/dL. Eight months later triglycerides are 310 mg/dL, but he has begun to have right upper abdominal pain after fatty meals. Ultrasonography shows several gallstones that were not present a year ago. His medicine most likely promoted stone formation by inhibiting which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Cholesterol uptake by enterocytes",
+     "why": "This is ezetimibe; it lowers cholesterol in bile and does little for triglycerides."
+    },
+    {
+     "letter": "B",
+     "text": "HMG-CoA reductase",
+     "why": "Statins lower cholesterol production and reduce the risk of stones."
+    },
+    {
+     "letter": "C",
+     "text": "Lipolysis in adipose tissue",
+     "why": "This is niacin, whose main problems are flushing, high glucose and high uric acid."
+    },
+    {
+     "letter": "D",
+     "text": "Cholesterol 7-alpha-hydroxylase",
+     "why": "Correct: fibrates reduce conversion of cholesterol to bile acids."
+    },
+    {
+     "letter": "E",
+     "text": "Reabsorption of bile acids in the ileum",
+     "why": "Bile acid sequestrants act here and tend to raise triglycerides."
+    }
+   ],
+   "answer": "D",
+   "explanation": "A large fall in triglycerides suggests a fibrate such as gemfibrozil or fenofibrate. Fibrates activate PPAR-alpha, which increases lipoprotein lipase activity. They also reduce cholesterol 7-alpha-hydroxylase, the rate-limiting enzyme of bile acid synthesis. Bile then has more cholesterol and less bile acid, so stones form.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Fibrates (lower triglycerides; block bile acid synthesis; gallstones)",
+   "discipline": "Pharmacology",
+   "system": "Cardiovascular System",
+   "system_key": "cardio",
+   "system_short": "Cardio"
+  },
+  {
+   "id": "P0040",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0519",
+    "C0520"
+   ],
+   "source_qids": [
+    491
+   ],
+   "stem": "A 42-year-old woman who has never smoked is evaluated for swelling of the abdomen and breathlessness on exertion. Her brother received a liver transplant at age 39. Spirometry shows a reduced FEV1/FVC ratio. Liver biopsy shows cirrhosis and pink globules in periportal hepatocytes that stain with periodic acid-Schiff and resist diastase. CT of the chest is most likely to show which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Air pockets just under the pleura at both apices",
+     "why": "Apical blebs cause pneumothorax, typically in tall, thin young men."
+    },
+    {
+     "letter": "B",
+     "text": "Uniform destruction of whole acini in the lower lobes",
+     "why": "Correct: panacinar emphysema from alpha-1 antitrypsin deficiency."
+    },
+    {
+     "letter": "C",
+     "text": "Destruction centered on respiratory bronchioles in the upper lobes",
+     "why": "This is centriacinar emphysema, caused by smoking."
+    },
+    {
+     "letter": "D",
+     "text": "Honeycomb change at the lung bases",
+     "why": "Pulmonary fibrosis gives a normal or high FEV1/FVC ratio."
+    },
+    {
+     "letter": "E",
+     "text": "Thick-walled cavities in the upper lobes",
+     "why": "This suggests reactivated tuberculosis."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Misfolded alpha-1 antitrypsin stays in hepatocytes as globules and injures the liver. The lungs then lack the main inhibitor of neutrophil elastase, so the entire acinus is destroyed. Damage is greatest in the lower lobes, which receive the most blood and therefore the most neutrophils. Smoking causes a different pattern: centriacinar emphysema of the upper lobes.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Alpha-1 antitrypsin deficiency (panacinar emphysema, lower lobes; liver disease)",
+   "discipline": "Pathology",
+   "system": "Respiratory & Renal/Urinary Systems",
+   "system_key": "renal",
+   "system_short": "Resp & Renal"
+  },
+  {
+   "id": "P0041",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0530",
+    "C0521",
+    "C0531"
+   ],
+   "source_qids": [
+    804
+   ],
+   "stem": "A 24-year-old man is evaluated for infertility. Semen contains no sperm, and the vas deferens cannot be felt on either side. He has had sinus infections since childhood. Sweat chloride is 84 mEq/L (normal under 30). Compared with a healthy person, how does sodium absorption from the lumen change in his sweat ducts and in his airway epithelium?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Lower in sweat ducts; lower in airways",
+     "why": "In airways CFTR normally restrains the sodium channel, so losing CFTR raises absorption."
+    },
+    {
+     "letter": "B",
+     "text": "Higher in sweat ducts; higher in airways",
+     "why": "Sweat ducts need CFTR to absorb salt, which is why his sweat is salty."
+    },
+    {
+     "letter": "C",
+     "text": "Lower in sweat ducts; higher in airways",
+     "why": "Correct: loss of CFTR has opposite effects on sodium in the two tissues."
+    },
+    {
+     "letter": "D",
+     "text": "Higher in sweat ducts; lower in airways",
+     "why": "This is the reverse of what happens."
+    },
+    {
+     "letter": "E",
+     "text": "Unchanged in both; cells lose potassium instead",
+     "why": "CFTR does not carry potassium, and potassium balance is not altered."
+    }
+   ],
+   "answer": "C",
+   "explanation": "In sweat ducts CFTR takes up chloride and supports sodium uptake, so without it both ions stay in the sweat. In airways CFTR secretes chloride and holds back the epithelial sodium channel. Without it, sodium and water are drawn into the cells and the mucus dries out. The chloride left behind makes the nasal surface more negative, which is the basis of the nasal potential difference test.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Airway ion transport in cystic fibrosis (more sodium absorption, negative nasal potential)",
+   "discipline": "Physiology",
+   "system": "Respiratory & Renal/Urinary Systems",
+   "system_key": "renal",
+   "system_short": "Resp & Renal"
+  },
+  {
+   "id": "P0042",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0178",
+    "C0560"
+   ],
+   "source_qids": [
+    981
+   ],
+   "stem": "A 69-year-old woman who lives in a nursing home and rarely goes outdoors has had aching hips and difficulty rising from a chair for 4 months. She had a gastric bypass 10 years ago. She walks with a waddling gait. Alkaline phosphatase is raised, and creatinine is 0.8 mg/dL. X-ray of the pelvis shows a thin band of low density across the pubic ramus. Which of the following sets of serum values is most likely?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Calcium high, phosphorus low, parathyroid hormone high",
+     "why": "This is primary hyperparathyroidism."
+    },
+    {
+     "letter": "B",
+     "text": "Calcium low, phosphorus high, parathyroid hormone high",
+     "why": "This is chronic kidney disease, in which phosphate cannot be excreted; her creatinine is normal."
+    },
+    {
+     "letter": "C",
+     "text": "Calcium low, phosphorus high, parathyroid hormone low",
+     "why": "This is hypoparathyroidism."
+    },
+    {
+     "letter": "D",
+     "text": "Calcium normal, phosphorus normal, parathyroid hormone normal",
+     "why": "This is typical of osteoporosis, which is painless until a fracture occurs."
+    },
+    {
+     "letter": "E",
+     "text": "Calcium low, phosphorus low, parathyroid hormone high",
+     "why": "Correct: vitamin D deficiency with working kidneys."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Little sunlight and poor fat absorption have caused vitamin D deficiency and osteomalacia. The gut absorbs less calcium and less phosphorus. Low calcium stimulates parathyroid hormone, and normal kidneys respond by excreting still more phosphate. High parathyroid hormone with a HIGH phosphorus means the kidneys are failing.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Vitamin D activation and deficiency (rickets, osteomalacia)",
+   "discipline": "Biochemistry/Genetics",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0043",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0332",
+    "C0331"
+   ],
+   "source_qids": [
+    7670
+   ],
+   "stem": "A 39-year-old man has had low sexual desire for a year. Recently he has been clipping door frames with both shoulders and was startled by cars overtaking him on either side. Visual acuity is 20/20 in both eyes, and facial movement, hearing and gait are normal. MRI shows a 2.4-cm mass that rises out of the sella turcica. The mass is most likely compressing which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Fibers from the nasal half of each retina",
+     "why": "Correct: these cross in the optic chiasm and carry the temporal visual fields."
+    },
+    {
+     "letter": "B",
+     "text": "Fibers from the temporal half of each retina",
+     "why": "These stay on the same side, lateral to the chiasm, and carry the nasal fields."
+    },
+    {
+     "letter": "C",
+     "text": "Motor fibers to the face at the cerebellopontine angle",
+     "why": "A mass there, such as a schwannoma, affects hearing and facial movement; it is far from the sella."
+    },
+    {
+     "letter": "D",
+     "text": "The dorsal midbrain near the pineal gland",
+     "why": "This causes paralysis of upward gaze."
+    },
+    {
+     "letter": "E",
+     "text": "The optic radiation in one temporal lobe",
+     "why": "This causes loss of the upper quarter of the field on the opposite side in both eyes."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Bumping into objects on both sides suggests loss of both temporal fields. The optic chiasm lies just above the pituitary, and crossing fibers from the nasal halves of the retinas are damaged first by a mass pushing upward. Low sexual desire suggests a prolactinoma, or compression of the stalk that removes the dopamine brake on prolactin. The facial nerve runs through the cerebellopontine angle, well away from the sella.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Optic chiasm compression (bitemporal hemianopsia)",
+   "discipline": "Anatomy",
+   "system": "Behavioral Health & Nervous Systems/Special Senses",
+   "system_key": "neuro",
+   "system_short": "Behavioral & Neuro"
+  },
+  {
+   "id": "P0044",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0468",
+    "C0583"
+   ],
+   "source_qids": [
+    1525
+   ],
+   "stem": "An 81-year-old woman has had colicky abdominal pain that comes and goes for 3 days and is now vomiting brown fluid. Six months ago she had several weeks of right upper abdominal pain that settled without treatment. CT shows air in the bile ducts, dilated loops of jejunum and ileum, and an empty colon. Which of the following correctly pairs the place where the stone most likely entered the bowel with the place where it is lodged?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Duodenum; duodenum",
+     "why": "A stone stuck in the duodenum blocks the stomach outlet, so the small bowel beyond it would not be dilated."
+    },
+    {
+     "letter": "B",
+     "text": "Hepatic flexure of the colon; sigmoid colon",
+     "why": "This is uncommon and would leave gas in the colon."
+    },
+    {
+     "letter": "C",
+     "text": "Major papilla; jejunum",
+     "why": "Stones small enough to pass the papilla do not block the bowel."
+    },
+    {
+     "letter": "D",
+     "text": "Duodenum; terminal ileum",
+     "why": "Correct: it enters through a cholecystoduodenal fistula and stops where the bowel is narrowest."
+    },
+    {
+     "letter": "E",
+     "text": "Stomach; pylorus",
+     "why": "This would dilate the stomach only."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Air in the bile ducts together with small bowel obstruction indicates gallstone ileus. Long-standing inflammation joins the gallbladder to the duodenum, and a large stone erodes through. The duodenum and jejunum are usually wide enough to let it pass, so it lodges in the ileum near the ileocecal valve. Keep the two sites apart: it enters at the duodenum and lodges in the ileum.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Gallstone ileus (pneumobilia, stone at the ileocecal valve)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0045",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0588",
+    "C0589"
+   ],
+   "source_qids": [
+    19080
+   ],
+   "stem": "A 67-year-old man starts daily external radiation for prostate cancer. During the second week he develops cramps and watery diarrhea. He has no urinary symptoms, although the bladder and rectum receive similar doses. His physician explains that bladder problems, if they occur, tend to appear later. Which of the following best explains why the bowel was affected first?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Bladder epithelium is made of permanent cells that never divide",
+     "why": "Urothelium can divide; it simply renews slowly."
+    },
+    {
+     "letter": "B",
+     "text": "Bowel epithelium is replaced from rapidly dividing crypt cells every few days",
+     "why": "Correct: rapidly dividing cells are the first to be lost."
+    },
+    {
+     "letter": "C",
+     "text": "Bowel epithelium lacks enzymes that repair broken DNA",
+     "why": "All nucleated cells have repair enzymes, but fast-dividing cells have less time to use them."
+    },
+    {
+     "letter": "D",
+     "text": "Bowel smooth muscle is more sensitive to radiation than epithelium",
+     "why": "Muscle divides very little and is relatively resistant."
+    },
+    {
+     "letter": "E",
+     "text": "Urine absorbs radiation and protects the bladder",
+     "why": "Urine does not provide useful shielding."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Radiation breaks DNA directly and through free radicals. Cells that divide often reach mitosis before the damage is repaired, so they die first. Intestinal crypt cells renew the lining every 3-5 days, and bone marrow, hair follicles and spermatogonia are also sensitive. Urothelium renews over weeks to months, so its injury appears later.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Ionizing radiation injury (rapidly dividing cells fail first)",
+   "discipline": "Pathology",
+   "system": "Multisystem Processes & Disorders",
+   "system_key": "multi",
+   "system_short": "Multisystem"
+  },
+  {
+   "id": "P0046",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0182",
+    "C0193"
+   ],
+   "source_qids": [
+    14894
+   ],
+   "stem": "In a study, 40 healthy volunteers without heartburn take esomeprazole daily for 10 weeks and then stop. Two weeks later, stimulated acid output is 50% higher than before the study, and many participants report heartburn for the first time. Compared with biopsies taken before the study, gastric biopsies at this time would most likely show which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Fewer G cells in the antrum",
+     "why": "High gastric pH stimulates G cells."
+    },
+    {
+     "letter": "B",
+     "text": "Loss of glands with intestinal metaplasia",
+     "why": "Atrophy would lower acid output."
+    },
+    {
+     "letter": "C",
+     "text": "Greater mass of parietal and enterochromaffin-like cells",
+     "why": "Correct: high gastrin levels have made both cell types grow."
+    },
+    {
+     "letter": "D",
+     "text": "More D cells with more somatostatin receptors",
+     "why": "Somatostatin inhibits gastrin, histamine and acid, so output would fall."
+    },
+    {
+     "letter": "E",
+     "text": "More surface mucus from extra prostaglandin",
+     "why": "Prostaglandins protect the mucosa and lower acid secretion."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Blocking the proton pump raises gastric pH, which removes the brake on gastrin release. Gastrin stimulates growth of enterochromaffin-like and parietal cells, but the pump inhibitor hides the effect. When the drug is stopped, the enlarged cell mass makes extra acid for several weeks. Any option that would lower acid, such as more somatostatin, cannot explain rebound.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Rebound acid hypersecretion after PPI withdrawal",
+   "discipline": "Pharmacology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0047",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0592",
+    "C0260",
+    "C0406"
+   ],
+   "source_qids": [
+    11676
+   ],
+   "stem": "A 58-year-old woman with delayed gastric emptying has had her dose of metoclopramide doubled. Over the next 3 days she becomes confused and stiff. Temperature is 40.1 C, pulse is 128/min, and blood pressure swings between 170/100 and 100/60 mm Hg. All limbs show constant resistance to movement. Reflexes are not increased, there is no clonus, and the skin is wet with sweat. Creatine kinase is 24,000 U/L. In addition to stopping the drug and cooling her, treatment with a drug that has which of the following actions is most appropriate?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Blocks benzodiazepine receptors",
+     "why": "Flumazenil reverses benzodiazepine sedation."
+    },
+    {
+     "letter": "B",
+     "text": "Blocks serotonin 5-HT2 receptors",
+     "why": "Cyproheptadine treats serotonin syndrome, which causes clonus and brisk reflexes."
+    },
+    {
+     "letter": "C",
+     "text": "Inhibits acetylcholinesterase",
+     "why": "Physostigmine treats anticholinergic poisoning, in which the skin is dry; more acetylcholine could worsen muscle contraction."
+    },
+    {
+     "letter": "D",
+     "text": "Stimulates muscarinic receptors",
+     "why": "This would add sweating and secretions without relaxing muscle."
+    },
+    {
+     "letter": "E",
+     "text": "Blocks calcium release from the sarcoplasmic reticulum",
+     "why": "Correct: dantrolene acts inside the muscle fiber."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Metoclopramide blocks D2 receptors, so it can cause neuroleptic malignant syndrome just as antipsychotics can. The features are lead-pipe rigidity, high fever, unstable vital signs and a very high creatine kinase, developing over days. Dantrolene blocks the ryanodine receptor and stops contraction within the muscle; bromocriptine restores dopamine signaling. Clonus would point to serotonin syndrome, and dry skin to anticholinergic poisoning.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Neuroleptic malignant syndrome (rigidity, fever, high CK; dantrolene, bromocriptine)",
+   "discipline": "Pharmacology",
+   "system": "Behavioral Health & Nervous Systems/Special Senses",
+   "system_key": "neuro",
+   "system_short": "Behavioral & Neuro"
+  },
+  {
+   "id": "P0048",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0596",
+    "C0271"
+   ],
+   "source_qids": [
+    424
+   ],
+   "stem": "A 57-year-old woman has a 1.5-cm yellow nodule in the wall of the ileum, found during surgery for another reason. Microscopy shows islands of uniform round cells separated by thin bands of pink connective tissue. The nuclei are round with finely speckled chromatin, and mitoses are rare. Electron microscopy of the tumor cells would most likely show which of the following?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Membrane-bound granules with dense cores",
+     "why": "Correct: neurosecretory granules of a carcinoid tumor."
+    },
+    {
+     "letter": "B",
+     "text": "Rod-shaped bodies that store von Willebrand factor",
+     "why": "Weibel-Palade bodies mark endothelial cells."
+    },
+    {
+     "letter": "C",
+     "text": "Bundles of thin filaments with focal densities",
+     "why": "These mark smooth muscle, whose tumors form long bundles of spindle cells."
+    },
+    {
+     "letter": "D",
+     "text": "Rough endoplasmic reticulum with collagen outside the cell",
+     "why": "This suggests fibroblasts, as in a desmoid tumor of spindle cells."
+    },
+    {
+     "letter": "E",
+     "text": "Tennis racket-shaped cytoplasmic structures",
+     "why": "Birbeck granules mark Langerhans cells."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Islands of uniform round cells with salt-and-pepper chromatin are typical of a well-differentiated neuroendocrine (carcinoid) tumor. The ileum and appendix are common sites. The cells contain dense-core granules and stain for synaptophysin and chromogranin. Cell shape is the quickest clue: round cells in islands are neuroendocrine, and long cells in bundles are smooth muscle or fibroblasts.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Carcinoid tumor (well-differentiated neuroendocrine tumor; appendix, ileum)",
+   "discipline": "Pathology",
+   "system": "Gastrointestinal System",
+   "system_key": "gi",
+   "system_short": "GI"
+  },
+  {
+   "id": "P0049",
+   "created": "2026-12-24",
+   "concept_ids": [
+    "C0083",
+    "C0610",
+    "C0609"
+   ],
+   "source_qids": [
+    1851
+   ],
+   "stem": "A 4-year-old girl visited a petting zoo 9 days ago and then had 5 days of diarrhea that became bloody. The diarrhea has stopped, but she is now pale and has passed little urine since yesterday. Blood pressure is normal, and there is no swelling. Hemoglobin is 7.1 g/dL, platelets are 38,000/mm3, and creatinine is 2.3 mg/dL. The blood smear shows fragmented red cells. Which of the following sets of additional findings is most likely?",
+   "choices": [
+    {
+     "letter": "A",
+     "text": "Haptoglobin low; prothrombin time prolonged; direct Coombs test negative",
+     "why": "A prolonged prothrombin time suggests disseminated intravascular coagulation."
+    },
+    {
+     "letter": "B",
+     "text": "Haptoglobin low; prothrombin time normal; direct Coombs test positive",
+     "why": "This is autoimmune hemolysis, which shows spherocytes rather than fragments."
+    },
+    {
+     "letter": "C",
+     "text": "Haptoglobin normal; antistreptococcal antibodies raised; complement C3 low",
+     "why": "This is poststreptococcal glomerulonephritis, which causes swelling and hypertension with normal platelets."
+    },
+    {
+     "letter": "D",
+     "text": "Haptoglobin low; prothrombin time normal; direct Coombs test negative",
+     "why": "Correct: mechanical hemolysis without use of clotting factors."
+    },
+    {
+     "letter": "E",
+     "text": "Haptoglobin raised; prothrombin time normal; direct Coombs test negative",
+     "why": "Haptoglobin falls in hemolysis because it binds free hemoglobin and is cleared."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Bloody diarrhea followed by anemia, low platelets and kidney injury is hemolytic uremic syndrome, usually from Shiga toxin-producing Escherichia coli. The toxin damages endothelium, and small platelet clots shear passing red cells. Hemolysis raises lactate dehydrogenase and indirect bilirubin and lowers haptoglobin. Clotting factors are not used up, so the prothrombin time is normal.",
+   "fact_check": "Passed (second-pass review 2026-12-24)",
+   "concept": "Hemolytic uremic syndrome",
+   "discipline": "Pathology",
+   "system": "Blood & Lymphoreticular/Immune Systems",
+   "system_key": "blood",
+   "system_short": "Blood & Immune"
   }
  ]
 }

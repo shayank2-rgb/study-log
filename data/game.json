@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:18:51",
+ "generated_at": "2026-12-24T19:54:29",
  "systems": {
   "neuro": {
    "n": "Behavioral & Neuro",
@@ -2885,7 +2885,8 @@
    "concept_id": "C0130",
    "decks": [
     "msk",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0077"
@@ -2907,7 +2908,8 @@
    "concept_id": "C0131",
    "decks": [
     "msk",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0077"
@@ -2928,7 +2930,8 @@
    "system": "msk",
    "concept_id": "C0132",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0078"
@@ -2949,7 +2952,8 @@
    "system": "msk",
    "concept_id": "C0134",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "pair",
    "ref": "D0079"
@@ -2970,7 +2974,8 @@
    "system": "neuro",
    "concept_id": "C0136",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0080"
@@ -3773,7 +3778,8 @@
    "concept_id": "C0130",
    "decks": [
     "msk",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "1112-15"
@@ -3795,7 +3801,8 @@
    "concept_id": "C0130",
    "decks": [
     "msk",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "7649-15"
@@ -3860,7 +3867,8 @@
    "system": "msk",
    "concept_id": "C0130",
    "decks": [
-    "msk"
+    "msk",
+    "due"
    ],
    "src": "core",
    "ref": "C0130"
@@ -4976,7 +4984,8 @@
    "concept_id": "C0224",
    "decks": [
     "repro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0145"
@@ -4997,7 +5006,8 @@
    "system": "repro",
    "concept_id": "C0225",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0146"
@@ -5018,7 +5028,8 @@
    "system": "repro",
    "concept_id": "C0225",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0147"
@@ -5296,7 +5307,8 @@
    "concept_id": "C0223",
    "decks": [
     "repro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "15201-16"
@@ -5381,7 +5393,8 @@
    "system": "repro",
    "concept_id": "C0223",
    "decks": [
-    "repro"
+    "repro",
+    "due"
    ],
    "src": "core",
    "ref": "C0223"
@@ -5466,7 +5479,8 @@
    "concept_id": "C0239",
    "decks": [
     "neuro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0158"
@@ -5488,7 +5502,8 @@
    "concept_id": "C0240",
    "decks": [
     "neuro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0158"
@@ -5509,7 +5524,8 @@
    "system": "neuro",
    "concept_id": "C0241",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0159"
@@ -5530,7 +5546,8 @@
    "system": "neuro",
    "concept_id": "C0242",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "pair",
    "ref": "D0160"
@@ -5888,7 +5905,8 @@
    "system": "gi",
    "concept_id": "C0256",
    "decks": [
-    "gi"
+    "gi",
+    "traps"
    ],
    "src": "pair",
    "ref": "D0173"
@@ -5909,7 +5927,8 @@
    "system": "gi",
    "concept_id": "C0257",
    "decks": [
-    "gi"
+    "gi",
+    "traps"
    ],
    "src": "pair",
    "ref": "D0173"
@@ -7027,7 +7046,8 @@
    "concept_id": "C0239",
    "decks": [
     "neuro",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "20056-17"
@@ -7136,7 +7156,8 @@
    "system": "neuro",
    "concept_id": "C0239",
    "decks": [
-    "neuro"
+    "neuro",
+    "due"
    ],
    "src": "core",
    "ref": "C0239"
@@ -7220,7 +7241,8 @@
    "system": "gi",
    "concept_id": "C0096",
    "decks": [
-    "gi"
+    "gi",
+    "due"
    ],
    "src": "core",
    "ref": "C0096"
@@ -7557,7 +7579,8 @@
    "concept_id": "C0303",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0225"
@@ -7579,7 +7602,8 @@
    "concept_id": "C0302",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pair",
    "ref": "D0225"
@@ -7600,7 +7624,8 @@
    "system": "renal",
    "concept_id": "C0304",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "pair",
    "ref": "D0226"
@@ -7621,7 +7646,8 @@
    "system": "cardio",
    "concept_id": "C0306",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "pair",
    "ref": "D0227"
@@ -7642,7 +7668,8 @@
    "system": "cardio",
    "concept_id": "C0305",
    "decks": [
-    "cardio"
+    "cardio",
+    "due"
    ],
    "src": "pair",
    "ref": "D0228"
@@ -9499,7 +9526,8 @@
    "concept_id": "C0302",
    "decks": [
     "renal",
-    "traps"
+    "traps",
+    "due"
    ],
    "src": "pick",
    "ref": "825-18"
@@ -9630,7 +9658,8 @@
    "system": "renal",
    "concept_id": "C0302",
    "decks": [
-    "renal"
+    "renal",
+    "due"
    ],
    "src": "core",
    "ref": "C0302"
@@ -9740,6 +9769,5518 @@
    ],
    "src": "core",
    "ref": "C0119"
+  },
+  {
+   "id": "G0455",
+   "q": [
+    "Artery that feeds the gut from distal duodenum to proximal transverse colon",
+    "Superior mesenteric artery",
+    [
+     "Celiac trunk",
+     "Inferior mesenteric artery",
+     "Internal iliac artery"
+    ],
+    "This is the midgut.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0071",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0287"
+  },
+  {
+   "id": "G0456",
+   "q": [
+    "Newborn with sudden GREEN vomiting and jejunum on the right side",
+    "Malrotation with volvulus",
+    [
+     "Pyloric stenosis",
+     "Physiologic reflux",
+     "Intussusception"
+    ],
+    "Green means the block is beyond the ampulla.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0400",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0288"
+  },
+  {
+   "id": "G0457",
+   "q": [
+    "NONBILIOUS projectile vomiting at 4 weeks of age",
+    "Pyloric stenosis",
+    [
+     "Malrotation",
+     "Duodenal atresia",
+     "Jejunal atresia"
+    ],
+    "The block is before the ampulla, so no bile.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0311",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0288"
+  },
+  {
+   "id": "G0458",
+   "q": [
+    "Onion-skin fibrosis around bile ducts in a man with ulcerative colitis",
+    "Primary sclerosing cholangitis",
+    [
+     "Primary biliary cholangitis",
+     "Autoimmune hepatitis",
+     "Biliary atresia"
+    ],
+    "Imaging shows beaded ducts.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0402",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0289"
+  },
+  {
+   "id": "G0459",
+   "q": [
+    "Middle-aged woman with itching and antimitochondrial antibodies",
+    "Primary biliary cholangitis",
+    [
+     "Primary sclerosing cholangitis",
+     "Autoimmune hepatitis",
+     "Hepatitis C"
+    ],
+    "T cells destroy small intrahepatic ducts.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0088",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0289"
+  },
+  {
+   "id": "G0460",
+   "q": [
+    "Interface hepatitis with plasma cells and anti-smooth muscle antibody",
+    "Autoimmune hepatitis",
+    [
+     "Primary biliary cholangitis",
+     "Hepatitis A",
+     "Wilson disease"
+    ],
+    "Aminotransferases rise more than alkaline phosphatase.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0090",
+   "decks": [
+    "gi",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0056"
+  },
+  {
+   "id": "G0461",
+   "q": [
+    "Fever with CLONUS after an SSRI is combined with linezolid",
+    "Serotonin syndrome",
+    [
+     "Malignant hyperthermia",
+     "Neuroleptic malignant syndrome",
+     "Anticholinergic toxicity"
+    ],
+    "Treat with cyproheptadine.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0406",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0290"
+  },
+  {
+   "id": "G0462",
+   "q": [
+    "High temperature with a NORMAL hypothalamic set point after inhaled anesthesia",
+    "Malignant hyperthermia",
+    [
+     "Bacterial sepsis",
+     "Drug fever",
+     "Viral fever"
+    ],
+    "Muscle makes the heat, so antipyretics do not help.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0403",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0291"
+  },
+  {
+   "id": "G0463",
+   "q": [
+    "Eosinophilia with IRON DEFICIENCY in someone who walks barefoot",
+    "Hookworm",
+    [
+     "Schistosomiasis",
+     "Trichinellosis",
+     "Toxocariasis"
+    ],
+    "Larvae enter through skin; adults suck blood in the gut.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0407",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0292"
+  },
+  {
+   "id": "G0464",
+   "q": [
+    "Freshwater exposure, eosinophilia and portal hypertension",
+    "Schistosomiasis",
+    [
+     "Malaria",
+     "Hookworm",
+     "Amebiasis"
+    ],
+    "Eggs scar the portal tracts.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0267",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0293"
+  },
+  {
+   "id": "G0465",
+   "q": [
+    "First hemodynamic step that leads to ascites in cirrhosis",
+    "Splanchnic vasodilation",
+    [
+     "Renal vasodilation",
+     "Coronary steal",
+     "Capillary damage"
+    ],
+    "It lowers effective arterial volume and turns on RAAS and ADH.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0409",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0294"
+  },
+  {
+   "id": "G0466",
+   "q": [
+    "Wall layers of a Meckel diverticulum",
+    "Mucosa, submucosa and muscularis",
+    [
+     "Mucosa only",
+     "Mucosa and submucosa only",
+     "Serosa only"
+    ],
+    "It is congenital, so it keeps the whole wall.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0173"
+  },
+  {
+   "id": "G0467",
+   "q": [
+    "Wall layers of a sigmoid diverticulum",
+    "Mucosa and submucosa only",
+    [
+     "Mucosa, submucosa and muscularis",
+     "Muscularis and serosa",
+     "Serosa only"
+    ],
+    "False diverticulum, pushed out beside the vasa recta.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0256",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0173"
+  },
+  {
+   "id": "G0468",
+   "q": [
+    "Cell of origin of most pancreatic cancers",
+    "Duct epithelium",
+    [
+     "Acinar cell",
+     "Alpha cell",
+     "Stellate cell"
+    ],
+    "Most of the gland is acinar, but the cancer is ductal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0412",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0295"
+  },
+  {
+   "id": "G0469",
+   "q": [
+    "Mucin-producing adenocarcinoma where the right and left hepatic ducts meet",
+    "Cholangiocarcinoma",
+    [
+     "Pancreatic adenocarcinoma",
+     "Hepatocellular carcinoma",
+     "Hepatic adenoma"
+    ],
+    "Called a Klatskin tumor.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0413",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0296"
+  },
+  {
+   "id": "G0470",
+   "q": [
+    "Coenzyme change that causes fatty liver in alcohol use",
+    "High NADH/NAD+ ratio",
+    [
+     "Low NADH/NAD+ ratio",
+     "Low NADPH",
+     "High FAD"
+    ],
+    "It slows fatty acid oxidation.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0417",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0297"
+  },
+  {
+   "id": "G0471",
+   "q": [
+    "Fatty liver with ALT above AST, obesity and insulin resistance",
+    "MASLD",
+    [
+     "Alcoholic hepatitis",
+     "Wilson disease",
+     "Budd-Chiari syndrome"
+    ],
+    "Alcoholic disease has AST above ALT.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0418",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0297"
+  },
+  {
+   "id": "G0472",
+   "q": [
+    "Substance that builds up in astrocytes when ammonia is high",
+    "Glutamine",
+    [
+     "Glutamate",
+     "Alpha-ketoglutarate",
+     "Aspartate"
+    ],
+    "Glutamine synthetase joins ammonia to glutamate.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0419",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0298"
+  },
+  {
+   "id": "G0473",
+   "q": [
+    "Newborn with high ammonia, normal liver function and high urinary orotic acid",
+    "Ornithine transcarbamylase deficiency",
+    [
+     "Hepatic encephalopathy",
+     "Phenylketonuria",
+     "Classic galactosemia"
+    ],
+    "X-linked urea cycle defect.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0422",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0299"
+  },
+  {
+   "id": "G0474",
+   "q": [
+    "NEW DIABETES with a migrating necrolytic rash on the groin",
+    "Glucagonoma",
+    [
+     "Zinc deficiency",
+     "Insulinoma",
+     "Pellagra"
+    ],
+    "Alpha cell tumor; blood amino acids are low.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0075",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0300"
+  },
+  {
+   "id": "G0475",
+   "q": [
+    "Rash around the mouth and anus with hair loss and poor taste",
+    "Zinc deficiency",
+    [
+     "Glucagonoma",
+     "Pellagra",
+     "Scurvy"
+    ],
+    "Wounds also heal slowly.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0423",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0300"
+  },
+  {
+   "id": "G0476",
+   "q": [
+    "Pancreatic tumor with diabetes, GALLSTONES and fatty stools",
+    "Somatostatinoma",
+    [
+     "Glucagonoma",
+     "VIPoma",
+     "Insulinoma"
+    ],
+    "It blocks insulin, cholecystokinin and secretin.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0174",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0301"
+  },
+  {
+   "id": "G0477",
+   "q": [
+    "Vitamin whose loss impairs isocitrate dehydrogenase",
+    "Niacin (B3)",
+    [
+     "Riboflavin (B2)",
+     "Pyridoxine (B6)",
+     "Folate (B9)"
+    ],
+    "It makes NAD+.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0424",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0302"
+  },
+  {
+   "id": "G0478",
+   "q": [
+    "Alcohol use with confusion, abnormal eye movements and ataxia",
+    "Thiamine deficiency",
+    [
+     "Niacin deficiency",
+     "Folate deficiency",
+     "Vitamin C deficiency"
+    ],
+    "Wernicke encephalopathy.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0110",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0303"
+  },
+  {
+   "id": "G0479",
+   "q": [
+    "Flow-volume loop shifted LEFT with a scooped expiratory limb",
+    "Emphysema",
+    [
+     "Pulmonary fibrosis",
+     "Vocal cord paralysis",
+     "Pulmonary embolism"
+    ],
+    "Left on this axis means large lung volumes.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0427",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0304"
+  },
+  {
+   "id": "G0480",
+   "q": [
+    "Narrow flow-volume loop shifted RIGHT",
+    "Pulmonary fibrosis",
+    [
+     "Emphysema",
+     "Asthma",
+     "Tracheal stenosis"
+    ],
+    "Low total lung capacity and residual volume.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0304",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0304"
+  },
+  {
+   "id": "G0481",
+   "q": [
+    "Hyaline membranes lining the alveoli",
+    "Acute respiratory distress syndrome",
+    [
+     "Emphysema",
+     "Chronic bronchitis",
+     "Asthma"
+    ],
+    "Stiff lungs with leaky capillaries.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0428",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0305"
+  },
+  {
+   "id": "G0482",
+   "q": [
+    "Region of the upright lung with the HIGHEST V/Q ratio",
+    "Apex",
+    [
+     "Base",
+     "Middle zone",
+     "Same everywhere"
+    ],
+    "Perfusion falls faster than ventilation toward the apex.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0432",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0306"
+  },
+  {
+   "id": "G0483",
+   "q": [
+    "Spherocytes with a NEGATIVE direct Coombs test",
+    "Hereditary spherocytosis",
+    [
+     "Autoimmune hemolytic anemia",
+     "Sickle cell anemia",
+     "Iron deficiency"
+    ],
+    "Spectrin or ankyrin defect.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0433",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0307"
+  },
+  {
+   "id": "G0484",
+   "q": [
+    "Hemolytic anemia with a small, scarred spleen in an adult",
+    "Sickle cell anemia",
+    [
+     "Hereditary spherocytosis",
+     "Autoimmune hemolytic anemia",
+     "Cirrhosis"
+    ],
+    "Repeated infarction destroys the spleen.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0436",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0308"
+  },
+  {
+   "id": "G0485",
+   "q": [
+    "Varices ONLY in the gastric fundus after pancreatitis",
+    "Splenic vein thrombosis",
+    [
+     "Cirrhosis",
+     "Budd-Chiari syndrome",
+     "IVC thrombosis"
+    ],
+    "Short gastric veins back up; the esophagus is spared.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0438",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0309"
+  },
+  {
+   "id": "G0486",
+   "q": [
+    "Bloating and diarrhea in systemic sclerosis that improve with ANTIBIOTICS",
+    "Small intestinal bacterial overgrowth",
+    [
+     "Pancreatic insufficiency",
+     "Celiac disease",
+     "Lactose intolerance"
+    ],
+    "Slow motility lets bacteria grow.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0441",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0310"
+  },
+  {
+   "id": "G0487",
+   "q": [
+    "Infant with fatty stools, acanthocytes and very low LDL",
+    "Abetalipoproteinemia",
+    [
+     "Chronic pancreatitis",
+     "Cystic fibrosis",
+     "Celiac disease"
+    ],
+    "Microsomal triglyceride transfer protein defect.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0442",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0311"
+  },
+  {
+   "id": "G0488",
+   "q": [
+    "Superficial clots that come and go at DIFFERENT sites",
+    "Trousseau syndrome",
+    [
+     "Factor V Leiden",
+     "Varicose veins",
+     "Raynaud phenomenon"
+    ],
+    "Look for pancreatic, colon or lung adenocarcinoma.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0443",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0312"
+  },
+  {
+   "id": "G0489",
+   "q": [
+    "Asterixis with pericarditis and very high BUN",
+    "Uremia",
+    [
+     "Hepatic encephalopathy",
+     "Wilson disease",
+     "Hypoglycemia"
+    ],
+    "In cirrhosis BUN is often low.",
+    0
+   ],
+   "system": "renal",
+   "concept_id": "C0445",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0313"
+  },
+  {
+   "id": "G0490",
+   "q": [
+    "Direction of GABA activity in hepatic encephalopathy",
+    "Increased",
+    [
+     "Decreased",
+     "Unchanged",
+     "Absent"
+    ],
+    "More inhibition and less glutamate signaling.",
+    0
+   ],
+   "system": "neuro",
+   "concept_id": "C0447",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0314"
+  },
+  {
+   "id": "G0491",
+   "q": [
+    "Small BLACK gallstones in sickle cell anemia are made of",
+    "Calcium bilirubinate",
+    [
+     "Cholesterol",
+     "Calcium oxalate",
+     "Uric acid"
+    ],
+    "Hemolysis loads bile with bilirubin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0434",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0315"
+  },
+  {
+   "id": "G0492",
+   "q": [
+    "Yellow radiolucent gallstones in an obese woman taking estrogen",
+    "Cholesterol stones",
+    [
+     "Black pigment stones",
+     "Brown pigment stones",
+     "Struvite stones"
+    ],
+    "Bile holds too much cholesterol.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0451",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0315"
+  },
+  {
+   "id": "G0493",
+   "q": [
+    "Rash, diarrhea and high alkaline phosphatase weeks after bone marrow transplant",
+    "Graft versus host disease",
+    [
+     "Primary biliary cholangitis",
+     "Hepatitis A",
+     "Hyperacute rejection"
+    ],
+    "Donor T cells attack skin, gut and bile ducts.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0452",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0316"
+  },
+  {
+   "id": "G0494",
+   "q": [
+    "Centrilobular necrosis with ALT in the thousands after an overdose",
+    "Acetaminophen",
+    [
+     "Alcohol",
+     "Isoniazid",
+     "Valproate"
+    ],
+    "Give N-acetylcysteine.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0453",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0317"
+  },
+  {
+   "id": "G0495",
+   "q": [
+    "Mallory bodies and neutrophils with AST more than twice ALT",
+    "Alcoholic hepatitis",
+    [
+     "Acetaminophen toxicity",
+     "Hepatitis C",
+     "Reye syndrome"
+    ],
+    "Mallory bodies are tangled intermediate filaments.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0454",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0317"
+  },
+  {
+   "id": "G0496",
+   "q": [
+    "Best diuretic target for cirrhotic ascites",
+    "Aldosterone receptor",
+    [
+     "Angiotensin II receptor",
+     "V2 receptor",
+     "Alpha-1 receptor"
+    ],
+    "Spironolactone keeps the vasoconstriction these patients need.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0457",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0318"
+  },
+  {
+   "id": "G0497",
+   "q": [
+    "Drug class that blocks V2 receptors in hypervolemic hyponatremia",
+    "Vaptans (tolvaptan)",
+    [
+     "Thiazides",
+     "Aldosterone antagonists",
+     "Carbonic anhydrase inhibitors"
+    ],
+    "Not used when sodium is normal.",
+    0
+   ],
+   "system": "renal",
+   "concept_id": "C0460",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0319"
+  },
+  {
+   "id": "G0498",
+   "q": [
+    "Epigastric calcifications and fatty stools in a heavy drinker",
+    "Chronic pancreatitis",
+    [
+     "Alcohol mucosal injury",
+     "Celiac disease",
+     "Crohn disease"
+    ],
+    "The enzymes are missing.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0092",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0320"
+  },
+  {
+   "id": "G0499",
+   "q": [
+    "Watery diarrhea after ileal resection that improves with cholestyramine",
+    "Bile acid malabsorption",
+    [
+     "Pancreatic insufficiency",
+     "Lactose intolerance",
+     "Celiac disease"
+    ],
+    "Bile acids irritate the colon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0449",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0321"
+  },
+  {
+   "id": "G0500",
+   "q": [
+    "Mechanism of gallstones during long-term parenteral nutrition",
+    "Gallbladder stasis",
+    [
+     "Bile acid wasting",
+     "Hemolysis",
+     "Bile duct infection"
+    ],
+    "No food means no cholecystokinin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0450",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0322"
+  },
+  {
+   "id": "G0501",
+   "q": [
+    "Mechanism of CHOLESTEROL gallstones in Crohn ileitis",
+    "Bile acid wasting",
+    [
+     "Gallbladder stasis",
+     "Hemolysis",
+     "Excess estrogen"
+    ],
+    "The terminal ileum normally recycles bile acids.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0449",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0322"
+  },
+  {
+   "id": "G0502",
+   "q": [
+    "Kidney stone type in Crohn disease with fat malabsorption",
+    "Calcium oxalate",
+    [
+     "Struvite",
+     "Cystine",
+     "Calcium phosphate"
+    ],
+    "Fat binds calcium, leaving oxalate free to be absorbed.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0463",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0323"
+  },
+  {
+   "id": "G0503",
+   "q": [
+    "Cirrhosis sign that shares a mechanism with gynecomastia",
+    "Spider angiomas",
+    [
+     "Caput medusae",
+     "Splenomegaly",
+     "Ascites"
+    ],
+    "Both come from high estrogen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0464",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0324"
+  },
+  {
+   "id": "G0504",
+   "q": [
+    "Cause of leg edema in cirrhosis besides sodium retention",
+    "Low albumin",
+    [
+     "High estrogen",
+     "High ammonia",
+     "High bilirubin"
+    ],
+    "Low oncotic pressure.",
+    0
+   ],
+   "system": "multi",
+   "concept_id": "C0411",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0325"
+  },
+  {
+   "id": "G0505",
+   "q": [
+    "Toddler with colicky pain and currant jelly stool",
+    "Intussusception",
+    [
+     "Pyloric stenosis",
+     "Hirschsprung disease",
+     "Appendicitis"
+    ],
+    "The ileum telescopes into the colon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0465",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0326"
+  },
+  {
+   "id": "G0506",
+   "q": [
+    "Usual lead point for intussusception after a viral illness",
+    "Peyer patches",
+    [
+     "Colon polyp",
+     "Appendix",
+     "Ladd bands"
+    ],
+    "Enlarged lymphoid tissue in the terminal ileum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0465",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0327"
+  },
+  {
+   "id": "G0507",
+   "q": [
+    "WHIRL sign of twisted mesentery on CT",
+    "Volvulus",
+    [
+     "Inguinal hernia",
+     "Adhesions",
+     "Gallstone ileus"
+    ],
+    "The bowel turns on its own mesentery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0469",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0328"
+  },
+  {
+   "id": "G0508",
+   "q": [
+    "CT: dilated bowel ending in a loop OUTSIDE the peritoneal cavity in the groin",
+    "Incarcerated inguinal hernia",
+    [
+     "Volvulus",
+     "Intussusception",
+     "Adhesions"
+    ],
+    "A trapped loop can strangulate.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0467",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0328"
+  },
+  {
+   "id": "G0509",
+   "q": [
+    "Small bowel obstruction with AIR IN THE BILE DUCTS",
+    "Gallstone ileus",
+    [
+     "Inguinal hernia",
+     "Adhesions",
+     "Volvulus"
+    ],
+    "A cholecystoenteric fistula lets the stone and air pass.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0468",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0329"
+  },
+  {
+   "id": "G0510",
+   "q": [
+    "Most common cause of small bowel obstruction after abdominal surgery",
+    "Adhesions",
+    [
+     "Inguinal hernia",
+     "Gallstone ileus",
+     "Crohn stricture"
+    ],
+    "The transition point is inside the abdomen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0200",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0330"
+  },
+  {
+   "id": "G0511",
+   "q": [
+    "NORMAL gastric mucosa in the ileum, present from birth",
+    "Ectopia",
+    [
+     "Dysplasia",
+     "Metaplasia",
+     "Hypertrophy"
+    ],
+    "Right tissue, wrong place.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0470",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0331"
+  },
+  {
+   "id": "G0512",
+   "q": [
+    "ACQUIRED swap of one mature cell type for another",
+    "Metaplasia",
+    [
+     "Ectopia",
+     "Anaplasia",
+     "Hypertrophy"
+    ],
+    "Example: Barrett esophagus.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0281",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0332"
+  },
+  {
+   "id": "G0513",
+   "q": [
+    "Liver cancer with high AFP in chronic hepatitis B",
+    "Hepatocellular carcinoma",
+    [
+     "Cholangiocarcinoma",
+     "Hepatic angiosarcoma",
+     "Focal nodular hyperplasia"
+    ],
+    "Usually arises in cirrhosis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0414",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0333"
+  },
+  {
+   "id": "G0514",
+   "q": [
+    "Usual AST:ALT pattern in metabolic fatty liver",
+    "ALT above AST",
+    [
+     "AST twice ALT",
+     "AST over 1000",
+     "Both always normal"
+    ],
+    "AST above ALT suggests alcohol.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0418",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0334"
+  },
+  {
+   "id": "G0515",
+   "q": [
+    "Fecal-oral hepatitis virus that never becomes chronic",
+    "Hepatitis A",
+    [
+     "Hepatitis B",
+     "Hepatitis C",
+     "Hepatitis D"
+    ],
+    "Linked with travel and shellfish.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0472",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0335"
+  },
+  {
+   "id": "G0516",
+   "q": [
+    "DNA hepatitis virus that integrates into the host genome",
+    "Hepatitis B",
+    [
+     "Hepatitis A",
+     "Hepatitis C",
+     "Hepatitis E"
+    ],
+    "Integration raises liver cancer risk.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0401",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0335"
+  },
+  {
+   "id": "G0517",
+   "q": [
+    "Single liquefied liver abscess after travel with positive serology",
+    "Entamoeba histolytica",
+    [
+     "Hepatitis A virus",
+     "Echinococcus",
+     "Schistosoma"
+    ],
+    "Treat with metronidazole.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0377",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0336"
+  },
+  {
+   "id": "G0518",
+   "q": [
+    "Blood lipid that causes acute pancreatitis above 1000 mg/dL",
+    "Triglycerides",
+    [
+     "LDL cholesterol",
+     "HDL cholesterol",
+     "Lipoprotein(a)"
+    ],
+    "Free fatty acids injure acinar cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0475",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0337"
+  },
+  {
+   "id": "G0519",
+   "q": [
+    "Low ceruloplasmin, tremor and corneal rings",
+    "Wilson disease",
+    [
+     "Hemochromatosis",
+     "Alpha-1 antitrypsin deficiency",
+     "Dubin-Johnson syndrome"
+    ],
+    "ATP7B defect; copper cannot leave in bile.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0476",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0338"
+  },
+  {
+   "id": "G0520",
+   "q": [
+    "Cirrhosis, diabetes and bronze skin",
+    "Hemochromatosis",
+    [
+     "Wilson disease",
+     "Primary biliary cholangitis",
+     "Hepatitis A"
+    ],
+    "Iron overload.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0437",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0338"
+  },
+  {
+   "id": "G0521",
+   "q": [
+    "CHALKY WHITE spots in mesenteric fat at autopsy",
+    "Acute pancreatitis",
+    [
+     "Mesenteric ischemia",
+     "Crohn disease",
+     "Tuberculosis"
+    ],
+    "Fat necrosis with calcium soaps.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0198",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0339"
+  },
+  {
+   "id": "G0522",
+   "q": [
+    "DUSKY, hemorrhagic loops of bowel in a man with atrial fibrillation",
+    "Mesenteric ischemia",
+    [
+     "Acute pancreatitis",
+     "Ulcerative colitis",
+     "Celiac disease"
+    ],
+    "Embolus to the superior mesenteric artery.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0251",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0339"
+  },
+  {
+   "id": "G0523",
+   "q": [
+    "Ascites with more than 250 neutrophils/mm3 in a patient with cirrhosis",
+    "Spontaneous bacterial peritonitis",
+    [
+     "Acute pancreatitis",
+     "Malignant ascites",
+     "Congestive hepatopathy"
+    ],
+    "Usually an enteric gram-negative rod.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0479",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0340"
+  },
+  {
+   "id": "G0524",
+   "q": [
+    "Cell that causes liver injury in hepatitis B",
+    "CD8 T cell",
+    [
+     "Neutrophil",
+     "Plasma cell",
+     "Mast cell"
+    ],
+    "The virus itself is not cytopathic.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0401",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0341"
+  },
+  {
+   "id": "G0525",
+   "q": [
+    "Mechanism of polyarteritis nodosa in hepatitis B",
+    "Immune complex deposition",
+    [
+     "Direct viral cell killing",
+     "IgE release",
+     "Anti-DNA antibodies"
+    ],
+    "Type III hypersensitivity.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0480",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0341"
+  },
+  {
+   "id": "G0526",
+   "q": [
+    "Hepatitis from self-reactive T cells that responds to steroids",
+    "Autoimmune hepatitis",
+    [
+     "Hepatitis B",
+     "Hepatitis A",
+     "Hemochromatosis"
+    ],
+    "Viral markers are negative.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0090",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0342"
+  },
+  {
+   "id": "G0527",
+   "q": [
+    "Long PT that does NOT improve after vitamin K",
+    "Liver failure",
+    [
+     "Vitamin K deficiency",
+     "Hemophilia A",
+     "Von Willebrand disease"
+    ],
+    "The liver cannot make the factors.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0481",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0343"
+  },
+  {
+   "id": "G0528",
+   "q": [
+    "Long PT that CORRECTS after vitamin K",
+    "Vitamin K deficiency",
+    [
+     "Cirrhosis",
+     "Hemophilia B",
+     "Factor XII deficiency"
+    ],
+    "Factors II, VII, IX and X need carboxylation.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0482",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0343"
+  },
+  {
+   "id": "G0529",
+   "q": [
+    "Boy with bleeding into joints, long PTT and normal PT",
+    "Hemophilia A",
+    [
+     "Vitamin K deficiency",
+     "Factor VII deficiency",
+     "Liver failure"
+    ],
+    "Factor VIII deficiency.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0483",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0344"
+  },
+  {
+   "id": "G0530",
+   "q": [
+    "Hormone that empties the gallbladder after a fatty meal",
+    "Cholecystokinin",
+    [
+     "Vasoactive intestinal peptide",
+     "Secretin",
+     "Somatostatin"
+    ],
+    "Made by I cells of the small bowel.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0486",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0345"
+  },
+  {
+   "id": "G0531",
+   "q": [
+    "Watery diarrhea that continues during FASTING, with low potassium and no gastric acid",
+    "VIPoma",
+    [
+     "Gastrinoma",
+     "Lactose intolerance",
+     "Cholecystokinin excess"
+    ],
+    "WDHA syndrome; treat with octreotide.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0175",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0345"
+  },
+  {
+   "id": "G0532",
+   "q": [
+    "Pancreatic tumor that causes diarrhea with HIGH gastric acid",
+    "Gastrinoma",
+    [
+     "VIPoma",
+     "Glucagonoma",
+     "Insulinoma"
+    ],
+    "Acid inactivates lipase.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0100",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0103"
+  },
+  {
+   "id": "G0533",
+   "q": [
+    "Part of the spleen that expands in portal hypertension",
+    "Red pulp",
+    [
+     "White pulp",
+     "Marginal zone",
+     "Capsule"
+    ],
+    "Blood backs up from the splenic vein.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0461",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0346"
+  },
+  {
+   "id": "G0534",
+   "q": [
+    "Part of the spleen that expands in chronic immune stimulation",
+    "White pulp",
+    [
+     "Red pulp",
+     "Splenic cords",
+     "Trabeculae"
+    ],
+    "Lymphoid follicles.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0490",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0346"
+  },
+  {
+   "id": "G0535",
+   "q": [
+    "Huge spleen with teardrop red cells and a fibrotic marrow",
+    "Primary myelofibrosis",
+    [
+     "Cirrhosis",
+     "Infectious mononucleosis",
+     "Hereditary spherocytosis"
+    ],
+    "The spleen takes over blood cell production.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0488",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0347"
+  },
+  {
+   "id": "G0536",
+   "q": [
+    "Hormone analog that lowers portal pressure in variceal bleeding",
+    "Octreotide",
+    [
+     "Glucagon",
+     "Teriparatide",
+     "Liraglutide"
+    ],
+    "It blocks release of gut vasodilators.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0193",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0348"
+  },
+  {
+   "id": "G0537",
+   "q": [
+    "Stain that marks ASTROCYTES",
+    "GFAP",
+    [
+     "Synaptophysin",
+     "Desmin",
+     "Cytokeratin"
+    ],
+    "Positive in gliomas.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0492",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0349"
+  },
+  {
+   "id": "G0538",
+   "q": [
+    "Stain that marks NEURONS and neuroendocrine cells",
+    "Synaptophysin",
+    [
+     "GFAP",
+     "Vimentin",
+     "CD31"
+    ],
+    "It sits in synaptic vesicles.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0291",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0349"
+  },
+  {
+   "id": "G0539",
+   "q": [
+    "Dural-based tumor with whorls and psammoma bodies",
+    "Meningioma",
+    [
+     "Glioblastoma",
+     "Oligodendroglioma",
+     "Medulloblastoma"
+    ],
+    "Arises from arachnoid cap cells; GFAP negative.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0493",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0350"
+  },
+  {
+   "id": "G0540",
+   "q": [
+    "Lymphoid follicles in portal tracts of a person who injects drugs",
+    "Chronic hepatitis C",
+    [
+     "Hepatitis A",
+     "Alcoholic hepatitis",
+     "Wilson disease"
+    ],
+    "Most infections become chronic.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0494",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0351"
+  },
+  {
+   "id": "G0541",
+   "q": [
+    "Ground-glass hepatocytes",
+    "Chronic hepatitis B",
+    [
+     "Hepatitis C",
+     "Hepatitis A",
+     "Hepatitis E"
+    ],
+    "The cytoplasm is filled with surface antigen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0401",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0352"
+  },
+  {
+   "id": "G0542",
+   "q": [
+    "Gene lost in pituitary, parathyroid and pancreatic tumors",
+    "MEN1 (menin)",
+    [
+     "RET",
+     "VHL",
+     "NF1"
+    ],
+    "Tumor suppressor.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0499",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0353"
+  },
+  {
+   "id": "G0543",
+   "q": [
+    "Gene ACTIVATED in medullary thyroid cancer",
+    "RET",
+    [
+     "MEN1",
+     "APC",
+     "RB1"
+    ],
+    "Receptor tyrosine kinase; MEN 2.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0497",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0353"
+  },
+  {
+   "id": "G0544",
+   "q": [
+    "High phenylalanine with LOW dopamine and serotonin",
+    "Tetrahydrobiopterin deficiency",
+    [
+     "Classic phenylketonuria",
+     "Alkaptonuria",
+     "Homocystinuria"
+    ],
+    "BH4 serves three hydroxylases.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0502",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0354"
+  },
+  {
+   "id": "G0545",
+   "q": [
+    "Vitamin cofactor for making GABA from glutamate",
+    "Pyridoxine (B6)",
+    [
+     "Tetrahydrobiopterin",
+     "Thiamine (B1)",
+     "Biotin (B7)"
+    ],
+    "Glutamate decarboxylase.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0106",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0355"
+  },
+  {
+   "id": "G0546",
+   "q": [
+    "Fat malabsorption with LOW D-xylose absorption",
+    "Celiac disease",
+    [
+     "Chronic pancreatitis",
+     "Cystic fibrosis",
+     "Gastrinoma"
+    ],
+    "D-xylose needs healthy mucosa, not enzymes.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0117",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0356"
+  },
+  {
+   "id": "G0547",
+   "q": [
+    "Abdominal pain eased by defecation with normal labs and biopsy",
+    "Irritable bowel syndrome",
+    [
+     "Celiac disease",
+     "Crohn disease",
+     "Microscopic colitis"
+    ],
+    "Anemia or weight loss argues against it.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0506",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0357"
+  },
+  {
+   "id": "G0548",
+   "q": [
+    "Bloating after milk with NORMAL villi",
+    "Lactase deficiency",
+    [
+     "Celiac disease",
+     "Tropical sprue",
+     "Whipple disease"
+    ],
+    "Osmotic diarrhea with acidic stool.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0205",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0358"
+  },
+  {
+   "id": "G0549",
+   "q": [
+    "Hormone that makes pancreatic ducts release bicarbonate",
+    "Secretin",
+    [
+     "Cholecystokinin",
+     "Gastrin",
+     "Motilin"
+    ],
+    "Released when acid reaches the duodenum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0073",
+   "decks": [
+    "gi",
+    "due"
+   ],
+   "src": "pair",
+   "ref": "D0047"
+  },
+  {
+   "id": "G0550",
+   "q": [
+    "Lipid drug class that CAUSES gallstones",
+    "Fibrates",
+    [
+     "Statins",
+     "Ezetimibe",
+     "Omega-3 fatty acids"
+    ],
+    "They block cholesterol 7-alpha-hydroxylase.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0508",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0359"
+  },
+  {
+   "id": "G0551",
+   "q": [
+    "Drug that blocks cholesterol uptake at the intestinal brush border",
+    "Ezetimibe",
+    [
+     "Gemfibrozil",
+     "Atorvastatin",
+     "Cholestyramine"
+    ],
+    "Its target is NPC1L1.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0509",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0359"
+  },
+  {
+   "id": "G0552",
+   "q": [
+    "Lipid drug that causes flushing prevented by aspirin",
+    "Niacin",
+    [
+     "Gemfibrozil",
+     "Ezetimibe",
+     "Rosuvastatin"
+    ],
+    "Prostaglandins cause the flush.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0511",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0360"
+  },
+  {
+   "id": "G0553",
+   "q": [
+    "PAINLESS rectal bleeding in a child with a positive pertechnetate scan",
+    "Meckel diverticulum",
+    [
+     "Malrotation",
+     "Intussusception",
+     "Hirschsprung disease"
+    ],
+    "The scan finds gastric mucosa.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0361"
+  },
+  {
+   "id": "G0554",
+   "q": [
+    "Bowel atresia caused by a vascular accident in utero",
+    "Jejunal or ileal atresia",
+    [
+     "Duodenal atresia",
+     "Hirschsprung disease",
+     "Imperforate anus"
+    ],
+    "Can look like an apple peel.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0513",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0362"
+  },
+  {
+   "id": "G0555",
+   "q": [
+    "Itchy grouped vesicles on elbows and knees with IgA at dermal papillae",
+    "Dermatitis herpetiformis",
+    [
+     "Pemphigus vulgaris",
+     "Bullous pemphigoid",
+     "Scabies"
+    ],
+    "Skin sign of celiac disease.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0514",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0363"
+  },
+  {
+   "id": "G0556",
+   "q": [
+    "Blisters on the backs of the hands after sun, with dark urine",
+    "Porphyria cutanea tarda",
+    [
+     "Dermatitis herpetiformis",
+     "Pellagra",
+     "Contact dermatitis"
+    ],
+    "Uroporphyrinogen decarboxylase deficiency; linked with hepatitis C.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0515",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0364"
+  },
+  {
+   "id": "G0557",
+   "q": [
+    "Bright red scalp nodule that grows in infancy, then shrinks",
+    "Infantile hemangioma",
+    [
+     "Merkel cell carcinoma",
+     "Cherry angioma",
+     "Pyogenic granuloma"
+    ],
+    "Usually only observed.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0516",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0365"
+  },
+  {
+   "id": "G0558",
+   "q": [
+    "Emphysema pattern in alpha-1 antitrypsin deficiency",
+    "Panacinar, lower lobes",
+    [
+     "Centriacinar, upper lobes",
+     "Paraseptal, apices",
+     "Centriacinar, lower lobes"
+    ],
+    "The whole acinus lacks the elastase inhibitor.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0519",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0366"
+  },
+  {
+   "id": "G0559",
+   "q": [
+    "Emphysema pattern caused by SMOKING",
+    "Centriacinar, upper lobes",
+    [
+     "Panacinar, lower lobes",
+     "Panacinar, upper lobes",
+     "Paraseptal, bases"
+    ],
+    "Smoke lands on the respiratory bronchioles.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0520",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0366"
+  },
+  {
+   "id": "G0560",
+   "q": [
+    "Drug that can dissolve small cholesterol gallstones",
+    "Ursodeoxycholic acid",
+    [
+     "Cholestyramine",
+     "Gemfibrozil",
+     "Estrogen"
+    ],
+    "Also used in primary biliary cholangitis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0524",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0367"
+  },
+  {
+   "id": "G0561",
+   "q": [
+    "Enzyme that fibrates suppress, reducing bile acid synthesis",
+    "Cholesterol 7-alpha-hydroxylase",
+    [
+     "HMG-CoA reductase",
+     "Lipoprotein lipase",
+     "Hormone-sensitive lipase"
+    ],
+    "Less bile acid means less soluble cholesterol.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0508",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0368"
+  },
+  {
+   "id": "G0562",
+   "q": [
+    "Oncogene mutated in most pancreatic ductal adenocarcinomas",
+    "KRAS",
+    [
+     "BRAF",
+     "MYC",
+     "RET"
+    ],
+    "An early, activating mutation.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0230",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0369"
+  },
+  {
+   "id": "G0563",
+   "q": [
+    "V600E mutation in melanoma affects",
+    "BRAF",
+    [
+     "KRAS",
+     "KIT",
+     "ALK"
+    ],
+    "Target of vemurafenib.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0528",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0369"
+  },
+  {
+   "id": "G0564",
+   "q": [
+    "t(14;18) in follicular lymphoma overexpresses",
+    "BCL2",
+    [
+     "MYC",
+     "Cyclin D1",
+     "BCR-ABL1"
+    ],
+    "It blocks apoptosis.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0500",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0370"
+  },
+  {
+   "id": "G0565",
+   "q": [
+    "Starry sky lymphoma with t(8;14)",
+    "Burkitt lymphoma",
+    [
+     "Follicular lymphoma",
+     "Mantle cell lymphoma",
+     "Hodgkin lymphoma"
+    ],
+    "MYC translocation.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0529",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0370"
+  },
+  {
+   "id": "G0566",
+   "q": [
+    "Ion absorbed in EXCESS by airway cells in cystic fibrosis",
+    "Sodium",
+    [
+     "Chloride",
+     "Potassium",
+     "Calcium"
+    ],
+    "Without CFTR, ENaC runs unchecked.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0530",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0371"
+  },
+  {
+   "id": "G0567",
+   "q": [
+    "Why sweat is salty in cystic fibrosis",
+    "Sweat ducts cannot reabsorb chloride",
+    [
+     "Glands secrete extra sodium",
+     "Aldosterone is low",
+     "Sweat volume is low"
+    ],
+    "CFTR works in reverse in sweat ducts.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0521",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0371"
+  },
+  {
+   "id": "G0568",
+   "q": [
+    "Nasal potential difference in cystic fibrosis compared with normal",
+    "More negative",
+    [
+     "More positive",
+     "Zero",
+     "Unchanged"
+    ],
+    "Sodium leaves the surface and chloride stays.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0530",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0372"
+  },
+  {
+   "id": "G0569",
+   "q": [
+    "Pancreatic mass: uniform nests that stain for chromogranin",
+    "Neuroendocrine tumor",
+    [
+     "Ductal adenocarcinoma",
+     "Acinar cell carcinoma",
+     "Pancreatic pseudocyst"
+    ],
+    "Salt-and-pepper chromatin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0532",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0373"
+  },
+  {
+   "id": "G0570",
+   "q": [
+    "S100-positive spindle cell tumor with Verocay bodies",
+    "Schwannoma",
+    [
+     "Melanoma",
+     "Leiomyoma",
+     "Meningioma"
+    ],
+    "Antoni A and B areas.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0533",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0374"
+  },
+  {
+   "id": "G0571",
+   "q": [
+    "Drug that traps ammonia as ammonium in the colon",
+    "Lactulose",
+    [
+     "Rifaximin",
+     "Neomycin",
+     "Cholestyramine"
+    ],
+    "Bacteria turn it into acid.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0536",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0375"
+  },
+  {
+   "id": "G0572",
+   "q": [
+    "Nonabsorbed ANTIBIOTIC for hepatic encephalopathy",
+    "Rifaximin",
+    [
+     "Lactulose",
+     "Vancomycin",
+     "Doxycycline"
+    ],
+    "It kills ammonia-making bacteria.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0534",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0375"
+  },
+  {
+   "id": "G0573",
+   "q": [
+    "CT organ that crosses the midline in front of the great vessels, beside the descending duodenum",
+    "Pancreas",
+    [
+     "Right kidney",
+     "Spleen",
+     "Left adrenal gland"
+    ],
+    "Head, neck and body are retroperitoneal.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0537",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0376"
+  },
+  {
+   "id": "G0574",
+   "q": [
+    "Test that is LOW in pancreatic but normal in mucosal malabsorption",
+    "Fecal elastase",
+    [
+     "D-xylose absorption",
+     "Serum gastrin",
+     "Stool pH"
+    ],
+    "Elastase comes only from the pancreas.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0537",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0377"
+  },
+  {
+   "id": "G0575",
+   "q": [
+    "Fever, JAUNDICE and right upper quadrant pain",
+    "Acute cholangitis",
+    [
+     "Acute cholecystitis",
+     "Biliary colic",
+     "Acute hepatitis"
+    ],
+    "Charcot triad; the stone is in the common bile duct.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0539",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0378"
+  },
+  {
+   "id": "G0576",
+   "q": [
+    "Murphy sign and fever WITHOUT jaundice",
+    "Acute cholecystitis",
+    [
+     "Acute cholangitis",
+     "Biliary atresia",
+     "Hepatitis A"
+    ],
+    "The stone is in the cystic duct.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0197",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0378"
+  },
+  {
+   "id": "G0577",
+   "q": [
+    "Two signs that turn Charcot triad into Reynolds pentad",
+    "Hypotension and confusion",
+    [
+     "Ascites and edema",
+     "Rash and arthritis",
+     "Pruritus and dark urine"
+    ],
+    "Drain the bile duct urgently.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0539",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0379"
+  },
+  {
+   "id": "G0578",
+   "q": [
+    "Hypoglycemia with high insulin and LOW C-peptide",
+    "Injected insulin",
+    [
+     "Sulfonylurea",
+     "Insulinoma",
+     "Meglitinide"
+    ],
+    "Drug insulin contains no C-peptide.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0543",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0380"
+  },
+  {
+   "id": "G0579",
+   "q": [
+    "Diabetes drug that causes hypoglycemia with HIGH C-peptide",
+    "Glyburide",
+    [
+     "Insulin glargine",
+     "Metformin",
+     "Acarbose"
+    ],
+    "Sulfonylureas make beta cells release insulin.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0540",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0380"
+  },
+  {
+   "id": "G0580",
+   "q": [
+    "Diabetes drug that lowers hepatic glucose output and can cause lactic acidosis",
+    "Metformin",
+    [
+     "Glipizide",
+     "Pioglitazone",
+     "Canagliflozin"
+    ],
+    "Avoid in severe kidney disease.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0544",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0381"
+  },
+  {
+   "id": "G0581",
+   "q": [
+    "Benign liver mass with a CENTRAL SCAR",
+    "Focal nodular hyperplasia",
+    [
+     "Hepatic adenoma",
+     "Hemangioma",
+     "Hepatocellular carcinoma"
+    ],
+    "No treatment needed.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0546",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0382"
+  },
+  {
+   "id": "G0582",
+   "q": [
+    "Benign liver mass linked to oral contraceptives that can rupture",
+    "Hepatic adenoma",
+    [
+     "Focal nodular hyperplasia",
+     "Simple cyst",
+     "Hemangioma"
+    ],
+    "Stop the estrogen.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0547",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0382"
+  },
+  {
+   "id": "G0583",
+   "q": [
+    "Most common malignancy found in the liver",
+    "Metastasis",
+    [
+     "Hepatocellular carcinoma",
+     "Cholangiocarcinoma",
+     "Angiosarcoma"
+    ],
+    "Usually several nodules, often from colon.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0548",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0383"
+  },
+  {
+   "id": "G0584",
+   "q": [
+    "Ascites with RAISED neck veins",
+    "Right heart failure",
+    [
+     "Cirrhosis",
+     "Nephrotic syndrome",
+     "Peritoneal cancer"
+    ],
+    "In cirrhosis the neck veins are usually flat.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0549",
+   "decks": [
+    "cardio"
+   ],
+   "src": "pair",
+   "ref": "D0384"
+  },
+  {
+   "id": "G0585",
+   "q": [
+    "Edema with heavy urine protein loss",
+    "Nephrotic syndrome",
+    [
+     "Cirrhosis",
+     "Heart failure",
+     "Allergic reaction"
+    ],
+    "Albumin is lost, not underproduced.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0550",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0385"
+  },
+  {
+   "id": "G0586",
+   "q": [
+    "Enzyme that turns a bruise GREEN",
+    "Heme oxygenase",
+    [
+     "Biliverdin reductase",
+     "Glucuronyl transferase",
+     "Ferrochelatase"
+    ],
+    "It makes biliverdin.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0552",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0386"
+  },
+  {
+   "id": "G0587",
+   "q": [
+    "Enzyme that is underactive in Gilbert syndrome",
+    "Glucuronyl transferase",
+    [
+     "Heme oxygenase",
+     "Biliverdin reductase",
+     "ALA synthase"
+    ],
+    "Unconjugated bilirubin rises with fasting.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0553",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0386"
+  },
+  {
+   "id": "G0588",
+   "q": [
+    "Attacks of abdominal pain, port-wine urine and neuropathy WITHOUT blisters",
+    "Acute intermittent porphyria",
+    [
+     "Porphyria cutanea tarda",
+     "Lead poisoning",
+     "Wilson disease"
+    ],
+    "Porphobilinogen deaminase deficiency.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0555",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0387"
+  },
+  {
+   "id": "G0589",
+   "q": [
+    "Painful big liver and ascites from hepatic vein clot",
+    "Budd-Chiari syndrome",
+    [
+     "Cirrhosis",
+     "Portal vein thrombosis",
+     "Hepatitis A"
+    ],
+    "Often due to polycythemia vera.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0455",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0388"
+  },
+  {
+   "id": "G0590",
+   "q": [
+    "Cell that lays down collagen in cirrhosis",
+    "Stellate cell",
+    [
+     "Kupffer cell",
+     "Hepatocyte",
+     "Cholangiocyte"
+    ],
+    "It lives in the space of Disse and stores vitamin A.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0410",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0388"
+  },
+  {
+   "id": "G0591",
+   "q": [
+    "Nutmeg liver with necrosis around CENTRAL veins",
+    "Right heart failure",
+    [
+     "Hemochromatosis",
+     "Hepatitis C",
+     "Primary biliary cholangitis"
+    ],
+    "Zone 3 suffers first.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0495",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0389"
+  },
+  {
+   "id": "G0592",
+   "q": [
+    "Zone 3 liver congestion with raised neck veins",
+    "Congestive hepatopathy",
+    [
+     "Budd-Chiari syndrome",
+     "Cirrhosis",
+     "Portal vein thrombosis"
+    ],
+    "Budd-Chiari spares the neck veins.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0495",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0390"
+  },
+  {
+   "id": "G0593",
+   "q": [
+    "Most common PATHOLOGIC lead point for childhood intussusception",
+    "Meckel diverticulum",
+    [
+     "Burkitt lymphoma",
+     "Colon polyp",
+     "Duplication cyst"
+    ],
+    "Suspect it when enema reduction fails.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0391"
+  },
+  {
+   "id": "G0594",
+   "q": [
+    "Child with palpable purpura on the legs, joint pain and intussusception",
+    "IgA vasculitis",
+    [
+     "Burkitt lymphoma",
+     "Meckel diverticulum",
+     "Hemolytic uremic syndrome"
+    ],
+    "Leukocytoclastic vasculitis.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0557",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0392"
+  },
+  {
+   "id": "G0595",
+   "q": [
+    "Low calcium, LOW phosphorus, high PTH",
+    "Vitamin D deficiency",
+    [
+     "Chronic kidney disease",
+     "Hypoparathyroidism",
+     "Primary hyperparathyroidism"
+    ],
+    "Healthy kidneys waste phosphate when PTH is high.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0178",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0393"
+  },
+  {
+   "id": "G0596",
+   "q": [
+    "Low calcium, HIGH phosphorus, high PTH",
+    "Chronic kidney disease",
+    [
+     "Vitamin D deficiency",
+     "Hypoparathyroidism",
+     "Primary hyperparathyroidism"
+    ],
+    "Failing kidneys keep phosphate.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0560",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0393"
+  },
+  {
+   "id": "G0597",
+   "q": [
+    "Low calcium, high phosphorus, LOW PTH after thyroid surgery",
+    "Hypoparathyroidism",
+    [
+     "Chronic kidney disease",
+     "Vitamin D deficiency",
+     "Primary hyperparathyroidism"
+    ],
+    "Watch for tetany.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0559",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0394"
+  },
+  {
+   "id": "G0598",
+   "q": [
+    "HIGH calcium, low phosphorus, high PTH",
+    "Primary hyperparathyroidism",
+    [
+     "Vitamin D deficiency",
+     "Chronic kidney disease",
+     "Hypoparathyroidism"
+    ],
+    "Usually a single adenoma.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0558",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0394"
+  },
+  {
+   "id": "G0599",
+   "q": [
+    "Teenager with new psychosis, tremor and abnormal liver tests: first test",
+    "Serum ceruloplasmin",
+    [
+     "Urine porphobilinogen",
+     "Serum ferritin",
+     "Serum lithium"
+    ],
+    "Wilson disease can start with psychiatric signs.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0476",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0395"
+  },
+  {
+   "id": "G0600",
+   "q": [
+    "Psychosis for over 6 months with a normal neurologic exam and normal liver tests",
+    "Schizophrenia",
+    [
+     "Wilson disease",
+     "Schizophreniform disorder",
+     "Delirium"
+    ],
+    "Six months separates it from schizophreniform disorder.",
+    0
+   ],
+   "system": "neuro",
+   "concept_id": "C0005",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0396"
+  },
+  {
+   "id": "G0601",
+   "q": [
+    "Hepcidin level in hereditary hemochromatosis",
+    "Low",
+    [
+     "High",
+     "Normal",
+     "Very high"
+    ],
+    "Low hepcidin leaves ferroportin open.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0437",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0397"
+  },
+  {
+   "id": "G0602",
+   "q": [
+    "Hepcidin level in anemia of chronic disease",
+    "High",
+    [
+     "Low",
+     "Undetectable",
+     "Normal"
+    ],
+    "IL-6 raises it, which locks iron in macrophages.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0177",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0397"
+  },
+  {
+   "id": "G0603",
+   "q": [
+    "Iron overload WITH microcytic anemia",
+    "Beta-thalassemia major",
+    [
+     "Hereditary hemochromatosis",
+     "Iron deficiency",
+     "Anemia of chronic disease"
+    ],
+    "From transfusions and ineffective erythropoiesis.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0176",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0398"
+  },
+  {
+   "id": "G0604",
+   "q": [
+    "Portosystemic veins that swell to form anorectal varices",
+    "Superior rectal to middle and inferior rectal",
+    [
+     "Paraumbilical to epigastric",
+     "Left gastric to azygos",
+     "Splenic to left renal"
+    ],
+    "The superior rectal vein belongs to the portal system.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0563",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0399"
+  },
+  {
+   "id": "G0605",
+   "q": [
+    "Vein squeezed between the SMA and the aorta",
+    "Left renal vein",
+    [
+     "Right renal vein",
+     "Portal vein",
+     "Left common iliac vein"
+    ],
+    "Hematuria and a left varicocele.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0562",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0400"
+  },
+  {
+   "id": "G0606",
+   "q": [
+    "Sinusitis and bronchiectasis with SITUS INVERSUS and normal growth",
+    "Primary ciliary dyskinesia",
+    [
+     "Cystic fibrosis",
+     "Selective IgA deficiency",
+     "Asthma"
+    ],
+    "Dynein arm defect.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0565",
+   "decks": [
+    "renal"
+   ],
+   "src": "pair",
+   "ref": "D0401"
+  },
+  {
+   "id": "G0607",
+   "q": [
+    "NASAL POLYPS in a child: test for",
+    "Cystic fibrosis",
+    [
+     "Seasonal allergy",
+     "HIV",
+     "Selective IgA deficiency"
+    ],
+    "Order a sweat chloride test.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0521",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0402"
+  },
+  {
+   "id": "G0608",
+   "q": [
+    "On abdominal CT, vessel just IN FRONT of the IVC at the liver hilum",
+    "Portal vein",
+    [
+     "Aorta",
+     "Azygos vein",
+     "Left renal vein"
+    ],
+    "Its pressure rises in cirrhosis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0567",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0403"
+  },
+  {
+   "id": "G0609",
+   "q": [
+    "Polio vaccine that gives strong INTESTINAL IgA",
+    "Live oral (Sabin)",
+    [
+     "Inactivated injected (Salk)",
+     "Both equally",
+     "Neither"
+    ],
+    "The live virus meets Peyer patches.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0569",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0404"
+  },
+  {
+   "id": "G0610",
+   "q": [
+    "Strongest environmental risk factor for pancreatic cancer",
+    "Smoking",
+    [
+     "Moderate alcohol",
+     "Coffee",
+     "Processed meat"
+    ],
+    "It roughly doubles the risk.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0412",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0405"
+  },
+  {
+   "id": "G0611",
+   "q": [
+    "Cancer site for which ALCOHOL is a major direct risk factor",
+    "Esophagus (squamous)",
+    [
+     "Pancreas",
+     "Bladder",
+     "Lung"
+    ],
+    "Also mouth, throat and liver.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0572",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0405"
+  },
+  {
+   "id": "G0612",
+   "q": [
+    "PAINLESS jaundice with a palpable gallbladder",
+    "Pancreatic head cancer",
+    [
+     "Acute cholangitis",
+     "Acute cholecystitis",
+     "Hepatitis A"
+    ],
+    "Courvoisier sign.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0412",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0406"
+  },
+  {
+   "id": "G0613",
+   "q": [
+    "Visual field defect from a pituitary macroadenoma",
+    "Bitemporal hemianopia",
+    [
+     "Homonymous hemianopia",
+     "Central scotoma",
+     "Binasal hemianopia"
+    ],
+    "Crossing nasal retinal fibers are compressed.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0332",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0407"
+  },
+  {
+   "id": "G0614",
+   "q": [
+    "Paralysis of UPWARD gaze from a pineal mass",
+    "Parinaud syndrome",
+    [
+     "Horner syndrome",
+     "Weber syndrome",
+     "Bitemporal hemianopia"
+    ],
+    "Dorsal midbrain compression.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0575",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0408"
+  },
+  {
+   "id": "G0615",
+   "q": [
+    "Best screening test for acromegaly",
+    "IGF-1",
+    [
+     "Random growth hormone",
+     "Prolactin",
+     "Cortisol"
+    ],
+    "Growth hormone is pulsatile; IGF-1 is steady.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0208",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0409"
+  },
+  {
+   "id": "G0616",
+   "q": [
+    "Why a pituitary stalk lesion RAISES prolactin",
+    "Loss of dopamine inhibition",
+    [
+     "Loss of TRH",
+     "Excess estrogen",
+     "Loss of cortisol"
+    ],
+    "The other anterior hormones fall.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0573",
+   "decks": [
+    "repro"
+   ],
+   "src": "pair",
+   "ref": "D0409"
+  },
+  {
+   "id": "G0617",
+   "q": [
+    "Fecal marker that is LOW in chronic pancreatitis",
+    "Elastase",
+    [
+     "Calprotectin",
+     "Occult blood",
+     "Bile acids"
+    ],
+    "Acinar cells have been lost.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0092",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0410"
+  },
+  {
+   "id": "G0618",
+   "q": [
+    "Organ that makes bile acids from cholesterol",
+    "Liver",
+    [
+     "Pancreas",
+     "Terminal ileum",
+     "Gallbladder"
+    ],
+    "Synthesis defects show as cholestasis in infancy.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0581",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0410"
+  },
+  {
+   "id": "G0619",
+   "q": [
+    "Low hepcidin with LOW ferritin",
+    "Iron deficiency",
+    [
+     "Hemochromatosis",
+     "Anemia of chronic disease",
+     "Lead poisoning"
+    ],
+    "In hemochromatosis ferritin is high.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0105",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0411"
+  },
+  {
+   "id": "G0620",
+   "q": [
+    "Child with sun rash, ataxia and NEUTRAL AMINO ACIDS in urine",
+    "Hartnup disease",
+    [
+     "Vitamin E deficiency",
+     "Friedreich ataxia",
+     "Cystinuria"
+    ],
+    "Tryptophan loss causes niacin deficiency.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0582",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0412"
+  },
+  {
+   "id": "G0621",
+   "q": [
+    "Tumor that causes pellagra by using up tryptophan",
+    "Carcinoid",
+    [
+     "Glucagonoma",
+     "Insulinoma",
+     "VIPoma"
+    ],
+    "Tryptophan goes to serotonin instead of niacin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0173",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0413"
+  },
+  {
+   "id": "G0622",
+   "q": [
+    "Where the stone LODGES in gallstone ileus",
+    "Terminal ileum",
+    [
+     "Duodenum",
+     "Common bile duct",
+     "Cystic duct"
+    ],
+    "The narrowest part of the small bowel.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0468",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0414"
+  },
+  {
+   "id": "G0623",
+   "q": [
+    "Where the stone usually ENTERS the bowel in gallstone ileus",
+    "Duodenum",
+    [
+     "Terminal ileum",
+     "Cecum",
+     "Stomach fundus"
+    ],
+    "Through a cholecystoduodenal fistula.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0583",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0414"
+  },
+  {
+   "id": "G0624",
+   "q": [
+    "AIR in the bile ducts with vomiting and a distended bowel",
+    "Gallstone ileus",
+    [
+     "Acute cholecystitis",
+     "Acute pancreatitis",
+     "Hepatic abscess"
+    ],
+    "Bowel gas reaches the ducts through a fistula.",
+    0
+   ],
+   "system": "gi",
+   "concept_id": "C0468",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0415"
+  },
+  {
+   "id": "G0625",
+   "q": [
+    "Liver cancer after vinyl chloride exposure",
+    "Angiosarcoma",
+    [
+     "Hemangioma",
+     "Hepatocellular carcinoma",
+     "Hepatoblastoma"
+    ],
+    "CD31 positive; also arsenic and Thorotrast.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0584",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0416"
+  },
+  {
+   "id": "G0626",
+   "q": [
+    "Most common BENIGN tumor of the liver",
+    "Cavernous hemangioma",
+    [
+     "Angiosarcoma",
+     "Hepatic adenoma",
+     "Focal nodular hyperplasia"
+    ],
+    "Usually found by chance.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0416",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0416"
+  },
+  {
+   "id": "G0627",
+   "q": [
+    "CD31-positive spindle cell tumor caused by HHV-8",
+    "Kaposi sarcoma",
+    [
+     "Angiosarcoma",
+     "Leiomyosarcoma",
+     "Melanoma"
+    ],
+    "Skin lesions in advanced HIV.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0376",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0417"
+  },
+  {
+   "id": "G0628",
+   "q": [
+    "Wilson disease drug that removes copper in URINE",
+    "Penicillamine",
+    [
+     "Zinc",
+     "Deferoxamine",
+     "Dimercaprol"
+    ],
+    "A chelator.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0586",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0418"
+  },
+  {
+   "id": "G0629",
+   "q": [
+    "Wilson disease drug that blocks copper ABSORPTION",
+    "Zinc",
+    [
+     "Penicillamine",
+     "Trientine",
+     "Deferasirox"
+    ],
+    "It induces metallothionein in gut cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0587",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0418"
+  },
+  {
+   "id": "G0630",
+   "q": [
+    "Gut cells killed first by ionizing radiation",
+    "Crypt cells",
+    [
+     "Smooth muscle cells",
+     "Myenteric neurons",
+     "Serosal cells"
+    ],
+    "The lining is renewed every 3-5 days.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0588",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0419"
+  },
+  {
+   "id": "G0631",
+   "q": [
+    "Cell type most RESISTANT to radiation",
+    "Cardiac myocyte",
+    [
+     "Intestinal crypt cell",
+     "Hair follicle cell",
+     "Spermatogonium"
+    ],
+    "Permanent cells do not divide.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0590",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0420"
+  },
+  {
+   "id": "G0632",
+   "q": [
+    "RIGIDITY, fever and very high CK days after starting haloperidol",
+    "Neuroleptic malignant syndrome",
+    [
+     "Serotonin syndrome",
+     "Anticholinergic toxicity",
+     "Malignant hyperthermia"
+    ],
+    "No clonus.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0592",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0421"
+  },
+  {
+   "id": "G0633",
+   "q": [
+    "Antidote for serotonin syndrome",
+    "Cyproheptadine",
+    [
+     "Dantrolene",
+     "Bromocriptine",
+     "Physostigmine"
+    ],
+    "5-HT2 antagonist.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0406",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0421"
+  },
+  {
+   "id": "G0634",
+   "q": [
+    "RIGIDITY within minutes of succinylcholine or sevoflurane",
+    "Malignant hyperthermia",
+    [
+     "Neuroleptic malignant syndrome",
+     "Serotonin syndrome",
+     "Acute dystonia"
+    ],
+    "RYR1 mutation.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0403",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0422"
+  },
+  {
+   "id": "G0635",
+   "q": [
+    "Drug that treats both malignant hyperthermia and neuroleptic malignant syndrome",
+    "Dantrolene",
+    [
+     "Cyproheptadine",
+     "Neostigmine",
+     "Flumazenil"
+    ],
+    "It blocks the ryanodine receptor.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0592",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0422"
+  },
+  {
+   "id": "G0636",
+   "q": [
+    "Antidote for ANTICHOLINERGIC delirium with hot, dry skin",
+    "Physostigmine",
+    [
+     "Dantrolene",
+     "Cyproheptadine",
+     "Atropine"
+    ],
+    "It enters the brain and raises acetylcholine.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0260",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0423"
+  },
+  {
+   "id": "G0637",
+   "q": [
+    "INDIRECT jaundice on day 3 in a healthy newborn",
+    "Physiologic jaundice",
+    [
+     "Biliary atresia",
+     "Dubin-Johnson syndrome",
+     "Neonatal hepatitis"
+    ],
+    "Glucuronyl transferase activity is low.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0593",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0424"
+  },
+  {
+   "id": "G0638",
+   "q": [
+    "Indirect jaundice peaking near 2 WEEKS in a thriving breastfed baby",
+    "Breast milk jaundice",
+    [
+     "Biliary atresia",
+     "Rh disease",
+     "Crigler-Najjar syndrome type I"
+    ],
+    "Beta-glucuronidase in milk recycles bilirubin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0594",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0425"
+  },
+  {
+   "id": "G0639",
+   "q": [
+    "ISLANDS of round cells with salt-and-pepper chromatin in the appendix",
+    "Carcinoid tumor",
+    [
+     "Leiomyoma",
+     "Desmoid tumor",
+     "Burkitt lymphoma"
+    ],
+    "Neuroendocrine cells.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0596",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0426"
+  },
+  {
+   "id": "G0640",
+   "q": [
+    "BUNDLES of spindle cells with cigar-shaped nuclei",
+    "Leiomyoma",
+    [
+     "Carcinoid tumor",
+     "Adenocarcinoma",
+     "Lymphoma"
+    ],
+    "Smooth muscle.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0271",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0426"
+  },
+  {
+   "id": "G0641",
+   "q": [
+    "Flushing and diarrhea from an ileal carcinoid mean spread to the",
+    "Liver",
+    [
+     "Lung only",
+     "Spleen",
+     "Mesentery only"
+    ],
+    "Before that, the liver clears serotonin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0173",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0427"
+  },
+  {
+   "id": "G0642",
+   "q": [
+    "Iron deficiency with NEGATIVE stool blood and bloating",
+    "Celiac disease",
+    [
+     "Ulcerative colitis",
+     "Colon cancer",
+     "Peptic ulcer"
+    ],
+    "Iron is absorbed in the duodenum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0117",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0428"
+  },
+  {
+   "id": "G0643",
+   "q": [
+    "Foul fatty diarrhea after drinking stream water",
+    "Giardiasis",
+    [
+     "Celiac disease",
+     "Cholera",
+     "Amebic colitis"
+    ],
+    "Pear-shaped trophozoites; treat with metronidazole or tinidazole.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0599",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0429"
+  },
+  {
+   "id": "G0644",
+   "q": [
+    "Flat villi in a long-term visitor to the TROPICS that improve with antibiotics",
+    "Tropical sprue",
+    [
+     "Celiac disease",
+     "Whipple disease",
+     "Crohn disease"
+    ],
+    "The whole small bowel is involved.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0601",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0430"
+  },
+  {
+   "id": "G0645",
+   "q": [
+    "Pain 30-60 minutes after MEALS, weight loss and widespread atherosclerosis",
+    "Chronic mesenteric ischemia",
+    [
+     "Acute mesenteric embolism",
+     "Biliary colic",
+     "Gastric ulcer"
+    ],
+    "Intestinal angina.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0602",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0431"
+  },
+  {
+   "id": "G0646",
+   "q": [
+    "Pain made worse by meals and relieved by acid suppression",
+    "Gastric ulcer",
+    [
+     "Chronic mesenteric ischemia",
+     "Duodenal ulcer",
+     "Achalasia"
+    ],
+    "Duodenal ulcer pain usually eases with food.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0123",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0432"
+  },
+  {
+   "id": "G0647",
+   "q": [
+    "Macrocytic anemia with high homocysteine and NORMAL methylmalonic acid",
+    "Folate deficiency",
+    [
+     "B12 deficiency",
+     "Copper deficiency",
+     "Pyridoxine deficiency"
+    ],
+    "No nerve damage.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0104",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0065"
+  },
+  {
+   "id": "G0648",
+   "q": [
+    "Synthesis that fails in folate deficiency",
+    "Thymidine",
+    [
+     "Heme",
+     "Globin",
+     "Glycine"
+    ],
+    "DNA replication stalls and cells grow large.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0104",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0433"
+  },
+  {
+   "id": "G0649",
+   "q": [
+    "PAS-positive foamy macrophages in the small bowel with joint pain",
+    "Whipple disease",
+    [
+     "Celiac disease",
+     "Sarcoidosis",
+     "Abetalipoproteinemia"
+    ],
+    "Tropheryma whipplei.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0605",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0434"
+  },
+  {
+   "id": "G0650",
+   "q": [
+    "Enterocytes filled with clear FAT vacuoles in an infant",
+    "Abetalipoproteinemia",
+    [
+     "Whipple disease",
+     "Celiac disease",
+     "Lactase deficiency"
+    ],
+    "Chylomicrons cannot be formed.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0442",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0435"
+  },
+  {
+   "id": "G0651",
+   "q": [
+    "PALE STOOLS and direct bilirubin in a 5-week-old",
+    "Biliary atresia",
+    [
+     "Breast milk jaundice",
+     "Gilbert syndrome",
+     "Physiologic jaundice"
+    ],
+    "Needs early surgery (Kasai).",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0595",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0436"
+  },
+  {
+   "id": "G0652",
+   "q": [
+    "Jaundice in the FIRST 24 HOURS of life",
+    "Hemolytic disease of the newborn",
+    [
+     "Physiologic jaundice",
+     "Breast milk jaundice",
+     "Biliary atresia"
+    ],
+    "Coombs positive; Rh or ABO mismatch.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0608",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0437"
+  },
+  {
+   "id": "G0653",
+   "q": [
+    "Harmless DIRECT hyperbilirubinemia with a black liver",
+    "Dubin-Johnson syndrome",
+    [
+     "Rotor syndrome",
+     "Gilbert syndrome",
+     "Crigler-Najjar syndrome"
+    ],
+    "Canalicular transporter defect.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0496",
+   "decks": [
+    "gi"
+   ],
+   "src": "pair",
+   "ref": "D0438"
+  },
+  {
+   "id": "G0654",
+   "q": [
+    "Bloody diarrhea, then anemia, LOW PLATELETS and kidney injury",
+    "Hemolytic uremic syndrome",
+    [
+     "Poststreptococcal glomerulonephritis",
+     "IgA nephropathy",
+     "Minimal change disease"
+    ],
+    "Shiga toxin.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0083",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0439"
+  },
+  {
+   "id": "G0655",
+   "q": [
+    "Cola-colored urine, edema and LOW C3 weeks after impetigo",
+    "Poststreptococcal glomerulonephritis",
+    [
+     "Hemolytic uremic syndrome",
+     "IgA nephropathy",
+     "Alport syndrome"
+    ],
+    "Platelets are normal.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0610",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pair",
+   "ref": "D0439"
+  },
+  {
+   "id": "G0656",
+   "q": [
+    "Schistocytes with LONG PT and low fibrinogen",
+    "Disseminated intravascular coagulation",
+    [
+     "Hemolytic uremic syndrome",
+     "Thrombotic thrombocytopenic purpura",
+     "Immune thrombocytopenia"
+    ],
+    "Clotting factors are used up.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0609",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0440"
+  },
+  {
+   "id": "G0657",
+   "q": [
+    "Pedigree: affected people in EVERY generation, both sexes",
+    "Autosomal dominant",
+    [
+     "Autosomal recessive",
+     "X-linked recessive",
+     "Mitochondrial"
+    ],
+    "Each child has a 50% risk.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0611",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0441"
+  },
+  {
+   "id": "G0658",
+   "q": [
+    "Pedigree: affected sons and daughters of UNAFFECTED parents",
+    "Autosomal recessive",
+    [
+     "Autosomal dominant",
+     "X-linked dominant",
+     "Mitochondrial"
+    ],
+    "Usual for enzyme defects.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0391",
+   "decks": [
+    "multi"
+   ],
+   "src": "pair",
+   "ref": "D0441"
+  },
+  {
+   "id": "G0659",
+   "q": [
+    "Inheritance pattern of hemophilia",
+    "X-linked recessive",
+    [
+     "Autosomal recessive",
+     "Autosomal dominant",
+     "Mitochondrial"
+    ],
+    "Carrier mothers, affected sons.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0483",
+   "decks": [
+    "blood"
+   ],
+   "src": "pair",
+   "ref": "D0442"
+  },
+  {
+   "id": "G0660",
+   "q": [
+    "Paralytic that competes with acetylcholine at the motor end plate",
+    "Rocuronium",
+    [
+     "Succinylcholine",
+     "Dantrolene",
+     "Baclofen"
+    ],
+    "Nondepolarizing blocker.",
+    1
+   ],
+   "system": "msk",
+   "concept_id": "C0614",
+   "decks": [
+    "msk"
+   ],
+   "src": "pair",
+   "ref": "D0443"
+  },
+  {
+   "id": "G0661",
+   "q": [
+    "Drug that reverses rocuronium by raising acetylcholine",
+    "Neostigmine",
+    [
+     "Dantrolene",
+     "Atropine",
+     "Succinylcholine"
+    ],
+    "Given with glycopyrrolate.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0260",
+   "decks": [
+    "neuro"
+   ],
+   "src": "pair",
+   "ref": "D0444"
+  },
+  {
+   "id": "G0662",
+   "q": [
+    "FIRST lab value to fall in iron deficiency",
+    "Ferritin",
+    [
+     "Mean corpuscular volume",
+     "Transferrin saturation",
+     "Hemoglobin"
+    ],
+    "Stores empty before anything else changes.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0105",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "106040-19"
+  },
+  {
+   "id": "G0663",
+   "q": [
+    "Artery that a midgut volvulus twists around",
+    "Superior mesenteric",
+    [
+     "Common hepatic",
+     "Inferior mesenteric",
+     "Left gastric"
+    ],
+    "Think of jejunum on the right side.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0071",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "22149-19"
+  },
+  {
+   "id": "G0664",
+   "q": [
+    "Ileal pouch tied to the umbilicus: true or false diverticulum?",
+    "True, with all wall layers",
+    [
+     "False, mucosa and submucosa only",
+     "False, mucosa only",
+     "True, serosa only"
+    ],
+    "The band is a vitelline duct remnant.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "328-19"
+  },
+  {
+   "id": "G0665",
+   "q": [
+    "CT mass in the pancreatic body with weight loss: most likely origin",
+    "Pancreatic duct cell",
+    [
+     "Pancreatic acinar cell",
+     "Hepatocyte",
+     "Beta cell"
+    ],
+    "Acinar cell cancer is rare.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0412",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "21994-19"
+  },
+  {
+   "id": "G0666",
+   "q": [
+    "Loop sits between 4 and 7 L with a scooped expiratory limb: pathology",
+    "Destroyed alveolar walls",
+    [
+     "Pulmonary fibrosis",
+     "Hyaline membranes",
+     "Compression atelectasis"
+    ],
+    "High volumes mean obstruction.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0427",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "487-19"
+  },
+  {
+   "id": "G0667",
+   "q": [
+    "Drinker with epigastric calcifications: cause of the diarrhea",
+    "Pancreatic enzyme deficiency",
+    [
+     "Alcohol blocking nutrient absorption",
+     "Bile salt malabsorption",
+     "Gluten sensitivity"
+    ],
+    "The calcifications point to the pancreas.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0092",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1547-19"
+  },
+  {
+   "id": "G0668",
+   "q": [
+    "Crohn disease and gallstones: the missing ingredient in bile",
+    "Bile acids",
+    [
+     "Cholesterol",
+     "Bilirubin",
+     "Bicarbonate"
+    ],
+    "The inflamed ileum loses them.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0449",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "412-19"
+  },
+  {
+   "id": "G0669",
+   "q": [
+    "CT arrow at a bowel loop in the groin with dilated bowel above it",
+    "Incarcerated hernia",
+    [
+     "Intestinal volvulus",
+     "Gallstone ileus",
+     "Malrotation"
+    ],
+    "Location decides it.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0467",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "19981-19"
+  },
+  {
+   "id": "G0670",
+   "q": [
+    "Orderly gastric glands inside an ileal pouch are an example of",
+    "Ectopia",
+    [
+     "Dysplasia",
+     "Anaplasia",
+     "Metaplasia"
+    ],
+    "Normal cells rule out dysplasia.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0470",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "321-19"
+  },
+  {
+   "id": "G0671",
+   "q": [
+    "Dead fat cells with calcium deposits in the mesentery: enzyme responsible",
+    "Lipase",
+    [
+     "Amylase",
+     "Pepsin",
+     "Lactase"
+    ],
+    "Leaks from an inflamed pancreas.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0198",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "439-19"
+  },
+  {
+   "id": "G0672",
+   "q": [
+    "Tea-colored watery stool, no gastric acid, better with octreotide: hormone",
+    "Vasoactive intestinal peptide",
+    [
+     "Cholecystokinin",
+     "Gastrin",
+     "Motilin"
+    ],
+    "Absent acid rules out gastrin.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0175",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1938-19"
+  },
+  {
+   "id": "G0673",
+   "q": [
+    "Spleen in alcoholic cirrhosis with varices shows",
+    "Congested red pulp",
+    [
+     "Expanded lymphoid follicles",
+     "Metastatic deposits",
+     "Histiocyte sheets"
+    ],
+    "The splenic vein drains into the portal vein.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0461",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "7214-19"
+  },
+  {
+   "id": "G0674",
+   "q": [
+    "Brain tumor: GFAP NEGATIVE, synaptophysin POSITIVE. Lineage?",
+    "Neuronal",
+    [
+     "Astrocytic",
+     "Ependymal",
+     "Oligodendroglial"
+    ],
+    "GFAP negative rules out glia.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0291",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "880-20"
+  },
+  {
+   "id": "G0675",
+   "q": [
+    "Thyroid nodule with high calcitonin and amyloid: gene event",
+    "RET activation",
+    [
+     "MEN1 inactivation",
+     "BRAF activation",
+     "p53 loss"
+    ],
+    "MEN1 is pituitary, parathyroid, pancreas.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0497",
+   "decks": [
+    "repro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1660-20"
+  },
+  {
+   "id": "G0676",
+   "q": [
+    "Drug to AVOID in a patient with gallstones and high triglycerides",
+    "Gemfibrozil",
+    [
+     "Ezetimibe",
+     "Fish oil",
+     "Atorvastatin"
+    ],
+    "It lowers bile acid synthesis.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0508",
+   "decks": [
+    "cardio",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "164-20"
+  },
+  {
+   "id": "G0677",
+   "q": [
+    "Emphysema at age 35 with family lung AND liver disease: pattern",
+    "Panacinar",
+    [
+     "Centriacinar",
+     "Paraseptal",
+     "Irregular"
+    ],
+    "Alpha-1 antitrypsin deficiency; lower lobes.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0519",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "491-20"
+  },
+  {
+   "id": "G0678",
+   "q": [
+    "More negative nasal potential with saline in cystic fibrosis comes from",
+    "More sodium absorption",
+    [
+     "Potassium loss from cells",
+     "More chloride secretion",
+     "More bicarbonate secretion"
+    ],
+    "Chloride is left behind on the surface.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0530",
+   "decks": [
+    "renal",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "804-20"
+  },
+  {
+   "id": "G0679",
+   "q": [
+    "Low fecal elastase and chymotrypsin: organ at fault",
+    "Pancreas",
+    [
+     "Right kidney",
+     "Liver",
+     "Jejunum"
+    ],
+    "Both are pancreatic enzymes.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0537",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1738-20"
+  },
+  {
+   "id": "G0680",
+   "q": [
+    "Phosphorus level in vitamin D deficiency from celiac disease",
+    "Low",
+    [
+     "High",
+     "Normal",
+     "Very high"
+    ],
+    "PTH makes healthy kidneys excrete it.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0178",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "981-20"
+  },
+  {
+   "id": "G0681",
+   "q": [
+    "Painless jaundice, 40 pack-years, 1-2 glasses of wine: main risk factor",
+    "Cigarettes",
+    [
+     "Alcohol",
+     "Hepatitis B",
+     "Red meat"
+    ],
+    "Alcohol matters through chronic pancreatitis.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0412",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "436-20"
+  },
+  {
+   "id": "G0682",
+   "q": [
+    "Mass rising from the sella on MRI: expected exam finding",
+    "Loss of both temporal fields",
+    [
+     "Facial droop",
+     "Upward gaze palsy",
+     "One-sided ataxia"
+    ],
+    "The chiasm sits just above the pituitary.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0332",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "7670-21"
+  },
+  {
+   "id": "G0683",
+   "q": [
+    "Fatty stools and pain after meals in a daily drinker with NO jaundice: defect",
+    "Low pancreatic enzyme output",
+    [
+     "Low bile acid synthesis",
+     "Low intrinsic factor",
+     "Flat villi"
+    ],
+    "Fecal elastase is low.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0092",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "14939-21"
+  },
+  {
+   "id": "G0684",
+   "q": [
+    "Gallstone ileus: narrowest point where the stone stops",
+    "Ileum",
+    [
+     "Duodenum",
+     "Jejunum",
+     "Common bile duct"
+    ],
+    "The duodenum is only the entry point.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0468",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1525-21"
+  },
+  {
+   "id": "G0685",
+   "q": [
+    "Cells hit FIRST after whole-body radiation",
+    "Intestinal crypt cells",
+    [
+     "Bladder epithelium",
+     "Renal tubule cells",
+     "Skeletal muscle"
+    ],
+    "Fastest turnover of the group.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0588",
+   "decks": [
+    "multi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "19080-21"
+  },
+  {
+   "id": "G0686",
+   "q": [
+    "Heartburn after stopping a long course of lansoprazole is caused by",
+    "Enlarged parietal cells",
+    [
+     "More somatostatin receptors",
+     "Mucosal atrophy",
+     "Less vagal tone"
+    ],
+    "High gastrin made them grow.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0182",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "14894-21"
+  },
+  {
+   "id": "G0687",
+   "q": [
+    "Haloperidol, lead-pipe rigidity, CK 75,000: antidote action",
+    "Blocks ryanodine receptor",
+    [
+     "Inhibits acetylcholinesterase",
+     "Blocks 5-HT2 receptors",
+     "Blocks D2 receptors"
+    ],
+    "Dantrolene relaxes the muscle directly.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0592",
+   "decks": [
+    "neuro",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "11676-21"
+  },
+  {
+   "id": "G0688",
+   "q": [
+    "Round-cell islands found by chance in a removed appendix: cell of origin",
+    "Neuroendocrine cell",
+    [
+     "Smooth muscle cell",
+     "Fibroblast",
+     "Endothelial cell"
+    ],
+    "Round cells in islands, not spindle bundles.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0596",
+   "decks": [
+    "gi",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "424-21"
+  },
+  {
+   "id": "G0689",
+   "q": [
+    "Child with dark urine and LOW PLATELETS after bloody diarrhea: expected lab",
+    "High indirect bilirubin",
+    [
+     "Positive Streptozyme",
+     "Positive Coombs test",
+     "Low fibrinogen"
+    ],
+    "Red cells are sheared by small clots.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0083",
+   "decks": [
+    "blood",
+    "traps"
+   ],
+   "src": "pick",
+   "ref": "1851-21"
+  },
+  {
+   "id": "G0690",
+   "q": [
+    "Usual age when a breastfed term infant needs an extra iron source",
+    "4-6 months",
+    [
+     "Birth",
+     "12 months",
+     "24 months"
+    ],
+    "Iron stores from birth run out.",
+    0
+   ],
+   "system": "blood",
+   "concept_id": "C0105",
+   "decks": [
+    "blood"
+   ],
+   "src": "core",
+   "ref": "C0105"
+  },
+  {
+   "id": "G0691",
+   "q": [
+    "Fibrous bands that cross the duodenum in malrotation",
+    "Ladd bands",
+    [
+     "Peyer patches",
+     "Meckel bands",
+     "Taeniae coli"
+    ],
+    "They tether the misplaced cecum.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0400",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0400"
+  },
+  {
+   "id": "G0692",
+   "q": [
+    "Embryonic duct that leaves a Meckel diverticulum",
+    "Vitelline duct",
+    [
+     "Urachus",
+     "Thyroglossal duct",
+     "Allantois"
+    ],
+    "It joins the yolk sac to the midgut.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0257",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0257"
+  },
+  {
+   "id": "G0693",
+   "q": [
+    "Tumor marker used to FOLLOW pancreatic cancer",
+    "CA 19-9",
+    [
+     "AFP",
+     "CA-125",
+     "PSA"
+    ],
+    "Not useful for screening.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0412",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0412"
+  },
+  {
+   "id": "G0694",
+   "q": [
+    "Lung volume that rises most in emphysema because of air trapping",
+    "Residual volume",
+    [
+     "Vital capacity",
+     "Inspiratory reserve volume",
+     "Tidal volume"
+    ],
+    "Total lung capacity rises too.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0427",
+   "decks": [
+    "renal"
+   ],
+   "src": "core",
+   "ref": "C0427"
+  },
+  {
+   "id": "G0695",
+   "q": [
+    "Two pancreatic functions lost in advanced chronic pancreatitis",
+    "Enzyme and insulin secretion",
+    [
+     "Bile acid and gastrin secretion",
+     "Pepsin and acid secretion",
+     "Renin and EPO secretion"
+    ],
+    "Fatty stools and diabetes.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0092",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0092"
+  },
+  {
+   "id": "G0696",
+   "q": [
+    "Bowel segment that reabsorbs bile acids",
+    "Terminal ileum",
+    [
+     "Duodenum",
+     "Jejunum",
+     "Ascending colon"
+    ],
+    "It also absorbs vitamin B12.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0449",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0449"
+  },
+  {
+   "id": "G0697",
+   "q": [
+    "Landmark that separates direct from indirect inguinal hernias",
+    "Inferior epigastric vessels",
+    [
+     "Femoral artery",
+     "Pubic tubercle",
+     "Umbilicus"
+    ],
+    "Indirect hernias pass lateral to them.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0467",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0467"
+  },
+  {
+   "id": "G0698",
+   "q": [
+    "Chemical process that forms chalky deposits in pancreatitis",
+    "Saponification",
+    [
+     "Glycosylation",
+     "Caseation",
+     "Lipid peroxidation"
+    ],
+    "Fatty acids bind calcium.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0198",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0198"
+  },
+  {
+   "id": "G0699",
+   "q": [
+    "Second messenger raised by vasoactive intestinal peptide in the gut",
+    "cAMP",
+    [
+     "cGMP",
+     "IP3",
+     "Nitric oxide"
+    ],
+    "It opens chloride channels.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0175",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0175"
+  },
+  {
+   "id": "G0700",
+   "q": [
+    "Why platelets are low in cirrhosis with a big spleen",
+    "Splenic sequestration",
+    [
+     "Antiplatelet antibodies",
+     "Small vessel clots",
+     "Vitamin K deficiency"
+    ],
+    "Low thrombopoietin adds to it.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0461",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0461"
+  },
+  {
+   "id": "G0701",
+   "q": [
+    "Two stains that identify neuroendocrine tumors",
+    "Synaptophysin and chromogranin",
+    [
+     "GFAP and S100",
+     "CD31 and CD34",
+     "Desmin and actin"
+    ],
+    "Used for carcinoid and small cell cancer.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0291",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0291"
+  },
+  {
+   "id": "G0702",
+   "q": [
+    "Cell of origin of medullary thyroid cancer",
+    "Parafollicular C cell",
+    [
+     "Follicular cell",
+     "Oxyphil cell",
+     "Chief cell"
+    ],
+    "It secretes calcitonin.",
+    1
+   ],
+   "system": "repro",
+   "concept_id": "C0497",
+   "decks": [
+    "repro"
+   ],
+   "src": "core",
+   "ref": "C0497"
+  },
+  {
+   "id": "G0703",
+   "q": [
+    "Nuclear receptor activated by fibrates",
+    "PPAR-alpha",
+    [
+     "PPAR-gamma",
+     "LXR",
+     "RXR only"
+    ],
+    "It raises lipoprotein lipase activity.",
+    1
+   ],
+   "system": "cardio",
+   "concept_id": "C0508",
+   "decks": [
+    "cardio"
+   ],
+   "src": "core",
+   "ref": "C0508"
+  },
+  {
+   "id": "G0704",
+   "q": [
+    "Enzyme left unchecked in alpha-1 antitrypsin deficiency",
+    "Neutrophil elastase",
+    [
+     "Trypsin",
+     "Collagenase",
+     "Lysozyme"
+    ],
+    "It destroys alveolar walls.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0519",
+   "decks": [
+    "renal"
+   ],
+   "src": "core",
+   "ref": "C0519"
+  },
+  {
+   "id": "G0705",
+   "q": [
+    "Channel that is overactive in cystic fibrosis airways",
+    "ENaC",
+    [
+     "CFTR",
+     "NKCC1",
+     "Aquaporin 2"
+    ],
+    "It draws sodium and water out of the mucus.",
+    1
+   ],
+   "system": "renal",
+   "concept_id": "C0530",
+   "decks": [
+    "renal"
+   ],
+   "src": "core",
+   "ref": "C0530"
+  },
+  {
+   "id": "G0706",
+   "q": [
+    "Adult bone disease from vitamin D deficiency",
+    "Osteomalacia",
+    [
+     "Osteoporosis",
+     "Paget disease",
+     "Osteopetrosis"
+    ],
+    "Osteoid is not mineralized.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0178",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0178"
+  },
+  {
+   "id": "G0707",
+   "q": [
+    "Retinal fibers that cross in the optic chiasm",
+    "Nasal",
+    [
+     "Temporal",
+     "Superior",
+     "Macular only"
+    ],
+    "They carry the temporal visual fields.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0332",
+   "decks": [
+    "neuro"
+   ],
+   "src": "core",
+   "ref": "C0332"
+  },
+  {
+   "id": "G0708",
+   "q": [
+    "X-ray clue that suggests gallstone ileus",
+    "Air in the biliary tree",
+    [
+     "Free air under the diaphragm",
+     "Coffee bean sign",
+     "Double bubble sign"
+    ],
+    "Known as pneumobilia.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0468",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0468"
+  },
+  {
+   "id": "G0709",
+   "q": [
+    "Type of DNA damage that makes ionizing radiation lethal to cells",
+    "Double-strand breaks",
+    [
+     "Pyrimidine dimers",
+     "Base deamination",
+     "Mismatch errors"
+    ],
+    "Dimers come from ultraviolet light.",
+    1
+   ],
+   "system": "multi",
+   "concept_id": "C0588",
+   "decks": [
+    "multi"
+   ],
+   "src": "core",
+   "ref": "C0588"
+  },
+  {
+   "id": "G0710",
+   "q": [
+    "How to prevent rebound acid when stopping a long-term PPI",
+    "Taper the dose",
+    [
+     "Stop abruptly",
+     "Add an NSAID",
+     "Double the dose"
+    ],
+    "Gives gastrin time to fall.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0182",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0182"
+  },
+  {
+   "id": "G0711",
+   "q": [
+    "Dopamine agonist used in neuroleptic malignant syndrome",
+    "Bromocriptine",
+    [
+     "Haloperidol",
+     "Metoclopramide",
+     "Cyproheptadine"
+    ],
+    "It counters D2 blockade.",
+    1
+   ],
+   "system": "neuro",
+   "concept_id": "C0592",
+   "decks": [
+    "neuro"
+   ],
+   "src": "core",
+   "ref": "C0592"
+  },
+  {
+   "id": "G0712",
+   "q": [
+    "Most common tumor of the appendix",
+    "Carcinoid",
+    [
+     "Adenocarcinoma",
+     "Lymphoma",
+     "Leiomyoma"
+    ],
+    "Usually at the tip, found by chance.",
+    1
+   ],
+   "system": "gi",
+   "concept_id": "C0596",
+   "decks": [
+    "gi"
+   ],
+   "src": "core",
+   "ref": "C0596"
+  },
+  {
+   "id": "G0713",
+   "q": [
+    "Organism behind most hemolytic uremic syndrome in children",
+    "E coli O157:H7",
+    [
+     "Salmonella Typhi",
+     "Campylobacter jejuni",
+     "Vibrio cholerae"
+    ],
+    "From undercooked beef or farm animals.",
+    1
+   ],
+   "system": "blood",
+   "concept_id": "C0083",
+   "decks": [
+    "blood"
+   ],
+   "src": "core",
+   "ref": "C0083"
   }
  ]
 }
