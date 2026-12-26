@@ -72,7 +72,9 @@
     if (goal) st.push([pct(100 * M.dedicated_unique / goal), M.bank ? 'of the remaining UWorld bank' : `of the ${goal.toLocaleString('en-US')} questions you plan`]);
     st.push([last.n, `questions ${isToday ? 'today' : 'on ' + fmt(last.date)}, ${pct(last.pct)} right`]);
     const top = T.filter(t => t.section === 'missed').slice(0, 7), ga = T.filter(t => t.section === 'gotaway').slice(0, 5);
-    const e = el(`<div class="strip">${st.map(([a, b]) => `<div><b>${a}</b><span>${esc(b)}</span></div>`).join('')}</div>
+    const aff = D.affirmations || [], n0 = new Date(), dayNo = Math.floor((n0.getTime() - n0.getTimezoneOffset() * 60000) / 864e5), a0 = aff.length ? aff[dayNo % aff.length] : null;
+    const hello = a0 ? `<div class="hello"><span class="cap">${n0.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</span><p>${esc(a0.t)}</p>${a0.c ? `<span class="small mute">${esc(a0.c)}</span>` : ''}</div>` : '';
+    const e = el(hello + `<div class="strip">${st.map(([a, b]) => `<div><b>${a}</b><span>${esc(b)}</span></div>`).join('')}</div>
       <div class="cols l">${sec('What you most need to understand', gapList(top, true) + `<p class="small" style="margin-top:10px"><a href="#weaknesses">All weaknesses</a></p>`)}
       <div>${sec('Why you miss questions', bars(R.why.slice(0, 5), R.misses, true) + (R.patterns[0] ? `<p class="say">${esc(R.patterns[0].text)}</p>` : ''))}
       ${ga.length ? sec('Right, but not solid', `<ul class="short">${ga.map(t => `<li><a href="${topicHref(t)}">${esc(t.title)}</a><span class="small mute">${esc(sys(t.system).short)}</span></li>`).join('')}</ul>`) : ''}</div></div>

@@ -129,3 +129,5 @@ table.t{width:100%;border-collapse:collapse;font-size:13px}
 }
 @media print{.tools,.subnav,nav.tabs,.ev{display:none}}
 .short li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-top:1px solid var(--line)}.short li:first-child{border-top:0;padding-top:0}.short a{text-decoration:none}.short a:hover{text-decoration:underline}
+.hello{max-width:860px;margin:14px auto 40px;text-align:center}.hello p{font-family:var(--serif);font-size:34px;line-height:1.25;letter-spacing:-.01em;margin:10px 0 8px;text-wrap:balance}
+@media (max-width:700px){.hello{margin:6px auto 28px}.hello p{font-size:26px}}
