@@ -1,0 +1,879 @@
+{
+ "about": "The Schedule tab only. Nothing else on the site, in the scripts or in the nightly update reads this file.",
+ "source": "Step 1 Study Schedule PDF, added 2026-12-25",
+ "days": [
+  {
+   "date": "2026-12-23",
+   "colors": [
+    "gi"
+   ],
+   "label": "GI",
+   "chapters": [
+    {
+     "book": "Gastroenterology",
+     "list": "Embryology, Oral Cavity, Esophagus, Stomach"
+    }
+   ],
+   "questions": 119,
+   "blocks": 3,
+   "uworld": "GI & Nutrition 119",
+   "hours": 11.3,
+   "cards": 813
+  },
+  {
+   "date": "2026-12-24",
+   "colors": [
+    "gi"
+   ],
+   "label": "GI",
+   "chapters": [
+    {
+     "book": "Gastroenterology",
+     "list": "Liver, Biliary System, Pancreas, Small Intestine"
+    }
+   ],
+   "questions": 118,
+   "blocks": 3,
+   "uworld": "GI & Nutrition 118",
+   "hours": 11.3,
+   "cards": 813
+  },
+  {
+   "date": "2026-12-25",
+   "colors": [
+    "gi",
+    "repro"
+   ],
+   "label": "GI → Repro",
+   "chapters": [
+    {
+     "book": "Gastroenterology",
+     "list": "Large Intestine, Hernias"
+    },
+    {
+     "book": "Reproduction",
+     "list": "Fetal Development, Pregnancy and Menstruation"
+    }
+   ],
+   "questions": 116,
+   "blocks": 3,
+   "uworld": "GI & Nutrition 59 · Female Repro & Breast 23 · Male Repro 15 · Pregnancy 19",
+   "hours": 11.2,
+   "cards": 833
+  },
+  {
+   "date": "2026-12-26",
+   "colors": [
+    "repro",
+    "endo"
+   ],
+   "label": "Repro → Endo",
+   "chapters": [
+    {
+     "book": "Reproduction",
+     "list": "Pathologies of Pregnancy, Female Pathology, Male Pathology, Pharmacology"
+    },
+    {
+     "book": "Endocrinology",
+     "list": "Fundamental Principles"
+    }
+   ],
+   "questions": 143,
+   "blocks": 4,
+   "uworld": "Female Repro & Breast 47 · Male Repro 29 · Pregnancy 39 · Endocrine 28",
+   "hours": 13.8,
+   "cards": 1080
+  },
+  {
+   "date": "2026-12-27",
+   "colors": [
+    "endo"
+   ],
+   "label": "Endo",
+   "chapters": [
+    {
+     "book": "Endocrinology",
+     "list": "Hypothalamus, Anterior and Posterior Pituitary, Thyroid, Parathyroids"
+    }
+   ],
+   "questions": 111,
+   "blocks": 3,
+   "uworld": "Endocrine 111",
+   "hours": 11.2,
+   "cards": 907
+  },
+  {
+   "date": "2026-12-28",
+   "colors": [
+    "endo",
+    "cardio"
+   ],
+   "label": "Endo → Cardio",
+   "chapters": [
+    {
+     "book": "Endocrinology",
+     "list": "Adrenal Glands, Pancreas"
+    },
+    {
+     "book": "Cardiology",
+     "list": "Embryology, Anatomy, Vascular System"
+    }
+   ],
+   "questions": 100,
+   "blocks": 3,
+   "uworld": "Endocrine 56 · Cardiovascular 44",
+   "hours": 9.9,
+   "cards": 668
+  },
+  {
+   "date": "2026-12-29",
+   "colors": [
+    "cardio"
+   ],
+   "label": "Cardio",
+   "chapters": [
+    {
+     "book": "Cardiology",
+     "list": "Cardiac Parameters of Physiologic Function, Cardiac Function and Venous Return Curves, Pressure-Volume Loops, Vasodilation and Vasoconstriction, Pressure and Flow Physiology, Cardiac Cycle, RAAS"
+    }
+   ],
+   "questions": 102,
+   "blocks": 3,
+   "uworld": "Cardiovascular 102",
+   "hours": 9.8,
+   "cards": 500
+  },
+  {
+   "date": "2026-12-30",
+   "colors": [
+    "cardio"
+   ],
+   "label": "Cardio",
+   "chapters": [
+    {
+     "book": "Cardiology",
+     "list": "Exercise Physiology, Cardiac Conductive Physiology, Antiarrhythmics, Atrial Arrhythmias, Ventricular Arrhythmias, Conduction Blocks, Heart Failure"
+    }
+   ],
+   "questions": 102,
+   "blocks": 3,
+   "uworld": "Cardiovascular 102",
+   "hours": 9.8,
+   "cards": 500
+  },
+  {
+   "date": "2026-12-31",
+   "colors": [
+    "cardio"
+   ],
+   "label": "Cardio",
+   "chapters": [
+    {
+     "book": "Cardiology",
+     "list": "Cardiomyopathy, Aortic Disease, Valvular Disease, Acyanotic Congenital Heart Defects, Cyanotic Congenital Heart Defects, Stable Angina and Atherosclerosis, Myocardial Infarction"
+    }
+   ],
+   "questions": 102,
+   "blocks": 3,
+   "uworld": "Cardiovascular 102",
+   "hours": 9.8,
+   "cards": 500
+  },
+  {
+   "date": "2027-01-01",
+   "colors": [
+    "cardio",
+    "resp"
+   ],
+   "label": "Cardio → Resp",
+   "chapters": [
+    {
+     "book": "Cardiology",
+     "list": "Peripheral Venous and Arterial Disease, Hypertension, Pericardial Disease, Shock"
+    },
+    {
+     "book": "Pulmonology",
+     "list": "Intro to the Respiratory System, Air Physiology"
+    }
+   ],
+   "questions": 122,
+   "blocks": 4,
+   "uworld": "Cardiovascular 58 · Pulm & Critical Care 64",
+   "hours": 11.2,
+   "cards": 631
+  },
+  {
+   "date": "2027-01-02",
+   "colors": [
+    "resp"
+   ],
+   "label": "Resp",
+   "chapters": [
+    {
+     "book": "Pulmonology",
+     "list": "Blood Physiology, Lung Pathology Fundamentals, Obstructive Lung Disease, Restrictive Lung Disease"
+    }
+   ],
+   "questions": 127,
+   "blocks": 4,
+   "uworld": "Pulm & Critical Care 127",
+   "hours": 11.4,
+   "cards": 692
+  },
+  {
+   "date": "2027-01-03",
+   "colors": [
+    "resp",
+    "renal"
+   ],
+   "label": "Resp → Renal",
+   "chapters": [
+    {
+     "book": "Pulmonology",
+     "list": "Lung Cancer, Lung Pathology Special Topics"
+    },
+    {
+     "book": "Nephrology",
+     "list": "Anatomy & Embryology, Fluid & Filtration Physiology, Nephron Transporters"
+    }
+   ],
+   "questions": 108,
+   "blocks": 3,
+   "uworld": "Pulm & Critical Care 63 · Renal & Electrolytes 45",
+   "hours": 10.4,
+   "cards": 686
+  },
+  {
+   "date": "2027-01-04",
+   "colors": [
+    "renal"
+   ],
+   "label": "Renal",
+   "chapters": [
+    {
+     "book": "Nephrology",
+     "list": "RAAS, Electrolytes, Acid-Base Physiology, Pathology Diagnostics, Nephrotic Syndromes, Nephritic Syndromes"
+    }
+   ],
+   "questions": 89,
+   "blocks": 3,
+   "uworld": "Renal & Electrolytes 89",
+   "hours": 9.5,
+   "cards": 680
+  },
+  {
+   "date": "2027-01-05",
+   "colors": [
+    "renal",
+    "micro"
+   ],
+   "label": "Renal → Immuno",
+   "chapters": [
+    {
+     "book": "Nephrology",
+     "list": "Nephrolithiasis, Urinary Incontinence, Kidney Injury, Inflammatory Conditions & Malignancy, Cystic Kidney Disease, Renal Pharmacology"
+    },
+    {
+     "book": "Immunology",
+     "list": "Lymphoid Tissue"
+    }
+   ],
+   "questions": 97,
+   "blocks": 3,
+   "uworld": "Renal & Electrolytes 89 · Allergy & Immunology 8",
+   "hours": 10.3,
+   "cards": 743
+  },
+  {
+   "date": "2027-01-06",
+   "colors": [
+    "micro"
+   ],
+   "label": "Immuno",
+   "chapters": [
+    {
+     "book": "Immunology",
+     "list": "Innate vs Adaptive Immunity, Inflammatory Response, Cytokines, T-cells, B-cells, Antibodies, Complement, Vaccinations, Immunodeficiency Syndromes, Hypersensitivities, Blood Transfusion Reactions, Transplant Rejection"
+    }
+   ],
+   "questions": 96,
+   "blocks": 3,
+   "uworld": "Allergy & Immunology 96",
+   "hours": 11.1,
+   "cards": 759
+  },
+  {
+   "date": "2027-01-07",
+   "colors": [
+    "exam"
+   ],
+   "label": "CBSE #1",
+   "title": "School CBSE #1",
+   "note": "School-provided CBSE. Review misses in the evening. Anki due reviews only."
+  },
+  {
+   "date": "2027-01-08",
+   "colors": [
+    "micro"
+   ],
+   "label": "Micro",
+   "chapters": [
+    {
+     "book": "Microbiology",
+     "list": "Fundamentals of Bacteriology, Bacterial Genetics, Bacterial Toxins, Staphylococcus, Streptococcus, Enterococcus and Bacillus, Clostridium, Mycobacteria, Non-Spore-Forming GP Bacilli, Lactose-Fermenting GN Bacilli, Non-Lactose-Fermenting GN Bacilli, GN Curved Rods, GN Diplococci"
+    }
+   ],
+   "questions": 100,
+   "blocks": 3,
+   "uworld": "Infectious Diseases 90 · Micro (Gen Principles) 10",
+   "hours": 11.2,
+   "cards": 1315
+  },
+  {
+   "date": "2027-01-09",
+   "colors": [
+    "micro"
+   ],
+   "label": "Micro",
+   "chapters": [
+    {
+     "book": "Microbiology",
+     "list": "GN Coccobacilli, Spirochetes, Atypical Bacteria, Dimorphic Mycosis, Opportunistic Mycosis, Tinea, GI Protozoa, Systemic Protozoa, Nematodes, Cestodes, Trematodes, Ectoparasites, Approach to Virology"
+    }
+   ],
+   "questions": 100,
+   "blocks": 3,
+   "uworld": "Infectious Diseases 90 · Micro (Gen Principles) 10",
+   "hours": 11.2,
+   "cards": 1315
+  },
+  {
+   "date": "2027-01-10",
+   "colors": [
+    "micro"
+   ],
+   "label": "Micro",
+   "chapters": [
+    {
+     "book": "Microbiology",
+     "list": "Basics of Virology, Positive-sense RNA Viruses, Negative-sense RNA Viruses, dsRNA Viruses, DNA Viruses, Cardiorespiratory Infections, Infectious Neuropathology, Infectious Dermatologic Disease, Opportunistic Infections, Antibiotics, Antifungals, Antiparasitics, Antivirals"
+    }
+   ],
+   "questions": 99,
+   "blocks": 3,
+   "uworld": "Infectious Diseases 89 · Micro (Gen Principles) 10",
+   "hours": 11.1,
+   "cards": 1315
+  },
+  {
+   "date": "2027-01-11",
+   "colors": [
+    "path"
+   ],
+   "label": "Path/Pharm",
+   "chapters": [
+    {
+     "book": "Pathology (Principles)",
+     "list": "Inflammatory Response, Cellular Injury & Neoplasia"
+    },
+    {
+     "book": "Pharmacology (Principles)",
+     "list": "Pharmacodynamics, Pharmacokinetics, Autonomic System"
+    }
+   ],
+   "questions": 97,
+   "blocks": 3,
+   "uworld": "Path (Gen Principles) 38 · Pharm (Gen Principles) 34 · Poisoning & Env Exposure 25",
+   "hours": 12.0,
+   "cards": 1340
+  },
+  {
+   "date": "2027-01-12",
+   "colors": [
+    "path",
+    "heme"
+   ],
+   "label": "Path/Pharm → Heme/Onc",
+   "chapters": [
+    {
+     "book": "Pharmacology (Principles)",
+     "list": "Side Effects and Toxins"
+    },
+    {
+     "book": "Heme/Onc",
+     "list": "Embryology, Blood Cells, Microcytic Anemia"
+    }
+   ],
+   "questions": 88,
+   "blocks": 3,
+   "uworld": "Pharm (Gen Principles) 11 · Poisoning & Env Exposure 8 · Heme & Onc 69",
+   "hours": 10.1,
+   "cards": 977
+  },
+  {
+   "date": "2027-01-13",
+   "colors": [
+    "heme"
+   ],
+   "label": "Heme/Onc",
+   "chapters": [
+    {
+     "book": "Heme/Onc",
+     "list": "Normocytic Anemia, Macrocytic Anemia, Platelets, Coagulation and Fibrinolysis"
+    }
+   ],
+   "questions": 93,
+   "blocks": 3,
+   "uworld": "Heme & Onc 93",
+   "hours": 10.4,
+   "cards": 992
+  },
+  {
+   "date": "2027-01-14",
+   "colors": [
+    "exam"
+   ],
+   "label": "NBME",
+   "title": "Practice exam: NBME",
+   "note": "Full timed NBME, then review every question. Anki due reviews only."
+  },
+  {
+   "date": "2027-01-15",
+   "colors": [
+    "heme",
+    "msk"
+   ],
+   "label": "Heme/Onc → MSK/Derm",
+   "chapters": [
+    {
+     "book": "Heme/Onc",
+     "list": "Principles of Oncology & Therapeutics, Leukemias and Lymphomas, Plasma Cell Dyscrasias & Myeloproliferative"
+    },
+    {
+     "book": "Musculoskeletal",
+     "list": "Skeletal Muscle, Non-Rheumatologic Diseases"
+    }
+   ],
+   "questions": 91,
+   "blocks": 3,
+   "uworld": "Heme & Onc 69 · Rheum/Ortho & Sports 22",
+   "hours": 10.5,
+   "cards": 1007
+  },
+  {
+   "date": "2027-01-16",
+   "colors": [
+    "msk"
+   ],
+   "label": "MSK/Derm",
+   "chapters": [
+    {
+     "book": "Musculoskeletal",
+     "list": "Rheumatologic Diseases, Seronegative Spondyloarthritis, Primary Bone Tumors, Vasculitides, Spine, Brachial Plexus Nerves & Lesions, Shoulder & Elbow, Wrist & Hand, Lower Extremity Nerves, Hip & Knee"
+    }
+   ],
+   "questions": 108,
+   "blocks": 3,
+   "uworld": "Rheum/Ortho & Sports 108",
+   "hours": 13.3,
+   "cards": 1313
+  },
+  {
+   "date": "2027-01-17",
+   "colors": [
+    "msk"
+   ],
+   "label": "MSK/Derm",
+   "chapters": [
+    {
+     "book": "Musculoskeletal",
+     "list": "Foot & Ankle, Childhood MSK Pathology, Pharmacology"
+    },
+    {
+     "book": "Dermatology",
+     "list": "General Principles, Infectious Diseases of the Skin, Inflammatory Diseases of the Skin, Malignant Skin Disorders"
+    }
+   ],
+   "questions": 113,
+   "blocks": 3,
+   "uworld": "Rheum/Ortho & Sports 32 · Dermatology 81",
+   "hours": 12.4,
+   "cards": 1091
+  },
+  {
+   "date": "2027-01-18",
+   "colors": [
+    "msk",
+    "cns"
+   ],
+   "label": "MSK/Derm → CNS/Psych",
+   "chapters": [
+    {
+     "book": "Dermatology",
+     "list": "Additional Dermatologic Disorders"
+    },
+    {
+     "book": "Neurology",
+     "list": "Embryology, Cellular Function, Ascending Spinal Cord Tracts, Descending Spinal Cord Tracts, Brainstem Anatomy, Cerebral Cortex"
+    }
+   ],
+   "questions": 126,
+   "blocks": 4,
+   "uworld": "Dermatology 20 · Nervous System 106",
+   "hours": 11.3,
+   "cards": 548
+  },
+  {
+   "date": "2027-01-19",
+   "colors": [
+    "cns"
+   ],
+   "label": "CNS/Psych",
+   "chapters": [
+    {
+     "book": "Neurology",
+     "list": "Radiculopathy, Spinal Cord Syndromes, Invasive Spinal Cord Disease, Demyelinating Disease, Conduction Physiology, Neuromuscular Junction, Pediatric Brain Tumors"
+    }
+   ],
+   "questions": 124,
+   "blocks": 4,
+   "uworld": "Nervous System 124",
+   "hours": 10.9,
+   "cards": 436
+  },
+  {
+   "date": "2027-01-20",
+   "colors": [
+    "cns"
+   ],
+   "label": "CNS/Psych",
+   "chapters": [
+    {
+     "book": "Neurology",
+     "list": "Adult Primary Brain Tumors, Ischemic CVA, Aneurysms & Intracranial Hemorrhage, Cerebellum and Ventricles, Diencephalon, Basal Ganglia, Dementia"
+    }
+   ],
+   "questions": 124,
+   "blocks": 4,
+   "uworld": "Nervous System 124",
+   "hours": 10.9,
+   "cards": 436
+  },
+  {
+   "date": "2027-01-21",
+   "colors": [
+    "exam"
+   ],
+   "label": "CBSE #2",
+   "title": "School CBSE #2",
+   "note": "School-provided CBSE. Review misses in the evening. Anki due reviews only."
+  },
+  {
+   "date": "2027-01-22",
+   "colors": [
+    "cns"
+   ],
+   "label": "CNS/Psych",
+   "chapters": [
+    {
+     "book": "Neurology",
+     "list": "Headache, Seizures, Traumatic Brain Injuries"
+    },
+    {
+     "book": "Psychiatry",
+     "list": "Neurotransmitters in Psychiatric Disease, Psychology, Developmental Disorders, Memory, Dissociation, Orientation"
+    }
+   ],
+   "questions": 124,
+   "blocks": 4,
+   "uworld": "Nervous System 53 · Psych/Behavioral 71",
+   "hours": 11.1,
+   "cards": 525
+  },
+  {
+   "date": "2027-01-23",
+   "colors": [
+    "cns"
+   ],
+   "label": "CNS/Psych",
+   "chapters": [
+    {
+     "book": "Psychiatry",
+     "list": "Anxiety, Trauma, Stress Disorders, Personality Disorders, Psychotic and Mood Disorders, Sleep and Psychosomatic Conditions, Substance Misuse, Pharmacology"
+    }
+   ],
+   "questions": 107,
+   "blocks": 3,
+   "uworld": "Psych/Behavioral 107",
+   "hours": 9.9,
+   "cards": 507
+  },
+  {
+   "date": "2027-01-24",
+   "colors": [
+    "hn",
+    "biochem"
+   ],
+   "label": "H&N → Biochem",
+   "chapters": [
+    {
+     "book": "Neurology (H&N)",
+     "list": "Neuro: Cranial Nerves 1-6, Neuro: Cranial Nerves 7-12, Neuro: Vision, Neuro: Auditory Sensation, Neuro: Vertigo"
+    },
+    {
+     "book": "Biochemistry",
+     "list": "Cell Biology, Lysosomal Storage Diseases, Connective Tissue, Energy Production, Carbohydrates"
+    }
+   ],
+   "questions": 97,
+   "blocks": 3,
+   "uworld": "ENT 40 · Ophthalmology 31 · Biochem (Gen Principles) 26",
+   "hours": 11.9,
+   "cards": 1067
+  },
+  {
+   "date": "2027-01-25",
+   "colors": [
+    "biochem",
+    "genetics"
+   ],
+   "label": "Biochem → Genetics",
+   "chapters": [
+    {
+     "book": "Biochemistry",
+     "list": "One-Carbon Metabolism, Oxidative Stress, Glycogen, Lipid Metabolism, Protein Metabolism, Porphyrias, Vitamins"
+    },
+    {
+     "book": "Genetics",
+     "list": "DNA Structure, DNA Replication, Transcription, Translation, DNA Mutations, Damage, Repair"
+    }
+   ],
+   "questions": 61,
+   "blocks": 2,
+   "uworld": "Biochem (Gen Principles) 36 · Genetics (Gen Principles) 25",
+   "hours": 10.9,
+   "cards": 1404
+  },
+  {
+   "date": "2027-01-26",
+   "colors": [
+    "genetics",
+    "biostats"
+   ],
+   "label": "Genetics → Biostats",
+   "chapters": [
+    {
+     "book": "Genetics",
+     "list": "Mitosis, Meiosis, Cell Cycle, Laboratory Techniques, Basics of Clinical Genetics, High Yield Genetic Disorders"
+    },
+    {
+     "book": "Biostatistics",
+     "list": "Research Study Designs, Bias and Study Errors, Risk Quantification, Diagnostic Tests"
+    }
+   ],
+   "questions": 129,
+   "blocks": 4,
+   "uworld": "Genetics (Gen Principles) 34 · Biostats & Epi 79 · Misc (Multisystem) 16",
+   "hours": 11.7,
+   "cards": 564
+  },
+  {
+   "date": "2027-01-27",
+   "colors": [
+    "biostats"
+   ],
+   "label": "Biostats",
+   "chapters": [
+    {
+     "book": "Biostatistics",
+     "list": "Statistical Distributions, Statistical Testing"
+    },
+    {
+     "book": "Public Health Sciences",
+     "list": "Ethics, Communication & Interpersonal Skills, Delivering Care, Safety, Practice Questions"
+    }
+   ],
+   "questions": 151,
+   "blocks": 4,
+   "uworld": "Biostats & Epi 39 · Misc (Multisystem) 8 · Social Sciences / Ethics 104",
+   "hours": 11.3,
+   "cards": 91
+  },
+  {
+   "date": "2027-01-28",
+   "colors": [
+    "exam"
+   ],
+   "label": "Free 120",
+   "title": "Free 120 (NBME)",
+   "note": "Full timed Free 120 under test conditions. Review every question."
+  },
+  {
+   "date": "2027-01-29",
+   "colors": [
+    "review"
+   ],
+   "label": "HY review",
+   "title": "High-yield review 1",
+   "note": "UW incorrects + marked from weakest 3 systems on the Free 120/CBSEs. Anki: filtered deck of lapsed cards."
+  },
+  {
+   "date": "2027-01-30",
+   "colors": [
+    "review"
+   ],
+   "label": "HY review",
+   "title": "High-yield review 2",
+   "note": "Rapid pass of highest-yield concepts: micro bugs/drugs, pharm side effects, biostats formulas, immunodeficiencies."
+  },
+  {
+   "date": "2027-01-31",
+   "colors": [
+    "review"
+   ],
+   "label": "Light day",
+   "title": "Light day / rest",
+   "note": "Half day max: Anki due reviews + skim your own notes. Confirm test center, ID, snacks. Sleep early."
+  },
+  {
+   "date": "2027-02-01",
+   "colors": [
+    "step"
+   ],
+   "label": "STEP 1",
+   "title": "STEP 1 EXAM",
+   "note": "Light breakfast, arrive early, trust the work."
+  }
+ ],
+ "blocks": [
+  {
+   "color": "gi",
+   "name": "GI",
+   "dates": "Dec 23 – Dec 25",
+   "chapters": 10,
+   "cards": 2032,
+   "questions": 296
+  },
+  {
+   "color": "repro",
+   "name": "Reproductive",
+   "dates": "Dec 25 – Dec 26",
+   "chapters": 6,
+   "cards": 1280,
+   "questions": 172
+  },
+  {
+   "color": "endo",
+   "name": "Endocrine",
+   "dates": "Dec 26 – Dec 28",
+   "chapters": 7,
+   "cards": 1588,
+   "questions": 195
+  },
+  {
+   "color": "cardio",
+   "name": "Cardiovascular",
+   "dates": "Dec 28 – Jan 1",
+   "chapters": 28,
+   "cards": 2000,
+   "questions": 408
+  },
+  {
+   "color": "resp",
+   "name": "Respiratory",
+   "dates": "Jan 1 – Jan 3",
+   "chapters": 8,
+   "cards": 1383,
+   "questions": 254
+  },
+  {
+   "color": "renal",
+   "name": "Renal",
+   "dates": "Jan 3 – Jan 5",
+   "chapters": 15,
+   "cards": 1700,
+   "questions": 223
+  },
+  {
+   "color": "micro",
+   "name": "Immuno + Micro",
+   "dates": "Jan 5 – Jan 10",
+   "chapters": 52,
+   "cards": 4766,
+   "questions": 403
+  },
+  {
+   "color": "path",
+   "name": "Intro Path + Pharm",
+   "dates": "Jan 11 – Jan 12",
+   "chapters": 6,
+   "cards": 1572,
+   "questions": 116
+  },
+  {
+   "color": "heme",
+   "name": "Heme/Onc",
+   "dates": "Jan 12 – Jan 15",
+   "chapters": 10,
+   "cards": 2481,
+   "questions": 231
+  },
+  {
+   "color": "msk",
+   "name": "MSK + Derm",
+   "dates": "Jan 15 – Jan 18",
+   "chapters": 20,
+   "cards": 2840,
+   "questions": 263
+  },
+  {
+   "color": "cns",
+   "name": "CNS + Psych",
+   "dates": "Jan 18 – Jan 23",
+   "chapters": 33,
+   "cards": 2277,
+   "questions": 585
+  },
+  {
+   "color": "hn",
+   "name": "Head & Neck",
+   "dates": "Jan 24",
+   "chapters": 5,
+   "cards": 311,
+   "questions": 71
+  },
+  {
+   "color": "biochem",
+   "name": "Biochem",
+   "dates": "Jan 24 – Jan 25",
+   "chapters": 12,
+   "cards": 1813,
+   "questions": 62
+  },
+  {
+   "color": "genetics",
+   "name": "Genetics",
+   "dates": "Jan 25 – Jan 26",
+   "chapters": 7,
+   "cards": 809,
+   "questions": 59
+  },
+  {
+   "color": "biostats",
+   "name": "Biostats + Ethics",
+   "dates": "Jan 26 – Jan 27",
+   "chapters": 11,
+   "cards": 193,
+   "questions": 246
+  }
+ ],
+ "blocks_note": "Micro's 3,944 cards are weighted at half when sizing days. Head & Neck uses Neuro's cranial nerve, vision, auditory and vertigo chapters.",
+ "tips_title": "If a day runs long",
+ "tips": [
+  "Protect UWorld first. Shorten the card pass before you cut questions: skip the filtered deck on chapters you already know cold.",
+  "Carry unfinished UW to the next exam day's evening (after the review) rather than stacking it onto a content day.",
+  "Big card days (Dec 26, Jan 8–11, Jan 16, Jan 25): read the Claude sheet first and only drill the cards you fail.",
+  "After each exam, add its 2–3 weakest systems to the Jan 29–30 review list.",
+  "If a practice score drops two weeks in a row, sleep and a lighter day beat more volume."
+ ]
+}

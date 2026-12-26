@@ -131,3 +131,18 @@ table.t{width:100%;border-collapse:collapse;font-size:13px}
 .short li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-top:1px solid var(--line)}.short li:first-child{border-top:0;padding-top:0}.short a{text-decoration:none}.short a:hover{text-decoration:underline}
 .hello{max-width:860px;margin:14px auto 40px;text-align:center}.hello p{font-family:var(--serif);font-size:34px;line-height:1.25;letter-spacing:-.01em;margin:10px 0 8px;text-wrap:balance}
 @media (max-width:700px){.hello{margin:6px auto 28px}.hello p{font-size:26px}}
+
+/* schedule tab */
+.c-gi{background:#cfe8e4}.c-repro{background:#f3d9e6}.c-endo{background:#f5e9cc}.c-cardio{background:#f6d5d6}.c-resp{background:#d3e5f3}.c-renal{background:#f8e1d2}.c-micro{background:#dceada}.c-path{background:#e5dfd9}.c-heme{background:#ebd3dc}.c-msk{background:#dedff2}.c-cns{background:#e1d8ed}.c-hn{background:#d2eaea}.c-biochem{background:#eedfd3}.c-genetics{background:#d7e3e7}.c-biostats{background:#dee1e5}.c-exam{background:#26303f}.c-review{background:#e2926f}.c-step{background:#c9603c}
+.c-exam,.c-step{color:#fff}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(92px,1fr));gap:4px;margin-bottom:28px}
+.cal em{font-style:normal;font-size:12px;color:var(--mute);padding:0 8px 2px}
+.cal>button,.cal>div{border:0;border-radius:4px;text-align:left;padding:7px 8px;min-height:62px;font-size:13px;line-height:1.3;display:flex;flex-direction:column;gap:2px;justify-content:flex-start}
+.cal>div{background:var(--soft);color:var(--mute)}.cal b{font-weight:600}
+.cal .past{opacity:.55}.cal .now{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}.cal>button:hover{box-shadow:0 0 0 1.5px var(--ink)}
+.day{display:grid;grid-template-columns:120px minmax(0,1.7fr) minmax(0,1fr);gap:4px 28px;padding:14px 0 14px 14px;border-top:1px solid var(--line);font-size:14px;scroll-margin:80px}
+.day.now{box-shadow:inset 3px 0 0 var(--ink)}.day.hit{background:var(--soft)}
+.day .when span{display:block;font-size:12px;color:var(--mute)}.day p+p{margin-top:3px}.day .load{font-size:13px}
+.sys{font-weight:600}.sys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.tips{padding:0 0 20px 22px}.tips li{list-style:disc;margin-bottom:8px;max-width:72ch}
+@media (max-width:700px){.day{grid-template-columns:minmax(0,1fr)}.day .when span{display:inline;margin-left:8px}}

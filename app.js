@@ -190,8 +190,34 @@
     draw(); return e;
   };
 
+  /* ---------- Schedule: reads only data/schedule.json; no other view uses that file ---------- */
+  V.schedule = () => {
+    const e = el('<div class="phead"><h2>Schedule</h2></div><div data-s><p class="mute">Loading…</p></div>');
+    const draw = P => {
+      const box = $('[data-s]', e); if (!P || !(P.days || []).length) { box.innerHTML = '<p class="mute">The schedule could not be loaded.</p>'; return; }
+      const now = midnight(), iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`, t = iso(now), num = n => n.toLocaleString('en-US');
+      const shift = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; }, name = k => ((P.blocks || []).find(b => b.color === k) || {}).name;
+      const first = day(P.days[0].date), end = day(P.days[P.days.length - 1].date), at = Object.fromEntries(P.days.map(d => [d.date, d]));
+      const cells = []; for (let d = shift(first, -first.getDay()); d <= shift(end, 6 - end.getDay()); d = shift(d, 1)) cells.push(d);
+      const cal = cells.map((d, i) => { const k = iso(d), x = at[k], lab = i === 0 || d.getDate() === 1 ? fmt(k) : d.getDate(), c = x ? x.colors : [];
+        return x ? `<button type="button" class="c-${esc(c[0])}${k === t ? ' now' : ''}${k < t ? ' past' : ''}" data-day="${k}"${k === t ? ' aria-current="date"' : ''} aria-label="${esc(`${fmt(k)}, ${x.label}`)}"><b>${lab}</b><span>${esc(x.label)}</span></button>` : `<div><b>${lab}</b></div>`; }).join('');
+      const row = d => `<article class="day${d.date === t ? ' now' : ''}" id="d${d.date}"><div class="when"><b>${day(d.date).toLocaleDateString('en-US', { weekday: 'short' })}</b> ${fmt(d.date)}${d.date === t ? '<span>today</span>' : ''}</div><div class="what">${d.chapters ? `<p class="sys">${d.colors.map(c => `<i class="c-${esc(c)}"></i>${esc(name(c) || c)}`).join(' &nbsp; ')}</p>${d.chapters.map(c => `<p><b>${esc(c.book)}:</b> ${esc(c.list)}</p>`).join('')}` : `<p class="sys"><i class="c-${esc(d.colors[0])}"></i>${esc(d.title || d.label)}</p><p>${esc(d.note || '')}</p>`}</div><div class="load">${d.questions ? `<p><b>${d.questions} questions</b> <span class="mute">${pl(d.blocks, 'block')}</span></p><p class="mute">${esc(d.uworld)}</p><p class="mute">About ${d.hours} h · ${num(d.cards)} cards</p>` : ''}</div></article>`;
+      const total = P.days.reduce((a, d) => a + (d.questions || 0), 0); let run = 0;
+      const weeks = []; for (let i = 0; i < P.days.length; i += 7) weeks.push(P.days.slice(i, i + 7));
+      const cur = weeks.findIndex(w => w.some(d => d.date === t));
+      const wk = weeks.map((w, i) => { const q = w.reduce((a, d) => a + (d.questions || 0), 0); run += q; return `<details class="more"${i === Math.max(0, cur) ? ' open' : ''}><summary>Week ${i + 1}<span>${fmt(w[0].date)} – ${fmt(w[w.length - 1].date)} · ${num(q)} questions · ${num(run)} of ${num(total)} planned by the end</span></summary>${w.map(row).join('')}</details>`; }).join('');
+      const B = P.blocks || [], sum = k => num(B.reduce((a, b) => a + b[k], 0));
+      box.innerHTML = `<div class="tw"><div class="cal">${['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(x => `<em>${x}</em>`).join('')}${cal}</div></div><div class="weeks">${wk}
+        ${B.length ? `<details class="more"><summary>System blocks<span>dates, chapters, cards, questions</span></summary><div class="tw"><table class="t"><thead><tr><th>Block</th><th>Dates</th><th class="num">Chapters</th><th class="num">AnKing cards</th><th class="num">Questions</th></tr></thead><tbody>${B.map(b => `<tr><td class="sys"><i class="c-${esc(b.color)}"></i>${esc(b.name)}</td><td>${esc(b.dates)}</td><td class="num">${b.chapters}</td><td class="num">${num(b.cards)}</td><td class="num">${num(b.questions)}</td></tr>`).join('')}<tr><td><b>Total</b></td><td></td><td class="num"><b>${sum('chapters')}</b></td><td class="num"><b>${sum('cards')}</b></td><td class="num"><b>${sum('questions')}</b></td></tr></tbody></table></div><p class="small mute" style="margin:10px 0 20px">${esc(P.blocks_note || '')}</p></details>` : ''}
+        ${(P.tips || []).length ? `<details class="more"><summary>${esc(P.tips_title || 'Notes')}</summary><ul class="tips">${P.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}</div>`;
+      $$('[data-day]', box).forEach(b => b.onclick = () => { const x = document.getElementById('d' + b.dataset.day); x.closest('details').open = true; $$('.day.hit', box).forEach(y => y.classList.remove('hit')); x.classList.add('hit'); x.scrollIntoView({ block: 'center' }); });
+    };
+    if (window.SL_SCHEDULE) draw(window.SL_SCHEDULE); else fetch('data/schedule.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null).then(draw);
+    return e;
+  };
+
   /* ---------- routing ---------- */
-  const tabs = [['home', 'Home'], ['systems', 'Systems'], ['weaknesses', 'Weaknesses'], ['reasoning', 'Reasoning'], ['analytics', 'Analytics'], ['questions', 'All questions']];
+  const tabs = [['home', 'Home'], ['systems', 'Systems'], ['weaknesses', 'Weaknesses'], ['reasoning', 'Reasoning'], ['analytics', 'Analytics'], ['questions', 'All questions'], ['schedule', 'Schedule']];
   const OLD = { today: 'home', overview: 'analytics', traps: 'weaknesses', all: 'questions', benchmarks: 'analytics', renal: 'renal', blood: 'heme', multi: 'found', humdev: 'repro', social: 'found', biostat: 'found', practice: 'home', rapid: 'home' };
   nav.innerHTML = tabs.map(t => `<a href="#${t[0]}" data-k="${t[0]}">${t[1]}</a>`).join('');
   function route() {
