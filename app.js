@@ -1,422 +1,210 @@
-/* Study Log: reads only data/uw_data.json, data/practice.json, data/game.json. No build step. */
+/* Study Log. Reads only data/uw_data.json (or window.SL_DATA in the local preview). No build step, no libraries. */
 (async function () {
   'use strict';
-  const $ = (s, r = document) => r.querySelector(s);
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const h = (tag, attrs = {}, html = '') => { const e = document.createElement(tag); Object.assign(e, attrs); if (html) e.innerHTML = html; return e; };
-  const load = async u => { try { const r = await fetch(u, { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch (e) { return null; } };
-  const LS = { get(k) { try { return localStorage.getItem('sl_' + k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem('sl_' + k, v); } catch (e) { /* storage unavailable */ } } };
+  const rich = v => esc(v).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const el = (html, cls = '') => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; return d; };
+  let D = window.SL_DATA || null;
+  if (!D) { try { const r = await fetch('data/uw_data.json', { cache: 'no-store' }); if (r.ok) D = await r.json(); } catch (e) { /* handled below */ } }
+  const main = $('#main'), nav = $('#tabs');
+  if (!D) { main.innerHTML = '<p class="mute">The data file could not be loaded. If you opened this file directly, open site_preview/index.html instead.</p>'; return; }
 
-  const [D0, P0, G0] = await Promise.all([load('data/uw_data.json'), load('data/practice.json'), load('data/game.json')]);
-  const D = D0 || {}, PQ = (P0 && P0.questions) || [], GAME = G0 || {};
-  const systems = D.systems || [], attempts = D.attempts || [], overview = D.overview || {}, today = D.today || {};
-  const traps = D.traps || [], discs = D.discriminators || [], bench = D.benchmarks || [];
-
-  /* ---------- formatting ---------- */
+  const M = D.meta, S = D.systems, T = D.topics, R = D.reasoning, O = D.overview;
   const isNum = v => typeof v === 'number' && isFinite(v);
   const pct = v => isNum(v) ? Math.round(v) + '%' : '–';
-  const sgn = v => isNum(v) ? (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) : '–';
-  const secs = v => isNum(v) ? Math.round(v) + ' s' : '–';
-  const dcls = (lo, hi, exp) => !isNum(exp) || !isNum(lo) ? '' : lo > exp ? 'good' : hi < exp ? 'bad' : '';
-  const NEEDS = '<span class="needs">needs 3+ Qs</span>';
-  const todayISO = (() => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); })();
-  const dayDiff = (a, b) => Math.round((new Date(a + 'T00:00:00') - new Date(b + 'T00:00:00')) / 864e5);
-  const fmtDate = s => { if (!s) return '–'; const d = new Date(s + 'T00:00:00'); return isNaN(d) ? esc(s) : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
-  const sysLink = (key, name) => key ? `<a href="#${esc(key)}">${esc(name)}</a>` : esc(name || '');
-  const shortOf = key => (systems.find(s => s.key === key) || {}).short || key || '';
-  const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+  const pl = (n, w, p) => `${n} ${n === 1 ? w : (p || w + 's')}`;
+  const sys = k => S.find(s => s.key === k) || { name: k, short: k };
+  const day = s => new Date(s + 'T00:00:00');
+  const fmt = s => s ? day(s).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '–';
+  const midnight = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  const byId = id => T.find(t => t.id === id);
+  const topicHref = t => `#${t.system}/${t.id}`;
+  const LAB = {}; R.why.concat(R.shaky).forEach(w => { LAB[w.key] = w.label; });
 
-  /* ---------- building blocks ---------- */
-  const sec = (cap, title, body, cls = '') => {
-    const s = h('section', { className: 'sec ' + cls });
-    if (cap) s.append(h('span', { className: 'cap' }, esc(cap)));
-    if (title) s.append(h('h2', {}, esc(title)));
-    if (typeof body === 'string') s.insertAdjacentHTML('beforeend', body); else if (body) s.append(...[].concat(body));
-    return s;
+  /* ---------- pieces ---------- */
+  const sec = (title, body, lede = '') => `<section class="sec">${title ? `<h2>${esc(title)}</h2>` : ''}${lede ? `<p class="lede">${lede}</p>` : ''}${body}</section>`;
+  const freq = t => {
+    const a = [];
+    if (t.n_missed) a.push(`<b>${t.n_missed} missed</b>${t.times_missed > t.n_missed ? ` (${t.times_missed === t.n_missed + 1 && t.n_missed === 1 ? 'twice' : t.times_missed + ' times'})` : ''}`);
+    if (t.n_unsure) a.push(t.n_missed ? `${t.n_unsure} right but unsure` : `<b>${t.n_unsure} right but unsure</b>`);
+    a.push(`${t.n_tested} tested`);
+    return a.join(' · ');
   };
-  const stat = (cap, big, sub = '', cls = '') => `<div class="stat"><span class="cap">${esc(cap)}</span><b class="${cls}">${big}</b><span>${sub}</span></div>`;
-  const track = (r, grid = true) => {
-    const g = grid ? [0, 25, 50, 75, 100].map(x => `<i class="g" style="left:${x}%"></i>`).join('') : '';
-    if (!r || r.insufficient || !isNum(r.pct)) return `<div class="track">${g}<i class="ph"></i></div>`;
-    const c = dcls(r.lo, r.hi, r.expected);
-    return `<div class="track">${g}<i class="ci ${c}" style="left:${r.lo}%;width:${Math.max(0.5, r.hi - r.lo)}%"></i>${isNum(r.expected) ? `<i class="exp" style="left:${r.expected}%"></i>` : ''}<i class="dot ${c}" style="left:${r.pct}%"></i></div>`;
-  };
-  const AXIS = '<div class="axis">' + [0, 25, 50, 75, 100].map(x => `<span style="left:${x}%">${x}</span>`).join('') + '</div>';
-  const KEY = '<div class="key"><span><i class="k-dot"></i>my % correct</span><span><i class="k-ci"></i>90% interval</span><span><i class="k-exp"></i>expected (peer mean)</span><span>green or red only when the interval clears the expected mark</span></div>';
-  function dotplot(rows) {
-    if (!rows.length) return '<p class="empty">No data yet.</p>';
-    let out = `<div class="dp"><div class="hd"></div><div class="hd tk">${AXIS}</div><div class="hd"></div>`;
-    rows.forEach(r => {
-      out += `<div class="l">${r.label}<small>N ${r.n ?? 0}</small></div><div class="tk">${track(r)}</div><div class="v">${r.insufficient ? NEEDS : `${pct(r.pct)} <span class="mute">vs ${pct(r.expected)}</span> · <b class="${dcls(r.lo, r.hi, r.expected)}">${sgn(r.shrunk ?? r.delta)}</b>`}</div>`;
-    });
-    return out + '</div>' + KEY;
+  const evidence = t => `<details class="ev"><summary>Questions behind this</summary><ul>${t.evidence.map(e => `<li>${e.r === 'missed' ? 'Missed' : e.r === 'unsure' ? 'Right, but unsure' : 'Right'} · Test ${e.test}, ${fmt(e.date)} · ID ${esc(e.qid)}${isNum(e.peer) ? ` · ${pct(e.peer)} of peers right` : ''}</li>`).join('')}</ul></details>`;
+  const cmp = t => t.table ? `<div class="tw"><table class="cmp"><thead><tr>${t.table.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.table.rows.map(r => `<tr><th>${esc(r[0])}</th>${r.slice(1).map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
+  const entry = (t, withSys) => `<article class="ent${t.table ? ' wide' : ''}" id="${t.id}"><h3>${esc(t.title)}</h3><p class="m">${freq(t)} · ${withSys ? `<a href="#${t.system}">${esc(sys(t.system).short)}</a>, ` : ''}${esc(t.chapter)}${t.improving ? ' · improving' : ''}</p><p class="body">${rich(t.teach)}</p>${cmp(t)}${evidence(t)}</article>`;
+  const quick = t => `<details class="q" id="${t.id}"><summary>${esc(t.quick)}</summary><div class="full"><p class="small mute">${esc(t.title)} · ${freq(t)}</p><p class="body">${rich(t.teach)}</p>${cmp(t)}${evidence(t)}</div></details>`;
+  const quickList = ts => { const g = new Map(); ts.forEach(t => { if (!g.has(t.chapter)) g.set(t.chapter, []); g.get(t.chapter).push(t); }); return `<div class="quick">${[...g].map(([c, l]) => `<section><h4>${esc(c)}</h4>${l.map(quick).join('')}</section>`).join('')}</div>`; };
+  const gapList = (ts, withSys) => `<ol class="gaps">${ts.map((t, i) => `<li><a href="${topicHref(t)}" data-topic="${t.id}"><span class="i">${i + 1}</span><span class="g">${esc(t.gap)}</span><span class="m">${withSys ? esc(sys(t.system).short) + ' · ' : ''}${freq(t).replace(/<\/?b>/g, '')}</span></a></li>`).join('')}</ol>`;
+
+  const mix = (a, b, t) => 'rgb(' + a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(',') + ')';
+  const MID = [241, 239, 233], WEAK = [207, 146, 115], STRONG = [141, 179, 162];
+  const base = 100 * O.all.k / O.all.n;
+  const heatColor = c => { const d = c.adj - base; return Math.abs(d) < 5 ? mix(MID, MID, 0) : mix(MID, d < 0 ? WEAK : STRONG, Math.min(1, (Math.abs(d) + 4) / 24)); };
+  function heatmap(rows, cells, cols, href) {
+    const at = (r, c) => cells.find(x => x.row === r && x.skill === c);
+    const short = { 'Pathology and histology': 'Pathology', 'Associations and risks': 'Risks', 'Lab findings': 'Labs', Pharmacology: 'Drugs', Embryology: 'Embryo', Management: 'Workup', Mechanism: 'Mech.' };
+    return `<div class="tw"><table class="heat"><thead><tr><th></th><th>All</th>${cols.map(c => `<th title="${esc(c)}">${esc(short[c] || c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><th scope="row">${r.html || esc(r.name)}</th><td class="tot"><span title="${r.k} of ${r.n} right, peers ${pct(r.peer)}">${r.n < 3 ? `${r.k}/${r.n}` : pct(r.pct)}</span></td>${cols.map(c => {
+      const x = at(r.key || r.name, c); if (!x) return '<td></td>';
+      const tip = `${r.name}, ${c}: ${x.k} of ${x.n} right${x.n < 3 ? ' (too few to judge)' : ''}`, miss = x.n - x.k;
+      const a = `class="${x.n < 3 ? 'few' : ''}" style="${x.n < 3 ? '' : 'background:' + heatColor(x)}" title="${esc(tip)}" aria-label="${esc(tip)}"`;
+      return `<td>${miss ? `<button type="button" ${a} data-row="${esc(r.key || r.name)}" data-skill="${esc(c)}">${x.k}/${x.n}</button>` : `<span ${a}>${x.k}/${x.n}</span>`}</td>`;
+    }).join('')}</tr>`).join('')}</tbody></table></div><div class="key"><span><i class="sw" style="background:var(--weak)"></i>weaker</span><span><i class="sw" style="background:var(--strong)"></i>stronger</span><span><i class="sw" style="background:var(--soft)"></i>typical, or fewer than 3 questions</span><span>${href}</span></div>`;
   }
-  function splitList(items, { showPct = false, total = null } = {}) {
-    if (!items || !items.length) return '<p class="empty">Nothing here yet.</p>';
-    const tot = total ?? items.reduce((a, b) => a + (b.n || 0), 0);
-    return '<div class="split">' + items.map((it, i) =>
-      `<div class="n">${esc(it.name)}</div><div class="b"><u><i style="width:${tot ? 100 * it.n / tot : 0}%"></i></u></div><div class="v">${it.n}${showPct ? ` Q · ${it.insufficient ? NEEDS : pct(it.pct) + ' correct'}` : ` of ${tot}`}</div>`).join('') + '</div>';
-  }
-  function trendSvg(tr) {
-    if (!tr || !tr.length) return '<p class="empty">No blocks yet.</p>';
-    const W = 520, H = 170, pl = 30, pr = 16, pt = 10, pb = 30;
-    const x = i => tr.length === 1 ? pl + (W - pl - pr) / 2 : pl + i * (W - pl - pr) / (tr.length - 1);
-    const y = v => pt + (100 - v) * (H - pt - pb) / 100;
-    const line = (key, attrs) => `<polyline fill="none" ${attrs} points="${tr.filter(t => isNum(t[key])).map(t => `${x(tr.indexOf(t)).toFixed(1)},${y(t[key]).toFixed(1)}`).join(' ')}"/>`;
-    let s = `<svg class="trend" viewBox="0 0 ${W} ${H}" role="img" aria-label="Percent correct by block against expected">`;
-    [0, 50, 100].forEach(v => { s += `<line x1="${pl}" x2="${W - pr}" y1="${y(v)}" y2="${y(v)}" stroke="#e0ddd5"/><text x="${pl - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`; });
-    s += line('expected', 'stroke="#6e6e67" stroke-width="1.5" stroke-dasharray="4 4"') + line('pct', 'stroke="#1d1d1b" stroke-width="2"');
-    tr.forEach((t, i) => {
-      if (isNum(t.expected)) s += `<circle cx="${x(i)}" cy="${y(t.expected)}" r="2.5" fill="#6e6e67"/>`;
-      if (isNum(t.pct)) s += `<circle cx="${x(i)}" cy="${y(t.pct)}" r="4" fill="#1d1d1b"/><text x="${x(i)}" y="${y(t.pct) - 9}" text-anchor="middle" style="fill:#1d1d1b">${Math.round(t.pct)}</text>`;
-      s += `<text x="${x(i)}" y="${H - 10}" text-anchor="${tr.length === 1 ? 'middle' : i === 0 ? 'start' : i === tr.length - 1 ? 'end' : 'middle'}">Block ${esc(t.block)} · N ${t.n}</text>`;
-    });
-    return s + '</svg><div class="key"><span><i class="k-line"></i>my % correct</span><span><i class="k-dash"></i>expected (peer mean)</span></div>';
-  }
-  const cmp = (a, b) => (a == null || a === '') ? ((b == null || b === '') ? 0 : 1) : (b == null || b === '') ? -1 : (typeof a === 'number' && typeof b === 'number') ? a - b : String(a).localeCompare(String(b), undefined, { numeric: true });
-  function table(cols, rows, { sort = null, dir = 1, rowCls = null, empty = 'Nothing here yet.' } = {}) {
-    const wrap = h('div', { className: 'tw' });
-    let key = sort, d = dir;
-    const draw = () => {
-      const rs = rows.slice();
-      if (key) { const c = cols.find(c => c.k === key); const v = (c && c.v) || (r => r[key]); rs.sort((a, b) => { const A = v(a), B = v(b); const z = cmp(A, B); return (A == null || A === '' || B == null || B === '') ? z : z * d; }); }
-      wrap.innerHTML = rs.length ? `<table class="t"><thead><tr>${cols.map(c => `<th data-k="${c.k}" class="${c.num ? 'num' : ''}${key === c.k ? ' sorted' : ''}" title="Sort by ${esc(c.t)}">${esc(c.t)}${key === c.k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody>${rs.map(r => `<tr class="${rowCls ? rowCls(r) : ''}">${cols.map(c => `<td class="${c.num ? 'num' : ''}${c.wrap ? ' wrap' : ''}">${c.f ? c.f(r) : esc(r[c.k] ?? '–')}</td>`).join('')}</tr>`).join('')}</tbody></table>` : `<p class="empty">${esc(empty)}</p>`;
-      wrap.querySelectorAll('th').forEach(th => th.onclick = () => { const k = th.dataset.k; if (key === k) d = -d; else { key = k; d = 1; } draw(); });
-    };
-    draw(); return wrap;
-  }
-  const cols2 = (...kids) => { const c = h('div', { className: 'cols' }); c.append(...kids); return c; };
-  const phead = (title, sub) => `<div class="phead"><h2>${esc(title)}</h2><p>${sub || ''}</p></div>`;
-  const trapLine = t => t ? `You chose <b>${esc(t.picked)}</b> over <b>${esc(t.correct)}</b>${t.count ? ` (${plural(t.count, 'time')})` : ''}. The tell: ${esc(t.tell || '–')}` : '';
-  function reviewList(items, emptyMsg) {
-    if (!items.length) return `<p class="empty">${esc(emptyMsg)}</p>`;
-    return '<ul class="list">' + items.map(r => {
-      const od = r.next_review ? dayDiff(todayISO, r.next_review) : null;
-      const when = od == null ? '' : od >= 0 ? 'ready to revisit' : `revisit after ${fmtDate(r.next_review)}`;
-      return `<li><span><b>${esc(r.concept)}</b></span><span class="m">QID ${esc(r.qid)} · ${r.result === 'Correct' ? 'correct' : 'missed'} · ${when}</span>${r.fix ? `<span class="d">${esc(r.fix)}</span>` : ''}</li>`;
-    }).join('') + '</ul>';
+  const bars = (items, tot, link) => `<div class="bars">${items.map(w => `<${link ? `a href="#weaknesses?why=${w.key}"` : 'div'}><span class="n">${esc(w.label)}</span><span><u><i style="width:${100 * w.n / Math.max(...items.map(i => i.n), 1)}%"></i></u></span><span class="v">${w.n}${tot ? ` of ${tot}` : ''}</span></${link ? 'a' : 'div'}>`).join('')}</div>`;
+  const track = r => `<div class="track" role="img" aria-label="${pct(r.pct)} right, peers ${pct(r.peer)}">${r.n < 3 ? '' : `<i class="ci" style="left:${r.lo}%;width:${r.hi - r.lo}%"></i>${isNum(r.peer) ? `<i class="exp" style="left:${r.peer}%"></i>` : ''}<i class="dot" style="left:${r.pct}%"></i>`}</div>`;
+  const DKEY = '<div class="key"><span><i class="k-dot"></i>you</span><span><i class="k-exp"></i>peers on the same questions</span><span title="With few questions your true level could be anywhere in this range"><i class="k-ci"></i>likely range (90%)</span></div>';
+  const dots = rows => `<div class="dp">${rows.map(r => `<span class="l">${r.html || esc(r.name)}</span><span>${track(r)}</span><span class="v">${r.n < 3 ? `<span class="mute">${r.k} of ${r.n}</span>` : `<b>${pct(r.pct)}</b><span class="mute"><em>${r.k} of ${r.n} · </em>peers ${pct(r.peer)}</span>`}</span>`).join('')}</div>${DKEY}`;
+  function trend(tr) {
+    if (tr.length < 2) return '<p class="mute small">A trend appears after two tests.</p>';
+    const W = 640, H = 210, l = 34, r = 14, t = 16, b = 30, x = i => l + i * (W - l - r) / (tr.length - 1), y = v => t + (100 - v) * (H - t - b) / 100;
+    const line = (k, a) => `<polyline fill="none" ${a} points="${tr.map((p, i) => isNum(p[k]) ? `${x(i).toFixed(1)},${y(p[k]).toFixed(1)}` : '').join(' ')}"/>`, step = Math.ceil(tr.length / 12);
+    return `<svg class="trend" viewBox="0 0 ${W} ${H}" role="img" aria-label="Percent right by test, with peers">${[0, 50, 100].map(v => `<line x1="${l}" x2="${W - r}" y1="${y(v)}" y2="${y(v)}" stroke="#e0ddd5"/><text x="${l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join('')}${line('peer', 'stroke="#6a6a63" stroke-width="1.5" stroke-dasharray="4 4"')}${line('pct', 'stroke="#1d1d1b" stroke-width="2"')}${tr.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.pct)}" r="${Math.min(6, 2 + Math.sqrt(p.n) / 2).toFixed(1)}" fill="#1d1d1b"><title>Test ${p.block}, ${fmt(p.date)}: ${p.k} of ${p.n} (${pct(p.pct)}), peers ${pct(p.peer)}</title></circle>${(tr.length - 1 - i) % step ? '' : `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${p.block}</text>`}`).join('')}</svg><div class="key"><span><i class="k-line"></i>you</span><span><i class="k-dash"></i>peers</span><span>bigger dot, more questions · numbered by test</span></div>`;
   }
 
-  /* ---------- plain-English study advice ---------- */
-  const ADV_ERR = {
-    'Knowledge gap': 'Most misses are facts you had not learned yet, so content review on the listed gaps will pay off more than extra questions.',
-    'Missed discriminator': 'You knew the neighborhood and picked the look-alike. Drill the pairs on the Traps tab until the distinguishing feature is automatic.',
-    'Misread stem': 'Slow down on the last sentence and restate exactly what is being asked before looking at the choices.',
-    'Recall failure': 'You have met the fact but could not retrieve it. Put these into spaced repetition and test recall, not recognition.',
-    'Time pressure': 'These went wrong while you were slow. Practice committing to a first-pass answer and moving on.',
-    'Unsure': 'You flagged these and missed them. They are half-known: review the explanation the same day.',
-    'Overthought': 'You talked yourself out of the simple answer. Trust the classic presentation unless a clue clearly contradicts it.',
-    'Guessed correct': 'Marked and right is luck until repeated. Treat these as misses when reviewing.'
-  };
-  const ADV_FAIL = {
-    'Diagnosis recognition': 'You are losing the question at step one. Practice naming the diagnosis from the vignette before reading the choices.',
-    'Underlying fact': 'You reach the right topic and miss the fact behind it. Targeted reading on the Knowledge Gap lines fixes this.',
-    'Final application': 'You know the material and slip on the last step. Re-read the question line and check that your answer matches what was asked.'
-  };
-  function sayTop(items, adv, noun, conf) {
-    if (!items || !items.length) return '<p class="say mute small">No misses logged yet.</p>';
-    const tot = items.reduce((a, b) => a + b.n, 0), top = items[0];
-    const inf = (conf || []).find(c => c.name === 'Inferred');
-    return `<p class="say">Top ${noun}: <b>${esc(top.name)}</b> (${top.n} of ${plural(tot, 'miss').replace('misss', 'misses')}). ${esc(adv[top.name] || '')}${tot < 10 ? ' <span class="mute">With this few misses, treat it as a hint, not a pattern.</span>' : ''}${inf ? ` <span class="mute">${inf.n} of ${tot} labels are inferred from the screenshot rather than observed.</span>` : ''}</p>`;
-  }
-  function sayQtype(items) {
-    const ok = (items || []).filter(i => !i.insufficient);
-    if (!ok.length) return '<p class="say mute small">No question type has 3+ questions yet, so nothing to conclude.</p>';
-    const worst = ok.slice().sort((a, b) => a.pct - b.pct)[0], best = ok.slice().sort((a, b) => b.pct - a.pct)[0];
-    return `<p class="say">Among types with 3+ questions, <b>${esc(worst.name)}</b> is weakest (${pct(worst.pct)} of ${worst.n})${best !== worst ? ` and <b>${esc(best.name)}</b> strongest (${pct(best.pct)} of ${best.n})` : ''}. Pick practice in the weakest format first. <span class="mute">Counts are still small.</span></p>`;
-  }
-  function timeBlock(t, withOverall) {
-    if (!t || !isNum(t.mean)) return '<p class="empty">No timing data yet.</p>';
-    let s = '<div class="stats">' + stat('Mean time', secs(t.mean), withOverall && isNum(t.overall_mean) ? `overall ${secs(t.overall_mean)}` : `median ${secs(t.median)}`)
-      + stat('When correct', secs(t.mean_correct), '') + stat('When wrong', secs(t.mean_incorrect), '')
-      + stat('Fast answers wrong', t.fast_n ? `${t.fast_wrong} of ${t.fast_n}` : '–', t.fast_n ? 'answered over 1 SD faster than usual' : 'no fast answers yet')
-      + stat('Slow answers wrong', t.slow_n ? `${t.slow_wrong} of ${t.slow_n}` : '–', t.slow_n ? 'over 1 SD slower than usual' : 'no slow answers yet') + '</div>';
-    let say = '';
-    if (t.fast_n >= 3 && t.fast_wrong / t.fast_n > 0.5) say = 'More than half of your fast answers were wrong: speed is costing points.';
-    else if (isNum(t.mean_incorrect) && isNum(t.mean_correct) && t.mean_incorrect > t.mean_correct * 1.25) say = 'Misses take noticeably longer than corrects: lingering is not rescuing those questions.';
-    else say = 'Time on misses and corrects is similar, so pace is not the main issue so far.';
-    return s + `<p class="say">${say}</p>`;
-  }
-
-  /* ---------- views ---------- */
-  let gameDeck = null;
-  const PRACTICE_STATE = { mode: 'tutor', status: { unused: true, incorrect: true, correct: false }, disc: new Set(), sys: new Set(), con: new Set(), open: new Set(), q: '', n: null, nAuto: true };
+  /* ---------- Home ---------- */
   const V = {};
-
-  V.today = () => {
-    const el = h('div', { className: 'home' });
-    const aff = D.affirmations || [], o = overview, m = D.meta || {};
-    const now = new Date(), dayNo = Math.floor((now.getTime() - now.getTimezoneOffset() * 60000) / 864e5);
-    const a = aff.length ? aff[((dayNo % aff.length) + aff.length) % aff.length] : null;
-    const dateStr = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
-    let html = `<div class="hello"><span class="cap">${esc(dateStr)}</span><p class="aff">${esc(a ? a.t : 'One question at a time is enough.')}</p>${a && a.c ? `<span class="small mute">${esc(a.c)}</span>` : ''}</div>`;
-    const lead = !isNum(o.pct) ? '' : dcls(o.lo, o.hi, o.expected) === 'good' ? 'ahead of peers on the same questions' : dcls(o.lo, o.hi, o.expected) === 'bad' ? 'a little behind peers on the same questions, which is what practice is for' : `peers averaged ${pct(o.expected)} on the same questions`;
-    html += `<div class="sofar"><span class="cap">So far</span><p>${plural(m.total_attempts || 0, 'question')} across ${plural(m.blocks || 0, 'block')}${isNum(o.pct) ? `, ${pct(o.pct)} correct; ${lead}` : ''}. Last block ${fmtDate(m.date_to)}.</p></div>`;
-    el.innerHTML = html;
-    const seen = new Set(), starts = [];
-    (today.top || []).forEach(c => { const k = c.fix || c.name; if (!seen.has(k) && starts.length < 3) { seen.add(k); starts.push(c); } });
-    const left = sec('If you feel like studying', '', starts.length ? '<ul class="list">' + starts.map(c => `<li><span><b>${esc(c.name)}</b></span><span class="m">${sysLink(c.system_key, shortOf(c.system_key))}</span>${c.fix ? `<span class="d">${esc(c.fix)}</span>` : ''}</li>`).join('') + '</ul>' : '<p class="empty">Nothing queued. Log a block and ideas will show up here.</p>');
-    const right = sec('Or something lighter', '', `<div class="bar" style="margin:2px 0 10px"><a class="btn primary" href="#rapid" id="rfTraps">Rapid Fire my traps</a><a class="btn" href="#practice">Practice questions</a><a class="btn" href="#overview">See the numbers</a></div><p class="small mute">${plural(PQ.length, 'practice question')} and ${plural((GAME.items || []).length, 'quick-fire item')} built from your own blocks. Each system tab has the full breakdown whenever you want it.</p>`);
-    const c = h('div', { className: 'cols' }); c.append(left, right); el.append(c);
-    const b = $('#rfTraps', el); if (b) b.onclick = () => { gameDeck = 'traps'; };
-    return el;
+  V.home = () => {
+    const d = O.dedicated, today = midnight(), exam = Math.round((day(M.exam_date) - today) / 864e5), dn = Math.round((today - day(M.dedicated_start)) / 864e5) + 1;
+    const last = O.daily[O.daily.length - 1], isToday = +day(last.date) === +today, goal = M.bank || M.plan;
+    const st = [[Math.max(0, exam), exam === 1 ? 'day to Step 1' : 'days to Step 1'], [d.n, `dedicated questions${dn > 0 ? `, day ${dn}` : ''}`], [pct(d.pct), `right in dedicated, peers ${pct(d.peer)}`]];
+    if (goal) st.push([pct(100 * M.dedicated_unique / goal), M.bank ? 'of the remaining UWorld bank' : `of the ${goal.toLocaleString('en-US')} questions you plan`]);
+    st.push([last.n, `questions ${isToday ? 'today' : 'on ' + fmt(last.date)}, ${pct(last.pct)} right`]);
+    const top = T.filter(t => t.section === 'missed').slice(0, 7), ga = T.filter(t => t.section === 'gotaway').slice(0, 5);
+    const e = el(`<div class="strip">${st.map(([a, b]) => `<div><b>${a}</b><span>${esc(b)}</span></div>`).join('')}</div>
+      <div class="cols l">${sec('What you most need to understand', gapList(top, true) + `<p class="small" style="margin-top:10px"><a href="#weaknesses">All weaknesses</a></p>`)}
+      <div>${sec('Why you miss questions', bars(R.why.slice(0, 5), R.misses, true) + (R.patterns[0] ? `<p class="say">${esc(R.patterns[0].text)}</p>` : ''))}
+      ${ga.length ? sec('Right, but not solid', `<ul class="short">${ga.map(t => `<li><a href="${topicHref(t)}">${esc(t.title)}</a><span class="small mute">${esc(sys(t.system).short)}</span></li>`).join('')}</ul>`) : ''}</div></div>
+      <div class="cols">${sec('Systems', dots(S.map(s => ({ ...s, html: `<a href="#${s.key}">${esc(s.short)}</a>` }))))}${sec('Test by test', trend(O.trend) + (O.pre.n ? `<p class="small mute" style="margin-top:8px">The first ${pl(O.trend.filter(t => t.date < M.dedicated_start).length, 'test')} (${O.pre.n} questions, ${pct(O.pre.pct)} right) came before dedicated.</p>` : ''))}</div>`);
+    return e;
   };
 
-  V.overview = () => {
-    const o = overview, el = h('div');
-    el.innerHTML = phead('Overview', `${fmtDate((D.meta || {}).date_from)} to ${fmtDate((D.meta || {}).date_to)} · ${plural((D.meta || {}).blocks || 0, 'block')}`);
-    const c = dcls(o.lo, o.hi, o.expected);
-    el.append(sec('Headline', '', '<div class="stats">' + stat('Questions', o.n ?? '–', `${o.k ?? 0} correct`) + stat('% correct', pct(o.pct), `90% interval ${pct(o.lo)} to ${pct(o.hi)}`)
-      + stat('Expected', pct(o.expected), 'mean of peer % correct') + stat('Delta', sgn(o.delta), `interval ${sgn(o.delta_lo)} to ${sgn(o.delta_hi)}`, c)
-      + stat('Read', c === 'good' ? 'Above peers' : c === 'bad' ? 'Below peers' : 'Not yet separable', 'from the interval against expected') + '</div>'));
-    const ranked = systems.slice().sort((a, b) => (b.shrunk ?? -1e9) - (a.shrunk ?? -1e9));
-    el.append(cols2(
-      sec('Trend', 'By block against expected', trendSvg(o.trend)),
-      sec('Systems', 'Ranked by shrunk delta', dotplot(ranked.map(s => ({ ...s, label: sysLink(s.key, s.short || s.name) }))) + '<p class="small mute" style="margin-top:8px">Last figure is the delta shrunk toward your overall delta (prior weight 5). Scale is 0 to 100% correct for every row.</p>')));
-    el.append(cols2(
-      sec('How points are lost', 'Error type', splitList(o.error_types) + sayTop(o.error_types, ADV_ERR, 'cause', o.error_conf)),
-      sec('Where reasoning breaks', 'Failure step', splitList(o.failure_steps) + sayTop(o.failure_steps, ADV_FAIL, 'break point'))));
-    el.append(cols2(
-      sec('Format', 'Question type', splitList(o.question_types, { showPct: true }) + sayQtype(o.question_types)),
-      sec('Pace', 'Time profile', timeBlock(o.time, false))));
-    el.append(sec('Should have had it', 'Missed where 60%+ of peers were right', (today.should_have || []).length ? '<ul class="list">' + today.should_have.map(r => `<li><span><b>${esc(r.concept)}</b></span><span class="m">QID ${esc(r.qid)} · peers ${pct(r.peer)} · ${esc(r.error_type || '')}</span>${r.fix ? `<span class="d">${esc(r.fix)}</span>` : ''}</li>`).join('') + '</ul>' : '<p class="empty">None so far.</p>'));
-    return el;
-  };
+  /* ---------- System pages ---------- */
+  const subnav = k => `<nav class="subnav" aria-label="Systems">${`<a href="#systems"${k ? '' : ' class="on"'}>All</a>`}${S.map(s => `<a href="#${s.key}"${s.key === k ? ' class="on" aria-current="page"' : ''}>${esc(s.short)}</a>`).join('')}</nav>`;
+  V.systems = () => el(subnav('') + `<div class="phead"><h2>Systems</h2></div>` + S.map(s => { const ts = T.filter(t => t.system === s.key), m = ts.filter(t => t.section === 'missed').slice(0, 3);
+    return `<section class="sec" style="padding-bottom:18px"><div class="cols r"><div><h3><a href="#${s.key}">${esc(s.name)}</a></h3><p class="small mute">${pl(s.n, 'question')} · ${s.n < 3 ? `${s.k} right` : `${pct(s.pct)} right, peers ${pct(s.peer)}`}</p></div><div>${m.length ? m.map(t => `<p><a href="${topicHref(t)}">${esc(t.gap)}</a></p>`).join('') : `<p class="mute">${ts.length ? `Only isolated misses so far (${ts.length}).` : 'No misses so far.'}</p>`}</div></div></section>`; }).join(''));
 
-  function systemView(s) {
-    const el = h('div');
-    el.innerHTML = phead(s.name, `Rank ${s.rank ?? '–'} of ${systems.length} by shrunk delta · study priority ${isNum(s.priority) ? s.priority.toFixed(1) : '–'}`);
-    const c = dcls(s.lo, s.hi, s.expected);
-    // a. header stats
-    const head = '<div class="stats">' + stat('Questions', s.n ?? 0, `${s.k ?? 0} correct`)
-      + stat('% correct', s.insufficient ? NEEDS : pct(s.pct), s.insufficient ? '' : `90% interval ${pct(s.lo)} to ${pct(s.hi)}`)
-      + stat('Expected', pct(s.expected), 'peer mean')
-      + stat('Delta', s.insufficient ? NEEDS : sgn(s.delta), s.insufficient ? '' : `interval ${sgn(s.delta_lo)} to ${sgn(s.delta_hi)} · shrunk ${sgn(s.shrunk)}`, s.insufficient ? '' : c)
-      + stat('Rank', `${s.rank ?? '–'} / ${systems.length}`, 'among systems') + '</div>'
-      + `<div style="max-width:620px;margin-top:16px">${AXIS}${track(s)}</div>`;
-    el.append(cols2(sec('Header', '', head), sec('Trend', 'Last 5 blocks', trendSvg(s.trend))));
-    // b. focus
-    const focus = (s.focus || []).length ? '<ol class="rank">' + s.focus.map((f, i) => `<li><span class="i">${i + 1}</span><span class="t">${esc(f.name)}</span><span class="m">priority ${isNum(f.priority) ? f.priority.toFixed(1) : '–'} · N ${f.n}</span>${f.fix ? `<span class="d"><b>Fix:</b> ${esc(f.fix)}</span>` : ''}${f.trap ? `<span class="d trap">Trap: ${trapLine(f.trap)}</span>` : '<span class="d trap">No trap recorded.</span>'}</li>`).join('') + '</ol>' : '<p class="empty">No ranked concepts yet.</p>';
-    // d. traps
-    const trapsHtml = (s.traps || []).length ? '<ul class="list">' + s.traps.map(t => `<li><span>${trapLine(t)}</span><span class="m">QID ${esc((t.qids || []).join(', '))}</span></li>`).join('') + '</ul>' : '<p class="empty">No wrong picks in this system yet.</p>';
-    el.append(cols2(sec('Focus here', 'Three weakest concepts', focus), sec('Traps in this system', 'What you chose instead', trapsHtml)));
-    // c. concept table
-    const arrow = t => t === 'up' ? '<span class="ar good">↑</span>' : t === 'down' ? '<span class="ar bad">↓</span>' : t === 'flat' ? '→' : '–';
-    el.append(sec('Concepts', `All concepts (${(s.concepts || []).length})`, [
-      h('p', { className: 'lede' }, 'Click a column to sort. Rows in grey have fewer than 3 questions; rows with N 0 have only appeared as answer choices so far.'),
-      table([
-        { k: 'name', t: 'Concept', f: r => esc(r.name), wrap: true },
-        { k: 'n', t: 'N', num: true },
-        { k: 'pct', t: '% correct', num: true, v: r => r.insufficient ? null : r.pct, f: r => r.insufficient ? (r.n ? `${NEEDS} <span class="mute">(${r.k}/${r.n})</span>` : '<span class="mute">choice only</span>') : pct(r.pct) },
-        { k: 'expected', t: 'Expected', num: true, f: r => pct(r.expected) },
-        { k: 'delta', t: 'Delta', num: true, v: r => r.insufficient ? null : r.shrunk, f: r => r.insufficient ? '–' : `<span class="${dcls(r.lo, r.hi, r.expected)}">${sgn(r.shrunk)}</span>` },
-        { k: 'lo', t: '90% interval', num: true, v: r => r.insufficient ? null : r.lo, f: r => r.insufficient ? '–' : `${pct(r.lo)} to ${pct(r.hi)}` },
-        { k: 'trend', t: 'Trend', num: true, f: r => arrow(r.trend) },
-        { k: 'last_seen', t: 'Last seen', num: true, f: r => fmtDate(r.last_seen) },
-        { k: 'priority', t: 'Priority', num: true, f: r => isNum(r.priority) ? r.priority.toFixed(1) : '–' }
-      ], s.concepts || [], { sort: 'priority', dir: -1, rowCls: r => r.insufficient ? 'dim' : '' })], 'span2'));
-    // e, f
-    el.append(cols2(
-      sec('How I lose points here', 'Error type and failure step', `<h3 class="cap" style="margin:0 0 6px">Error type</h3>${splitList(s.error_types)}<h3 class="cap" style="margin:16px 0 6px">Failure step</h3>${splitList(s.failure_steps)}${sayTop(s.error_types, ADV_ERR, 'cause', s.error_conf)}`),
-      sec('Format', 'Question type', splitList(s.question_types, { showPct: true }))));
-    // g, h
-    el.append(cols2(
-      sec('Pace', 'Time profile', timeBlock(s.time, true)),
-      sec('Lucky corrects', 'Marked and correct', (s.lucky || []).length ? reviewList(s.lucky, '') : '<p class="empty">None. Tick Mark Question in UWorld when unsure and these will show up here.</p>')));
-    // i
-    el.append(cols2(
-      sec('Review queue', 'By next review date', reviewList(s.review_queue || [], 'Nothing queued.')),
-      sec('UWorld redo', 'Question IDs to repeat', (s.redo_qids || []).length ? `<div class="pills">${s.redo_qids.map(q => `<span class="pill">${esc(q)}</span>`).join('')}</div><p class="small mute" style="margin-top:10px">Missed or lucky questions. Build a custom UWorld block from these IDs.</p>` : '<p class="empty">Nothing to redo.</p>')));
-    return el;
-  }
-
-  V.traps = () => {
-    const el = h('div');
-    el.innerHTML = phead('Traps', `${plural(traps.length, 'wrong-pick pattern')} · ${plural(discs.length, 'look-alike pair')}`);
-    el.append(sec('Confusions', 'What you chose over the right answer', [table([
-      { k: 'picked', t: 'You chose', wrap: true }, { k: 'correct', t: 'Over', wrap: true }, { k: 'count', t: 'Times', num: true },
-      { k: 'system', t: 'System', f: r => sysLink(r.system_key, shortOf(r.system_key)) }, { k: 'tell', t: 'The tell', wrap: true },
-      { k: 'qids', t: 'QIDs', num: true, v: r => (r.qids || []).join(', '), f: r => esc((r.qids || []).join(', ')) }, { k: 'last_seen', t: 'Last seen', num: true, f: r => fmtDate(r.last_seen) }
-    ], traps, { sort: 'count', dir: -1, empty: 'No wrong picks logged yet.' })]));
-    const cards = h('div', { className: 'cards' });
-    discs.forEach(d => {
-      const b = h('button', { className: 'card', type: 'button' }, `<span class="a">${esc(d.a)} <em>vs</em> ${esc(d.b)}</span><span class="f">${esc(d.feature || '')}</span><span class="m">${d.missed ? `<b>missed ${d.missed}</b> · ` : ''}seen ${d.seen} · ${esc(shortOf(d.system_key))}</span>`);
-      b.onclick = () => b.classList.toggle('flip'); cards.append(b);
-    });
-    el.append(sec('Discriminators', 'Tap a pair to see what separates them', [h('p', { className: 'lede' }, 'Missed pairs come first. Say the distinguishing feature out loud before flipping.'), discs.length ? cards : h('p', { className: 'empty' }, 'No pairs yet.')]));
-    return el;
-  };
-
-  V.practice = () => {
-    const el = h('div');
-    el.innerHTML = phead('Practice', `${plural(PQ.length, 'original question')} written from your misses`);
-    if (!PQ.length) { el.append(sec('', '', '<p class="empty">No practice questions yet. They are written on each refresh from missed and lucky questions.</p>')); return el; }
-    /* per-browser history: { P0001: { last: 'ok' | 'no', n: 2 } } */
-    let hist = {}; try { hist = JSON.parse(LS.get('practice') || '{}') || {}; } catch (e) { hist = {}; }
-    const saveHist = () => LS.set('practice', JSON.stringify(hist));
-    const statusOf = q => !hist[q.id] ? 'unused' : hist[q.id].last === 'ok' ? 'correct' : 'incorrect';
-    const conOf = q => (q.concept_ids || [])[0] || q.concept;
-    const discOf = q => q.discipline || 'Other';
-    const st = PRACTICE_STATE;
-    const body = h('div');
-    const inStatus = q => st.status[statusOf(q)];
-    const inSubject = q => !st.disc.size || st.disc.has(discOf(q));
-    const inSystem = q => (!st.sys.size && !st.con.size) || st.sys.has(q.system_key) || st.con.has(conOf(q));
-    const pool = () => PQ.filter(q => inStatus(q) && inSubject(q) && inSystem(q));
-    const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-    const chk = (attr, val, label, n, on, extra = '') => `<label class="chk${n ? '' : ' off'}"><input type="checkbox" ${attr}="${esc(val)}"${on ? ' checked' : ''}${n || on ? '' : ' disabled'}><span>${esc(label)}</span><i>${n}</i>${extra}</label>`;
-
-    function builder() {
-      const base = PQ.filter(inStatus);                       // counts follow the status filter, like a question bank
-      const cnt = { unused: 0, incorrect: 0, correct: 0 }; PQ.forEach(q => cnt[statusOf(q)]++);
-      const discs = [...new Set(PQ.map(discOf))].sort();
-      const sysList = [...new Set(PQ.map(q => q.system_key))].map(k => ({ k, name: (PQ.find(q => q.system_key === k) || {}).system || k })).sort((a, b) => a.name.localeCompare(b.name));
-      const needle = st.q.trim().toLowerCase();
-      const p = pool(), max = p.length;
-      if (st.n == null || st.n > max || st.nAuto) { st.n = Math.min(max, 20); st.nAuto = true; }
-      const sysHtml = sysList.map(s => {
-        const qs = base.filter(q => q.system_key === s.k);
-        const cons = [...new Map(PQ.filter(q => q.system_key === s.k).map(q => [conOf(q), q.concept])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
-        const open = st.open.has(s.k) || (needle && cons.some(([, n]) => n.toLowerCase().includes(needle)));
-        const sub = open ? `<div class="sub">${cons.filter(([, n]) => !needle || n.toLowerCase().includes(needle)).map(([id, n]) => chk('data-con', id, n, base.filter(q => conOf(q) === id).length, st.con.has(id) || st.sys.has(s.k))).join('') || '<span class="empty">No topic matches.</span>'}</div>` : '';
-        if (needle && !open && !st.sys.has(s.k)) return '';
-        return `<div class="sysrow">${chk('data-sys', s.k, s.name, qs.length, st.sys.has(s.k), `<button type="button" class="exp" data-open="${esc(s.k)}" aria-label="${open ? 'Collapse' : 'Expand'} topics in ${esc(s.name)}">${open ? '−' : '+'}</button>`)}${sub}</div>`;
-      }).join('') || '<p class="empty">No topic matches.</p>';
-      body.className = 'builder';
-      body.innerHTML = `
-        <section class="sec"><span class="cap">Test mode</span>
-          <div class="pills">${[['tutor', 'Tutor', 'explanation after each question'], ['test', 'Test', 'explanations at the end']].map(([k, n, d]) => `<button class="pill${st.mode === k ? ' on' : ''}" data-mode="${k}" title="${d}">${n}</button>`).join('')}<span class="small mute">${st.mode === 'tutor' ? 'Explanation and why-wrong lines after each answer.' : 'No feedback until the results screen.'}</span></div></section>
-        <section class="sec"><span class="cap">Question mode · ${PQ.length} total</span>
-          <div class="chks row">${[['unused', 'Unused'], ['incorrect', 'Incorrect'], ['correct', 'Correct']].map(([k, n]) => chk('data-status', k, n, cnt[k], st.status[k])).join('')}</div>
-          <p class="small mute" style="margin-top:8px">Status is remembered in this browser only. <button type="button" class="link" id="pReset">Reset history</button></p></section>
-        <div class="cols">
-          <section class="sec"><span class="cap">Subjects</span><div class="chks two">${discs.map(d => chk('data-disc', d, d, base.filter(q => discOf(q) === d).length, st.disc.has(d))).join('')}</div>
-            <p class="small mute" style="margin-top:8px">Nothing ticked means all subjects.</p></section>
-          <section class="sec"><div class="sechead"><span class="cap">Systems and topics</span><input type="search" id="pQ" placeholder="Topic search" value="${esc(st.q)}" aria-label="Search topics"><button type="button" class="link" id="pExp">${st.open.size ? 'Collapse all' : 'Expand all'}</button></div>
-            <div class="chks">${sysHtml}</div><p class="small mute" style="margin-top:8px">Nothing ticked means all systems. Use + to pick single topics.</p></section>
-        </div>
-        <section class="sec"><span class="cap">No. of questions</span>
-          <div class="bar" style="margin:4px 0 0"><input type="number" id="pN" min="1" max="${max}" value="${max ? st.n : 0}" ${max ? '' : 'disabled'} aria-label="Number of questions"><span class="small mute">of ${max} matching</span>
-          <button class="btn primary" id="pGo" ${max ? '' : 'disabled'}>Generate test</button>${max ? '' : '<span class="small mute">No questions match. Loosen the filters or tick another question mode.</span>'}</div></section>`;
-      const on = (sel, ev, fn) => body.querySelectorAll(sel).forEach(x => x.addEventListener(ev, e => fn(x, e)));
-      const tog = (set, v, yes) => yes ? set.add(v) : set.delete(v);
-      on('[data-mode]', 'click', x => { st.mode = x.dataset.mode; builder(); });
-      on('[data-status]', 'change', x => { st.status[x.dataset.status] = x.checked; st.nAuto = true; builder(); });
-      on('[data-disc]', 'change', x => { tog(st.disc, x.dataset.disc, x.checked); st.nAuto = true; builder(); });
-      on('[data-sys]', 'change', x => { tog(st.sys, x.dataset.sys, x.checked); PQ.filter(q => q.system_key === x.dataset.sys).forEach(q => st.con.delete(conOf(q))); st.nAuto = true; builder(); });
-      on('[data-con]', 'change', x => { const id = x.dataset.con, q = PQ.find(q => conOf(q) === id);
-        if (q && st.sys.has(q.system_key)) { st.sys.delete(q.system_key); PQ.filter(o => o.system_key === q.system_key && conOf(o) !== id).forEach(o => st.con.add(conOf(o))); }
-        tog(st.con, id, x.checked); st.nAuto = true; builder(); });
-      on('[data-open]', 'click', (x, e) => { e.preventDefault(); const k = x.dataset.open; tog(st.open, k, !st.open.has(k)); builder(); });
-      $('#pExp', body).onclick = () => { if (st.open.size) st.open.clear(); else sysList.forEach(s => st.open.add(s.k)); builder(); };
-      const qi = $('#pQ', body); qi.oninput = () => { st.q = qi.value; builder(); const n = $('#pQ', body); n.focus(); n.setSelectionRange(n.value.length, n.value.length); };
-      const ni = $('#pN', body); ni.oninput = () => { st.nAuto = false; st.n = Math.max(1, Math.min(max, parseInt(ni.value, 10) || 1)); };
-      $('#pReset', body).onclick = () => { hist = {}; saveHist(); builder(); };
-      $('#pGo', body).onclick = () => run(shuffle(pool().slice()).slice(0, Math.max(1, Math.min(max, st.n || max))));
-    }
-
-    function run(qs) {
-      let i = 0; const answers = [];
-      const record = (q, pick) => { const ok = pick === q.answer; answers.push({ q, id: q.id, concept: q.concept, pick, answer: q.answer, ok }); hist[q.id] = { last: ok ? 'ok' : 'no', n: ((hist[q.id] || {}).n || 0) + 1 }; saveHist(); return ok; };
-      const results = () => {
-        const right = answers.filter(a => a.ok).length;
-        body.className = 'results';
-        body.innerHTML = `<span class="cap">Practice results · ${esc(todayISO)} · ${st.mode === 'tutor' ? 'Tutor' : 'Test'} mode</span><h2 style="margin:2px 0 10px">${right} of ${answers.length} correct</h2><div class="tw"><table class="t"><thead><tr><th>Practice_ID</th><th>Concept</th><th>My answer</th><th>Correct answer</th><th class="num">Result</th></tr></thead><tbody>${answers.map(a => `<tr><td>${esc(a.id)}</td><td>${esc(a.concept)}</td><td>${esc(a.pick)}</td><td>${esc(a.answer)}</td><td class="num ${a.ok ? 'ok' : 'no'}">${a.ok ? 'Correct' : 'Incorrect'}</td></tr>`).join('')}</tbody></table></div><p class="small mute" style="margin:10px 0 14px">Screenshot this table into the Practice Results folder.</p><div class="bar"><button class="btn primary" id="pNew">New test</button>${answers.some(a => !a.ok) ? '<button class="btn" id="pRedo">Redo the ones I missed</button>' : ''}</div>
-          <div class="review"><span class="cap">Review</span>${answers.map(a => { const c = (a.q.choices || []).find(c => c.letter === a.pick) || {}; return `<div class="rv"><p><b>${esc(a.id)} · ${esc(a.concept)}</b> <span class="${a.ok ? 'good' : 'bad'}">${a.ok ? 'Correct' : 'Incorrect'}</span></p>${a.ok ? '' : `<p class="small mute">You chose ${esc(a.pick)}: ${esc(c.why || '')}</p>`}<p class="small">${esc(a.q.explanation || '')}</p></div>`; }).join('')}</div>`;
-        $('#pNew', body).onclick = builder;
-        const r = $('#pRedo', body); if (r) r.onclick = () => run(answers.filter(a => !a.ok).map(a => a.q));
-      };
-      const draw = () => {
-        if (i >= qs.length) return results();
-        body.className = 'quiz';
-        const q = qs[i];
-        body.innerHTML = `<div class="qhead"><span class="cap">Question ${i + 1} of ${qs.length} · ${esc(q.id)} · ${esc(q.system_short || '')}</span><button type="button" class="link" id="pEnd">End test</button></div><p class="stem">${esc(q.stem)}</p><div class="opts">${(q.choices || []).map(c => `<button class="opt" data-l="${esc(c.letter)}"><b>${esc(c.letter)}.</b><span>${esc(c.text)}</span></button>`).join('')}</div><div id="pAfter"></div>`;
-        $('#pEnd', body).onclick = () => answers.length ? results() : builder();
-        body.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-          const pick = b.dataset.l, ok = record(q, pick);
-          if (st.mode === 'test') { i++; draw(); window.scrollTo({ top: 0 }); return; }
-          body.querySelectorAll('.opt').forEach(x => { x.disabled = true; const c = (q.choices || []).find(c => c.letter === x.dataset.l) || {};
-            if (x.dataset.l === q.answer) x.classList.add('right'); else if (x.dataset.l === pick) x.classList.add('wrong');
-            x.insertAdjacentHTML('beforeend', `<span class="why">${esc(c.why || '')}</span>`); });
-          $('#pAfter', body).innerHTML = `<p style="margin-bottom:8px"><b class="${ok ? 'good' : 'bad'}">${ok ? 'Correct' : 'Incorrect'}.</b> Answer: ${esc(q.answer)}. <span class="mute small">Concept: ${esc(q.concept)}</span></p><p class="explain">${esc(q.explanation)}</p><button class="btn primary" id="pNext">${i + 1 < qs.length ? 'Next question' : 'See results'}</button>`;
-          $('#pNext', body).onclick = () => { i++; draw(); window.scrollTo({ top: 0 }); };
-        });
-      };
-      draw(); window.scrollTo({ top: 0 });
-    }
-    builder();
-    el.append(body);
-    return el;
-  };
-
-  V.rapid = () => {
-    const el = h('div');
-    const src = 'game.html' + (gameDeck ? '?deck=' + encodeURIComponent(gameDeck) : '');
-    el.innerHTML = phead('Rapid Fire', `${plural((GAME.items || []).length, 'item')} · <a href="${src}" target="_blank" rel="noopener">open the game on its own page</a>`);
-    el.append(h('iframe', { className: 'frame', src, title: 'Rapid Fire game' }));
-    gameDeck = null;
-    return el;
-  };
-
-  V.all = () => {
-    const el = h('div');
-    el.innerHTML = phead('All Questions', `${plural(attempts.length, 'attempt')}`);
-    const st = { q: '', sys: 'all', res: 'all' };
-    const bar = h('div', { className: 'bar' }), holder = h('div');
-    bar.innerHTML = `<input type="search" id="aQ" placeholder="Search QID, concept, topic, gap" aria-label="Search questions"><select id="aS" aria-label="System"><option value="all">All systems</option>${systems.map(s => `<option value="${esc(s.key)}">${esc(s.short || s.name)}</option>`).join('')}</select><div class="pills">${[['all', 'All'], ['Correct', 'Correct'], ['Incorrect', 'Incorrect'], ['Omitted', 'Omitted']].map(([k, n]) => `<button class="pill${k === 'all' ? ' on' : ''}" data-r="${k}">${n}</button>`).join('')}</div><span class="small mute" id="aN"></span>`;
+  const FILTER = { ch: '', skill: '' };
+  V.system = (s, focus) => {
+    const ts = T.filter(t => t.system === s.key), miss = ts.filter(t => t.section === 'missed'), got = ts.filter(t => t.section === 'gotaway'), low = ts.filter(t => t.section === 'quick');
+    const both = miss.filter(t => t.n_unsure), out = T.filter(t => t.system !== s.key && t.also.includes(s.key));
+    const lead = miss[0], ft = focus && byId(focus);
+    let tab = (ft && ft.section === 'gotaway') || (!miss.length && got.length) ? 'gotaway' : 'missed'; FILTER.ch = ''; FILTER.skill = '';
+    const cols = D.skills_order.filter(k => s.heat.some(h => h.skill === k) && k !== 'Other');
+    const e = el(subnav(s.key) + `<div class="phead"><h2>${esc(s.name)}</h2><p><b>${s.n}</b> questions · <b>${s.n < 3 ? `${s.k} of ${s.n}` : pct(s.pct)}</b> right · peers <b>${pct(s.peer)}</b>${miss.length ? ` · <b>${miss.length}</b> main ${miss.length === 1 ? 'gap' : 'gaps'}` : ''}</p></div>
+      <div class="cols r">${sec('Your biggest weaknesses', miss.length ? gapList(miss.slice(0, 5)) : `<p class="mute">${low.length || got.length ? 'Nothing has repeated here yet. The isolated misses are below.' : 'No misses here so far.'}</p>`)}
+      ${sec('Where they show up', heatmap(s.chapters, s.heat, cols, 'click a cell with misses to read about it'))}</div>
+      <div class="tools"><div class="seg" role="tablist"><button type="button" role="tab" data-tab="missed">What I missed<i>${miss.length}</i></button><button type="button" role="tab" data-tab="gotaway">What I got away with<i>${got.length}</i></button></div><div class="bar" style="margin:0"><select aria-label="Chapter"><option value="">All chapters</option>${s.chapters.filter(c => ts.some(t => t.cells.some(x => x[1] === c.name))).map(c => `<option>${esc(c.name)}</option>`).join('')}</select><button type="button" class="link" data-clear hidden>Show everything</button></div></div>
+      <div data-list></div><p class="also" data-also></p>
+      <details class="more" data-low><summary>Worth a quick look<span>${pl(low.length, 'smaller gap')}</span></summary><div class="in"></div></details>
+      <details class="more"><summary>More numbers<span>chapters, question types, trend</span></summary><div class="in"><div class="cols">${sec('By chapter', dots(s.chapters))}<div>${sec('By what the question asks', dots(s.skills))}${sec('Test by test', trend(s.trend))}</div></div></div></details>`);
+    const hit = t => (!FILTER.ch || t.cells.some(c => c[1] === FILTER.ch && (!FILTER.skill || c[2] === FILTER.skill)) || (!FILTER.skill && t.chapter === FILTER.ch));
     const draw = () => {
-      const needle = st.q.trim().toLowerCase();
-      const rs = attempts.filter(a => (st.sys === 'all' || a.system_key === st.sys) && (st.res === 'all' || a.result === st.res) && (!needle || [a.qid, a.concept, a.topic, a.knowledge_gap, a.error_type, a.system, a.question_type].join(' ').toLowerCase().includes(needle)));
-      $('#aN', bar).textContent = `${rs.length} shown`;
-      holder.replaceChildren(table([
-        { k: 'qid', t: 'QID', num: false }, { k: 'block', t: 'Block', num: true }, { k: 'date', t: 'Date', f: r => fmtDate(r.date) },
-        { k: 'system', t: 'System', f: r => sysLink(r.system_key, shortOf(r.system_key)) }, { k: 'topic', t: 'Topic', wrap: true }, { k: 'concept', t: 'Concept', wrap: true },
-        { k: 'result', t: 'Result', f: r => `<span class="${r.result === 'Correct' ? 'ok' : 'no'}">${esc(r.result)}</span>` },
-        { k: 'my_answer', t: 'Mine' }, { k: 'correct_answer', t: 'Key' }, { k: 'peer', t: 'Peer %', num: true, f: r => pct(r.peer) }, { k: 'time', t: 'Time', num: true, f: r => secs(r.time) },
-        { k: 'error_type', t: 'Error type', f: r => r.error_type && r.error_type !== 'N/A' ? esc(r.error_type) : '–' }, { k: 'yield_tier', t: 'Yield' }, { k: 'knowledge_gap', t: 'Knowledge gap', wrap: true, f: r => esc(r.knowledge_gap || '–') }
-      ], rs, { sort: 'date', dir: -1, empty: 'No questions match.' }));
+      $$('[data-tab]', e).forEach(b => { b.classList.toggle('on', b.dataset.tab === tab); b.setAttribute('aria-selected', b.dataset.tab === tab); });
+      const src = tab === 'missed' ? miss : got, l = src.filter(hit), lo = low.filter(hit), f = FILTER.ch || FILTER.skill;
+      $('[data-list]', e).innerHTML = l.length ? `<div class="teach">${l.map(t => entry(t)).join('')}</div>` : `<p class="none">${f ? 'Nothing in this section for that filter.' + (lo.length ? ' See the smaller gaps below.' : '') : tab === 'missed' ? 'No repeated or major gaps here yet.' : 'Nothing here yet. This section fills in from your notes, when you got one right but wrote that you guessed or were missing something.'}</p>`;
+      const also = tab === 'gotaway' ? both : out.filter(t => t.n_missed && !f);
+      $('[data-also]', e).innerHTML = also.length ? (tab === 'gotaway' ? 'Also shaky, explained under What I missed: ' : 'Covered in another system: ') + also.map(t => `<a href="${topicHref(t)}">${esc(t.title)}</a>`).join(', ') : '';
+      const L = $('[data-low]', e); L.hidden = !lo.length; $('.in', L).innerHTML = quickList(lo); $('summary span', L).textContent = pl(lo.length, 'smaller gap'); if (f || (!miss.length && !got.length)) L.open = true;
+      $('select', e).value = FILTER.ch; const c = $('[data-clear]', e); c.hidden = !f; c.textContent = FILTER.skill ? `${FILTER.ch}, ${FILTER.skill.toLowerCase()}: show everything` : 'Show everything';
     };
-    $('#aQ', bar).oninput = e => { st.q = e.target.value; draw(); };
-    $('#aS', bar).onchange = e => { st.sys = e.target.value; draw(); };
-    bar.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { st.res = b.dataset.r; bar.querySelectorAll('[data-r]').forEach(x => x.classList.toggle('on', x === b)); draw(); });
+    $$('[data-tab]', e).forEach(b => b.onclick = () => { tab = b.dataset.tab; draw(); });
+    $('select', e).onchange = x => { FILTER.ch = x.target.value; FILTER.skill = ''; draw(); };
+    $('[data-clear]', e).onclick = () => { FILTER.ch = FILTER.skill = ''; $('[data-low]', e).open = false; draw(); };
+    $$('.heat button', e).forEach(b => b.onclick = () => { FILTER.ch = b.dataset.row; FILTER.skill = b.dataset.skill; if (!(tab === 'missed' ? miss : got).some(hit)) tab = miss.some(hit) ? 'missed' : got.some(hit) ? 'gotaway' : tab; draw(); $('.tools', e).scrollIntoView({ block: 'start' }); });
     draw();
-    el.append(sec('', '', [bar, holder]));
-    return el;
+    if (ft && ft.section === 'quick') $('[data-low]', e).open = true;
+    return e;
   };
 
-  V.bench = () => {
-    const el = h('div');
-    el.innerHTML = phead('Benchmarks', `${plural(bench.length, 'row')}`);
-    const exams = {};
-    bench.forEach(b => { const k = `${b.Date || ''}|${b.Exam || ''}`; (exams[k] = exams[k] || { date: b.Date, exam: b.Exam, score: b.Score, pct: b.Percent_Correct, sections: [] }); if (b.Score != null) exams[k].score = b.Score; if (b.System_or_Discipline) exams[k].sections.push({ name: b.System_or_Discipline, perf: b.Section_Performance }); });
-    const list = Object.values(exams).sort((a, b) => cmp(a.date, b.date));
-    const tr = list.filter(e => isNum(e.pct)).map(e => ({ block: e.exam, n: '–', pct: e.pct, expected: null }));
-    const weakSys = systems.filter(s => !s.insufficient).sort((a, b) => (a.shrunk ?? 0) - (b.shrunk ?? 0)).slice(0, 5);
-    el.append(cols2(
-      sec('Exams', 'Scores over time', [table([{ k: 'date', t: 'Date', f: r => fmtDate(r.date) }, { k: 'exam', t: 'Exam' }, { k: 'score', t: 'Score', num: true }, { k: 'pct', t: '% correct', num: true, f: r => pct(r.pct) }], list, { sort: 'date' }), h('div', {}, tr.length ? trendSvg(tr) : '')]),
-      sec('Weak areas', 'Exam sections next to UWorld systems', `<h3 class="cap" style="margin:0 0 6px">Exam sections flagged</h3>${list.map(e => `<p class="small"><b>${esc(e.exam)}</b>: ${e.sections.length ? e.sections.map(s => `${esc(s.name)} (${esc(s.perf ?? '–')})`).join(', ') : 'no section detail'}</p>`).join('')}<h3 class="cap" style="margin:16px 0 6px">UWorld systems below expected</h3>${weakSys.length ? weakSys.map(s => `<p class="small">${sysLink(s.key, s.name)}: shrunk delta ${sgn(s.shrunk)}</p>`).join('') : `<p class="empty">No system has 3+ questions yet.</p>`}`)));
-    return el;
+  /* ---------- Weaknesses ---------- */
+  V.weaknesses = q => {
+    const f = { q: '', sys: q.get('sys') || '', ch: '', kind: '', why: q.get('why') || '', sort: 'priority', low: q.get('why') || q.get('sys') || q.get('skill') ? true : false, skill: q.get('skill') || '' };
+    const opt = (v, l, cur) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(l)}</option>`;
+    const e = el(`<div class="phead"><h2>Weaknesses</h2></div><div class="bar"><input type="search" placeholder="Search" aria-label="Search weaknesses"><select data-f="sys" aria-label="System">${opt('', 'All systems', f.sys)}${S.map(s => opt(s.key, s.short, f.sys)).join('')}</select><select data-f="ch" aria-label="Chapter"></select>
+      <select data-f="kind" aria-label="Type">${[['', 'Missed or unsure'], ['missed', 'Missed'], ['unsure', 'Right but unsure'], ['repeat', 'Missed more than once'], ['improving', 'Improving']].map(o => opt(o[0], o[1], '')).join('')}</select>
+      <select data-f="why" aria-label="Reason">${opt('', 'Any reason', f.why)}${R.why.concat(R.shaky).filter(w => w.n).map(w => opt(w.key, w.label, f.why)).join('')}</select>
+      <select data-f="skill" aria-label="Question type">${opt('', 'Any question type', f.skill)}${D.skills_order.map(k => opt(k, k, f.skill)).join('')}</select>
+      <select data-f="sort" aria-label="Sort">${[['priority', 'Most important first'], ['recent', 'Most recent first'], ['tested', 'Most tested first']].map(o => opt(o[0], o[1], 'priority')).join('')}</select><label class="c"><input type="checkbox" data-low${f.low ? ' checked' : ''}> Include smaller gaps</label></div><p class="small mute" data-n></p><div data-list></div>`);
+    const chs = () => { const c = [...new Set(T.filter(t => !f.sys || t.system === f.sys).map(t => t.chapter))].sort(); $('[data-f=ch]', e).innerHTML = opt('', 'All chapters', '') + c.map(x => opt(x, x, f.ch)).join(''); };
+    const draw = () => {
+      const n = f.q.trim().toLowerCase();
+      const all = T.filter(t => (!f.sys || t.system === f.sys || t.also.includes(f.sys)) && (!f.ch || t.chapter === f.ch) && (!f.why || t.why.includes(f.why)) && (!f.skill || t.cells.some(c => c[2] === f.skill))
+        && (!f.kind || (f.kind === 'missed' && t.n_missed) || (f.kind === 'unsure' && t.n_unsure) || (f.kind === 'repeat' && t.times_missed > 1) || (f.kind === 'improving' && t.improving)) && (!n || [t.title, t.gap, t.teach, t.quick, t.chapter].join(' ').toLowerCase().includes(n)));
+      const l = all.filter(t => f.low || n || t.section !== 'quick');
+      if (f.sort === 'recent') l.sort((a, b) => b.last.localeCompare(a.last)); if (f.sort === 'tested') l.sort((a, b) => b.n_tested - a.n_tested);
+      $('[data-n]', e).textContent = `${pl(l.length, 'concept')}${all.length > l.length ? `, plus ${pl(all.length - l.length, 'smaller gap')} hidden` : ''}`;
+      $('[data-list]', e).innerHTML = l.length ? `<div class="teach">${l.map(t => entry(t, true)).join('')}</div>` : '<p class="none">Nothing matches.</p>';
+    };
+    $('input[type=search]', e).oninput = x => { f.q = x.target.value; draw(); };
+    $$('[data-f]', e).forEach(x => x.onchange = () => { f[x.dataset.f] = x.value; if (x.dataset.f === 'sys') { f.ch = ''; chs(); } draw(); });
+    $('[data-low]', e).onchange = x => { f.low = x.target.checked; draw(); };
+    chs(); draw(); return e;
   };
 
-  /* ---------- tabs and routing ---------- */
-  const tabs = [{ key: 'today', label: 'Home', view: V.today }, { key: 'overview', label: 'Overview', view: V.overview }, { sep: 1 }]
-    .concat(systems.map(s => ({ key: s.key, label: s.short || s.name, view: () => systemView(s) })))
-    .concat([{ sep: 1 }, { key: 'traps', label: 'Traps', view: V.traps }, { key: 'practice', label: 'Practice', view: V.practice }, { key: 'rapid', label: 'Rapid Fire', view: V.rapid }, { key: 'all', label: 'All Questions', view: V.all }])
-    .concat(bench.length ? [{ key: 'benchmarks', label: 'Benchmarks', view: V.bench }] : []);
-  const nav = $('#tabs'), main = $('#main');
-  nav.innerHTML = tabs.map(t => t.sep ? '<span class="sep"></span>' : `<a href="#${t.key}" data-k="${t.key}">${esc(t.label)}</a>`).join('');
+  /* ---------- Reasoning ---------- */
+  V.reasoning = () => {
+    const sm = S.filter(s => s.misses >= 5), known = R.exposure.filter(x => x.key !== 'unknown'), enough = known.filter(x => x.n >= 15).length >= 2;
+    const max = Math.max(...sm.flatMap(s => R.why.map(w => s.why[w.key] / s.misses)));
+    const e = el(`<div class="phead"><h2>Reasoning</h2><p>${R.misses} misses. Reasons come from your notes for ${R.noted}; for the rest they are inferred from the answer you picked. One miss can have two reasons.</p></div>
+      <div class="cols">${sec('Why you miss questions', bars(R.why, R.misses, true))}${sec('What stands out', R.patterns.slice(0, 4).map(p => `<p style="margin-bottom:12px;max-width:60ch"><a href="#weaknesses?why=${p.key}">${esc(p.text)}</a> <span class="small mute">${p.n} of ${p.of} misses, ${pl(p.systems, 'system')}</span></p>`).join('')
+        + (R.weak_skill && R.strong_skill ? `<p style="max-width:60ch">By question type, you are furthest ahead of peers on <b>${esc(R.strong_skill.name.toLowerCase())}</b> (${pct(R.strong_skill.pct)} against ${pct(R.strong_skill.peer)}) and closest to them on <b>${esc(R.weak_skill.name.toLowerCase())}</b> (${pct(R.weak_skill.pct)} against ${pct(R.weak_skill.peer)}, ${R.weak_skill.n} questions).</p>` : ''))}</div>
+      ${sec('What questions ask, by system', heatmap(S.map(s => ({ ...s, html: `<a href="#${s.key}">${esc(s.short)}</a>` })), R.heat, D.skills_order.filter(k => k !== 'Other'), 'right answers out of questions; click a cell with misses to read about it'))}
+      ${sm.length ? sec('Why you miss them, by system', `<div class="tw"><table class="heat"><thead><tr><th></th>${R.why.map(w => `<th style="min-width:84px">${esc(w.label)}</th>`).join('')}</tr></thead><tbody>${sm.map(s => `<tr><th scope="row"><a href="#${s.key}">${esc(s.short)}</a> <span class="mute">${s.misses} misses</span></th>${R.why.map(w => { const n = s.why[w.key]; return `<td><span title="${n} of ${s.misses} ${esc(s.short)} misses" style="background:${n ? mix(MID, WEAK, (n / s.misses) / max) : 'transparent'};color:${n ? 'inherit' : 'var(--edge)'}">${n || '·'}</span></td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`, 'Systems with at least 5 misses. Darker means a larger share of that system’s misses.') : ''}
+      <div class="cols">${sec('Right answers that were not solid', R.shaky.some(x => x.n) ? bars(R.shaky.filter(x => x.n), 0, true) : '<p class="mute">None noted yet.</p>', 'Only from notes where you said so.')}
+      ${sec('Fresh from Anki, or remembered?', enough ? dots(known.map(x => ({ ...x, name: x.label }))) : `<p class="mute" style="max-width:60ch">Not enough notes to compare yet. So far ${known.map(x => `${x.n} ${x.key === 'recent_anki' ? 'credited to Anki that day' : x.key === 'not_reviewed' ? 'on material you had not reviewed' : 'marked ' + x.label.toLowerCase()}`).join(' and ') || 'nothing is marked'}. A comparison appears once two groups reach 15 questions.</p>`)}</div>`);
+    $$('.heat button', e).forEach(b => b.onclick = () => { location.hash = `#weaknesses?sys=${b.dataset.row}&skill=${encodeURIComponent(b.dataset.skill)}`; });
+    return e;
+  };
+
+  /* ---------- Analytics ---------- */
+  V.analytics = () => {
+    const A = D.analytics, a = O.all, B = D.benchmarks;
+    return el(`<div class="phead"><h2>Analytics</h2><p>${a.n} questions answered (${M.unique} different ones), ${a.k} right and ${a.n - a.k} wrong.</p></div>
+      <div class="strip"><div><b>${pct(a.pct)}</b><span>right overall</span></div><div><b>${pct(a.peer)}</b><span>peers on the same questions</span></div><div><b>${pct(O.dedicated.pct)}</b><span>dedicated, ${O.dedicated.n} questions</span></div><div><b>${pct(O.pre.pct)}</b><span>before dedicated, ${O.pre.n} questions</span></div><div><b>${A.time.right} s</b><span>typical time when right</span></div><div><b>${A.time.wrong} s</b><span>typical time when wrong</span></div></div>
+      <div class="cols">${sec('Test by test', trend(O.trend))}${sec('By system', dots(S.map(s => ({ ...s, html: `<a href="#${s.key}">${esc(s.short)}</a>` }))))}</div>
+      <div class="cols">${sec('By what the question asks', dots(A.skills))}${sec('By subject', dots(A.subjects))}</div>
+      <div class="cols">${sec('By difficulty', dots(A.difficulty))}${sec('Questions you have seen before', A.repeats.n ? dots([{ ...A.repeats, name: 'Repeats' }]) : '<p class="mute">No repeats yet.</p>')}</div>
+      ${sec('Practice exams', B.length ? `<div class="tw"><table class="t"><thead><tr><th>Date</th><th>Exam</th><th class="num">Score</th><th class="num">% right</th><th>Section</th></tr></thead><tbody>${B.map(b => `<tr><td>${fmt(b.Date)}</td><td>${esc(b.Exam)}</td><td class="num">${esc(b.Score ?? '')}</td><td class="num">${pct(b.Percent_Correct)}</td><td>${esc([b.System_or_Discipline, b.Section_Performance].filter(Boolean).join(': '))}</td></tr>`).join('')}</tbody></table></div>` : '<p class="mute">None logged yet. Put NBME or UWSA score reports in a folder named Benchmarks.</p>')}
+      <details class="more"><summary>How to read these charts</summary><div class="in" style="max-width:68ch"><p>The dot is your percent right and the tick is how other UWorld users did on the same questions. The pale bar is the range your true level probably falls in. It is wide when there are few questions, so a wide bar means wait and see.</p></div></details>`);
+  };
+
+  /* ---------- All questions ---------- */
+  V.questions = () => {
+    const f = { q: '', sys: '', res: '', key: 'block', d: -1, n: 150 };
+    const C = [['qid', 'ID'], ['block', 'Test', 1], ['date', 'Date'], ['system', 'System'], ['chapter', 'Chapter'], ['concept', 'What it tested'], ['skill', 'Type'], ['result', 'Result'], ['mine', 'Yours'], ['key', 'Answer'], ['peer', 'Peers', 1], ['time', 'Time', 1]];
+    const e = el(`<div class="phead"><h2>All questions</h2></div><div class="bar"><input type="search" placeholder="Search ID, concept, chapter" aria-label="Search questions"><select data-f="sys" aria-label="System"><option value="">All systems</option>${S.map(s => `<option value="${s.key}">${esc(s.short)}</option>`).join('')}</select><select data-f="res" aria-label="Result"><option value="">Right and wrong</option><option value="Correct">Right</option><option value="Incorrect">Wrong</option></select><span class="small mute" data-n></span></div><div class="tw" data-list></div><p style="margin-top:12px"><button type="button" class="btn" data-more>Show more</button></p>`);
+    const draw = () => {
+      const n = f.q.trim().toLowerCase(), l = D.attempts.filter(a => (!f.sys || a.system === f.sys) && (!f.res || a.result === f.res) && (!n || [a.qid, a.concept, a.chapter, a.skill].join(' ').toLowerCase().includes(n)));
+      l.sort((a, b) => { const x = a[f.key], y = b[f.key]; return x == null ? 1 : y == null ? -1 : f.d * (isNum(x) && isNum(y) ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true })); });
+      $('[data-n]', e).textContent = pl(l.length, 'question'); $('[data-more]', e).hidden = l.length <= f.n;
+      $('[data-list]', e).innerHTML = `<table class="t"><thead><tr>${C.map(c => `<th class="${c[2] ? 'num' : ''}"><button type="button" data-k="${c[0]}">${c[1]}${f.key === c[0] ? (f.d > 0 ? ' ↑' : ' ↓') : ''}</button></th>`).join('')}</tr></thead><tbody>${l.slice(0, f.n).map(a => { const t = a.topics.length && byId(a.topics[0]); return `<tr><td>${esc(a.qid)}</td><td class="num">${a.block}</td><td>${fmt(a.date)}</td><td><a href="#${a.system}">${esc(sys(a.system).short)}</a></td><td>${esc(a.chapter)}</td><td class="w">${t ? `<a href="${topicHref(t)}">${esc(a.concept)}</a>` : esc(a.concept)}</td><td>${esc(a.skill)}</td><td class="${a.result === 'Correct' ? 'ok' : 'no'}">${a.result === 'Correct' ? 'Right' : a.result === 'Incorrect' ? 'Wrong' : esc(a.result)}</td><td>${esc(a.mine)}</td><td>${esc(a.key)}</td><td class="num">${pct(a.peer)}</td><td class="num">${isNum(a.time) ? a.time + ' s' : '–'}</td></tr>`; }).join('')}</tbody></table>`;
+      $$('[data-k]', e).forEach(b => b.onclick = () => { if (f.key === b.dataset.k) f.d = -f.d; else { f.key = b.dataset.k; f.d = 1; } draw(); });
+    };
+    $('input', e).oninput = x => { f.q = x.target.value; draw(); };
+    $$('[data-f]', e).forEach(x => x.onchange = () => { f[x.dataset.f] = x.value; draw(); });
+    $('[data-more]', e).onclick = () => { f.n += 300; draw(); };
+    draw(); return e;
+  };
+
+  /* ---------- routing ---------- */
+  const tabs = [['home', 'Home'], ['systems', 'Systems'], ['weaknesses', 'Weaknesses'], ['reasoning', 'Reasoning'], ['analytics', 'Analytics'], ['questions', 'All questions']];
+  const OLD = { today: 'home', overview: 'analytics', traps: 'weaknesses', all: 'questions', benchmarks: 'analytics', renal: 'renal', blood: 'heme', multi: 'found', humdev: 'repro', social: 'found', biostat: 'found', practice: 'home', rapid: 'home' };
+  nav.innerHTML = tabs.map(t => `<a href="#${t[0]}" data-k="${t[0]}">${t[1]}</a>`).join('');
   function route() {
-    let key = location.hash.slice(1).split('?')[0];
-    if (!tabs.some(t => t.key === key)) key = tabs.some(t => t.key === LS.get('tab')) && !location.hash ? LS.get('tab') : 'today';
-    const t = tabs.find(t => t.key === key);
-    nav.querySelectorAll('a').forEach(a => a.classList.toggle('on', a.dataset.k === key));
-    const on = nav.querySelector('a.on'); if (on && on.scrollIntoView && nav.scrollWidth > nav.clientWidth) on.scrollIntoView({ block: 'nearest', inline: 'center' });
-    LS.set('tab', key);
-    if (!D0) { main.innerHTML = '<p class="mute">data/uw_data.json could not be loaded. Run the export script and refresh.</p>'; return; }
-    try { main.replaceChildren(t.view()); } catch (e) { main.innerHTML = `<p class="mute">This view could not be drawn (${esc(e.message)}). The data file may be missing a key.</p>`; }
-    document.title = `${t.label} · Study Log`;
+    let [path, qs] = location.hash.slice(1).split('?'), [key, focus] = (path || 'home').split('/');
+    if (!S.some(s => s.key === key) && !tabs.some(t => t[0] === key)) key = OLD[key] || 'home';
+    const s = S.find(x => x.key === key);
+    $$('a', nav).forEach(a => { const on = a.dataset.k === (s ? 'systems' : key); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    main.replaceChildren(s ? V.system(s, focus) : V[key](new URLSearchParams(qs || '')));
+    document.title = `${s ? s.name : tabs.find(t => t[0] === key)[1]} · Study Log`;
+    const x = focus && document.getElementById(focus);
+    if (x) { if (x.tagName === 'DETAILS') x.open = true; x.classList.add('hit'); x.scrollIntoView({ block: 'start' }); } else window.scrollTo(0, 0);
+    $$('.subnav a.on, nav.tabs a.on').forEach(a => { const p = a.parentNode; if (p.scrollWidth > p.clientWidth) p.scrollLeft = a.offsetLeft - 40; });
   }
-  window.addEventListener('hashchange', () => { route(); window.scrollTo({ top: 0 }); });
+  window.addEventListener('hashchange', route);
+  document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } });
+  $('#foot').innerHTML = `${window.SL_PREVIEW ? 'Local preview. ' : ''}Updated ${fmt(M.date_to)}. Teaching notes are paraphrased for review; check anything surprising against your main source.${window.SL_PREVIEW ? '' : ' <a href="archive.html">Archive</a>'}`;
   route();
-  $('#foot').textContent = D0 ? `Data generated ${(D.meta || {}).generated_at || '–'} · schema ${(D.meta || {}).schema_version || '–'} · paraphrased notes only, no question-bank text.` : '';
 })();
