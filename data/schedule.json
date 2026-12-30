@@ -152,14 +152,14 @@
    "chapters": [
     {
      "book": "Cardiology",
-     "list": "Exercise Physiology, Cardiac Conductive Physiology, Antiarrhythmics, Atrial Arrhythmias, Ventricular Arrhythmias, Conduction Blocks, Heart Failure"
+     "list": "Exercise Physiology, Cardiac Conductive Physiology, Antiarrhythmics, Atrial Arrhythmias, Ventricular Arrhythmias, Conduction Blocks, Heart Failure, Cardiomyopathy, Aortic Disease"
     }
    ],
    "questions": 102,
    "blocks": 3,
    "uworld": "Cardiovascular 102",
-   "hours": 9.8,
-   "cards": 500
+   "hours": 10.4,
+   "cards": 679
   },
   {
    "date": "2026-12-31",
@@ -170,14 +170,14 @@
    "chapters": [
     {
      "book": "Cardiology",
-     "list": "Cardiomyopathy, Aortic Disease, Valvular Disease, Acyanotic Congenital Heart Defects, Cyanotic Congenital Heart Defects, Stable Angina and Atherosclerosis, Myocardial Infarction"
+     "list": "Valvular Disease, Acyanotic Congenital Heart Defects, Cyanotic Congenital Heart Defects, Stable Angina and Atherosclerosis, Myocardial Infarction"
     }
    ],
    "questions": 102,
    "blocks": 3,
    "uworld": "Cardiovascular 102",
-   "hours": 9.8,
-   "cards": 500
+   "hours": 10.3,
+   "cards": 647
   },
   {
    "date": "2027-01-01",
@@ -199,8 +199,8 @@
    "questions": 122,
    "blocks": 4,
    "uworld": "Cardiovascular 58 · Pulm & Critical Care 64",
-   "hours": 11.2,
-   "cards": 631
+   "hours": 11.4,
+   "cards": 691
   },
   {
    "date": "2027-01-02",
