@@ -218,7 +218,7 @@
 
   /* ---------- routing ---------- */
   const tabs = [['home', 'Home'], ['systems', 'Systems'], ['weaknesses', 'Weaknesses'], ['reasoning', 'Reasoning'], ['analytics', 'Analytics'], ['questions', 'All questions'], ['schedule', 'Schedule']];
-  const OLD = { today: 'home', overview: 'analytics', traps: 'weaknesses', all: 'questions', benchmarks: 'analytics', renal: 'renal', blood: 'heme', multi: 'found', humdev: 'repro', social: 'found', biostat: 'found', practice: 'home', rapid: 'home' };
+  const OLD = { today: 'home', overview: 'analytics', traps: 'weaknesses', all: 'questions', benchmarks: 'analytics', renal: 'renal', blood: 'heme', multi: 'path', humdev: 'repro', social: 'biostats', biostat: 'biostats', found: 'biochem', resp: 'pulm', immuno: 'micro', cns: 'neuro', practice: 'home', rapid: 'home' };
   nav.innerHTML = tabs.map(t => `<a href="#${t[0]}" data-k="${t[0]}">${t[1]}</a>`).join('');
   function route() {
     let [path, qs] = location.hash.slice(1).split('?'), [key, focus] = (path || 'home').split('/');
