@@ -1,0 +1,743 @@
+{
+ "about": "The CBSE tab only. Built once from the two NBME score reports (May 2 and Nov 14, 2026). The nightly update does not read or write this file.",
+ "lowpass": [
+  62,
+  68
+ ],
+ "exams": [
+  {
+   "key": "may",
+   "label": "May",
+   "date": "2026-05-02",
+   "epc": 56,
+   "lo": 52,
+   "hi": 60,
+   "pass1": 65,
+   "pass4": null,
+   "k": 106,
+   "n": 194,
+   "exp": 73.5
+  },
+  {
+   "key": "nov",
+   "label": "Nov",
+   "date": "2026-11-14",
+   "epc": 67,
+   "lo": 63,
+   "hi": 71,
+   "pass1": 92,
+   "pass4": 98,
+   "k": 133,
+   "n": 195,
+   "exp": 73.8
+  }
+ ],
+ "bands": [
+  {
+   "name": "Easy",
+   "note": "80% or more of students get these",
+   "may": {
+    "k": 52,
+    "n": 84,
+    "exp": 85.7
+   },
+   "nov": {
+    "k": 60,
+    "n": 72,
+    "exp": 88.0
+   }
+  },
+  {
+   "name": "Medium",
+   "note": "60 to 79%",
+   "may": {
+    "k": 40,
+    "n": 74,
+    "exp": 70.2
+   },
+   "nov": {
+    "k": 57,
+    "n": 91,
+    "exp": 70.5
+   }
+  },
+  {
+   "name": "Hard",
+   "note": "under 60%",
+   "may": {
+    "k": 14,
+    "n": 36,
+    "exp": 52.0
+   },
+   "nov": {
+    "k": 16,
+    "n": 32,
+    "exp": 51.0
+   }
+  }
+ ],
+ "tasks": [
+  {
+   "name": "Applying foundational science",
+   "short": "Foundations",
+   "share": [
+    60,
+    70
+   ],
+   "may": 54,
+   "mayPeer": 72,
+   "nov": 64,
+   "peer": 71,
+   "low": 1,
+   "mayLow": 1,
+   "uw": []
+  },
+  {
+   "name": "Diagnosis",
+   "short": "Diagnosis",
+   "share": [
+    20,
+    25
+   ],
+   "may": 52,
+   "mayPeer": 78,
+   "nov": 70,
+   "peer": 76,
+   "low": 1,
+   "mayLow": 1,
+   "uw": []
+  },
+  {
+   "name": "Communication",
+   "short": "Communication",
+   "share": [
+    6,
+    9
+   ],
+   "may": null,
+   "mayPeer": null,
+   "nov": 84,
+   "peer": 75,
+   "low": 0,
+   "mayLow": 1,
+   "uw": []
+  }
+ ],
+ "systems": [
+  {
+   "name": "Reproductive & Endocrine",
+   "short": "Repro & Endo",
+   "share": [
+    12,
+    16
+   ],
+   "may": 53,
+   "mayPeer": 75,
+   "nov": 54,
+   "peer": 73,
+   "low": 1,
+   "mayLow": 1,
+   "uw": [
+    "repro",
+    "endo"
+   ]
+  },
+  {
+   "name": "Cardiovascular",
+   "short": "Cardio",
+   "share": [
+    7,
+    11
+   ],
+   "may": 66,
+   "mayPeer": 73,
+   "nov": 53,
+   "peer": 71,
+   "low": 1,
+   "mayLow": 0,
+   "uw": [
+    "cardio"
+   ]
+  },
+  {
+   "name": "Gastrointestinal",
+   "short": "GI",
+   "share": [
+    6,
+    10
+   ],
+   "may": 69,
+   "mayPeer": 74,
+   "nov": 55,
+   "peer": 72,
+   "low": 1,
+   "mayLow": 0,
+   "uw": [
+    "gi"
+   ]
+  },
+  {
+   "name": "Behavioral & Nervous",
+   "short": "Behavioral & Neuro",
+   "share": [
+    10,
+    14
+   ],
+   "may": 29,
+   "mayPeer": 74,
+   "nov": 65,
+   "peer": 72,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "neuro"
+   ]
+  },
+  {
+   "name": "Multisystem",
+   "short": "Multisystem",
+   "share": [
+    8,
+    12
+   ],
+   "may": 63,
+   "mayPeer": 75,
+   "nov": 67,
+   "peer": 73,
+   "low": 0,
+   "mayLow": 1,
+   "uw": []
+  },
+  {
+   "name": "Respiratory & Renal",
+   "short": "Resp & Renal",
+   "share": [
+    11,
+    15
+   ],
+   "may": 58,
+   "mayPeer": 72,
+   "nov": 72,
+   "peer": 70,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "pulm",
+    "renal"
+   ]
+  },
+  {
+   "name": "Blood & Immune",
+   "short": "Blood & Immune",
+   "share": [
+    9,
+    13
+   ],
+   "may": 48,
+   "mayPeer": 75,
+   "nov": 77,
+   "peer": 73,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "heme",
+    "micro"
+   ]
+  },
+  {
+   "name": "Musculoskeletal & Skin",
+   "short": "MSK & Skin",
+   "share": [
+    8,
+    12
+   ],
+   "may": 60,
+   "mayPeer": 76,
+   "nov": 83,
+   "peer": 74,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "msk"
+   ]
+  }
+ ],
+ "disciplines": [
+  {
+   "name": "Physiology",
+   "short": "Physiology",
+   "share": [
+    30,
+    40
+   ],
+   "may": 62,
+   "mayPeer": 75,
+   "nov": 58,
+   "peer": 72,
+   "low": 1,
+   "mayLow": 1,
+   "uw": [
+    "Physiology"
+   ]
+  },
+  {
+   "name": "Pathology",
+   "short": "Pathology",
+   "share": [
+    45,
+    55
+   ],
+   "may": 57,
+   "mayPeer": 75,
+   "nov": 68,
+   "peer": 73,
+   "low": 1,
+   "mayLow": 1,
+   "uw": [
+    "Pathology"
+   ]
+  },
+  {
+   "name": "Histology & Cell Biology",
+   "short": "Histology",
+   "share": [
+    5,
+    15
+   ],
+   "may": 54,
+   "mayPeer": 71,
+   "nov": 48,
+   "peer": 70,
+   "low": 1,
+   "mayLow": 1,
+   "uw": [
+    "Histology"
+   ]
+  },
+  {
+   "name": "Nutrition",
+   "short": "Nutrition",
+   "share": [
+    15,
+    20
+   ],
+   "may": 59,
+   "mayPeer": 74,
+   "nov": 67,
+   "peer": 75,
+   "low": 1,
+   "mayLow": 1,
+   "uw": []
+  },
+  {
+   "name": "Biochemistry",
+   "short": "Biochemistry",
+   "share": [
+    5,
+    15
+   ],
+   "may": 59,
+   "mayPeer": 74,
+   "nov": 60,
+   "peer": 72,
+   "low": 1,
+   "mayLow": 1,
+   "uw": [
+    "Biochemistry"
+   ]
+  },
+  {
+   "name": "Behavioral Sciences",
+   "short": "Behavioral Sci",
+   "share": [
+    10,
+    15
+   ],
+   "may": 68,
+   "mayPeer": 83,
+   "nov": 73,
+   "peer": 81,
+   "low": 0,
+   "mayLow": 1,
+   "uw": []
+  },
+  {
+   "name": "Pharmacology",
+   "short": "Pharmacology",
+   "share": [
+    10,
+    20
+   ],
+   "may": 71,
+   "mayPeer": 76,
+   "nov": 69,
+   "peer": 74,
+   "low": 0,
+   "mayLow": 0,
+   "uw": [
+    "Pharmacology"
+   ]
+  },
+  {
+   "name": "Genetics",
+   "short": "Genetics",
+   "share": [
+    5,
+    10
+   ],
+   "may": 28,
+   "mayPeer": 72,
+   "nov": 72,
+   "peer": 71,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "Genetics"
+   ]
+  },
+  {
+   "name": "Gross Anatomy & Embryology",
+   "short": "Anatomy & Embryo",
+   "share": [
+    10,
+    20
+   ],
+   "may": 47,
+   "mayPeer": 70,
+   "nov": 68,
+   "peer": 67,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "Anatomy",
+    "Embryology"
+   ]
+  },
+  {
+   "name": "Microbiology",
+   "short": "Microbiology",
+   "share": [
+    10,
+    20
+   ],
+   "may": 61,
+   "mayPeer": 73,
+   "nov": 75,
+   "peer": 71,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "Microbiology"
+   ]
+  },
+  {
+   "name": "Immunology",
+   "short": "Immunology",
+   "share": [
+    5,
+    15
+   ],
+   "may": 61,
+   "mayPeer": 73,
+   "nov": 78,
+   "peer": 70,
+   "low": 0,
+   "mayLow": 1,
+   "uw": [
+    "Immunology"
+   ]
+  }
+ ],
+ "splitNote": "In May, Microbiology and Immunology were one score (61), and so were Biochemistry and Nutrition (59).",
+ "findings": [
+  {
+   "h": "The 11-point gain is real, and it came from easy questions.",
+   "t": "56 to 67, with likely ranges that do not overlap (52–60, then 63–71). Misses on questions that 80% or more of students get right fell from 32 to 12."
+  },
+  {
+   "h": "What is left sits in the middle of the exam.",
+   "t": "In November you were about 11 questions behind an average student on the same form. Seven of those were medium-difficulty questions, three were easy, and on hard questions you were level."
+  },
+  {
+   "h": "Three systems hold almost the whole gap.",
+   "t": "Reproductive & Endocrine, Cardiovascular and GI were the only systems NBME marked below the comparison group. Weighted by their share of the exam they are worth 5.6 points, and you were about 6 behind overall."
+  },
+  {
+   "h": "Physiology is the biggest single lever.",
+   "t": "58 against 72, on 30 to 40% of the exam, and down from 62 in May. Histology has the widest gap (48 against 70) but is a smaller share."
+  },
+  {
+   "h": "67 is still inside the Step 1 low-pass range.",
+   "t": "That range runs from about 62 to 68 on the report. A 92% estimate is good news, but the aim from here is margin above 68, not just the pass line."
+  }
+ ],
+ "sub": {
+  "title": "Inside Reproductive & Endocrine, both exams together",
+  "rows": [
+   {
+    "name": "Endocrine",
+    "k": 11,
+    "n": 23,
+    "exp": 70
+   },
+   {
+    "name": "Reproductive",
+    "k": 11,
+    "n": 20,
+    "exp": 74
+   },
+   {
+    "name": "Pregnancy and childbirth",
+    "k": 4,
+    "n": 10,
+    "exp": 67
+   }
+  ]
+ },
+ "topics": {
+  "still": [
+   {
+    "t": "Diabetes mellitus",
+    "s": "Endocrine",
+    "k": 2,
+    "n": 7,
+    "p": 71
+   },
+   {
+    "t": "Pituitary disorders",
+    "s": "Endocrine",
+    "k": 2,
+    "n": 6,
+    "p": 69
+   },
+   {
+    "t": "Infections of the nervous system",
+    "s": "Neuro",
+    "k": 0,
+    "n": 4,
+    "p": 59
+   },
+   {
+    "t": "Cerebrovascular disease",
+    "s": "Neuro",
+    "k": 1,
+    "n": 4,
+    "p": 70
+   },
+   {
+    "t": "Inherited enzyme and metabolic disorders",
+    "s": "Multisystem",
+    "k": 1,
+    "n": 4,
+    "p": 73
+   },
+   {
+    "t": "HIV/AIDS",
+    "s": "Immune",
+    "k": 0,
+    "n": 2,
+    "p": 84
+   },
+   {
+    "t": "Cranial nerve disorders",
+    "s": "Neuro",
+    "k": 0,
+    "n": 2,
+    "p": 77
+   },
+   {
+    "t": "Obstetric complications",
+    "s": "Pregnancy",
+    "k": 0,
+    "n": 2,
+    "p": 71
+   }
+  ],
+  "fixed": [
+   {
+    "t": "Vitamin deficiencies and toxicities",
+    "a": "1 of 4",
+    "b": "5 of 5"
+   },
+   {
+    "t": "Nervous system trauma",
+    "a": "0 of 3",
+    "b": "1 of 1"
+   },
+   {
+    "t": "Hemoglobin and heme disorders",
+    "a": "0 of 2",
+    "b": "1 of 1"
+   },
+   {
+    "t": "Thyroid disorders",
+    "a": "0 of 1",
+    "b": "2 of 2"
+   },
+   {
+    "t": "Transplantation",
+    "a": "0 of 1",
+    "b": "2 of 2"
+   },
+   {
+    "t": "Cell-mediated immune deficiency",
+    "a": "0 of 1",
+    "b": "2 of 2"
+   },
+   {
+    "t": "Nervous system tumors",
+    "a": "0 of 1",
+    "b": "2 of 2"
+   },
+   {
+    "t": "Renal metabolic and regulatory disorders",
+    "a": "0 of 2",
+    "b": "2 of 3"
+   }
+  ],
+  "slipped": [
+   {
+    "t": "Heart failure",
+    "a": "3 of 3",
+    "b": "0 of 1",
+    "p": 87
+   },
+   {
+    "t": "Liver disorders",
+    "a": "2 of 2",
+    "b": "0 of 1",
+    "p": 82
+   },
+   {
+    "t": "Valvular heart disease",
+    "a": "1 of 1",
+    "b": "1 of 2",
+    "p": 84
+   },
+   {
+    "t": "Renal adverse drug effects",
+    "a": "1 of 1",
+    "b": "1 of 2",
+    "p": 82
+   },
+   {
+    "t": "Diseases of the myocardium",
+    "a": "1 of 1",
+    "b": "1 of 2",
+    "p": 75
+   },
+   {
+    "t": "Inflammatory heart disease",
+    "a": "1 of 1",
+    "b": "0 of 1",
+    "p": 72
+   }
+  ],
+  "slipNote": "18 topics went from right to wrong. Six of them were cardiovascular and four were GI."
+ },
+ "easy": [
+  {
+   "t": "Cranial nerve disorders",
+   "p": 93
+  },
+  {
+   "t": "Diabetes mellitus",
+   "p": 92
+  },
+  {
+   "t": "Reproductive cancers and precancers",
+   "p": 91
+  },
+  {
+   "t": "Heart failure",
+   "p": 87
+  },
+  {
+   "t": "Factitious disorders",
+   "p": 86
+  },
+  {
+   "t": "Renal adverse drug effects",
+   "p": 86
+  },
+  {
+   "t": "Diseases of the veins",
+   "p": 85
+  }
+ ],
+ "strengths": [
+  {
+   "t": "Communication and ethics",
+   "d": "22 of 26 across both exams, and 84 against 75 in November."
+  },
+  {
+   "t": "Musculoskeletal & Skin",
+   "d": "83 against 74, up from 60."
+  },
+  {
+   "t": "Blood & Immune",
+   "d": "77 against 73, up from 48. Immunology alone is 78 against 70."
+  },
+  {
+   "t": "Lower airway infection and inflammation",
+   "d": "8 of 10 across both exams."
+  },
+  {
+   "t": "Blood cancers",
+   "d": "5 of 6 across both exams."
+  }
+ ],
+ "reasoning": [
+  {
+   "h": "In May the problem was coverage, not reasoning.",
+   "t": "How easy a question was barely predicted whether you got it right: 32 of 88 misses were on easy questions. That is what patchy knowledge looks like, and it is mostly gone."
+  },
+  {
+   "h": "Now you lose points one step past the diagnosis.",
+   "t": "34 of 62 November misses were medium questions. Those usually ask you to recognize the condition and then reason to a mechanism, a lab value or the next finding. Physiology at 58 points the same way."
+  },
+  {
+   "h": "The same kinds of topic keep coming back.",
+   "t": "Repeat misses cluster where a regulated system has to be worked through (diabetes, pituitary axes, enzyme disorders) and where a lesion has to be localized (stroke, cranial nerves, infections of the nervous system). Recall topics such as vitamins were fixed on the first pass."
+  }
+ ],
+ "actions": [
+  {
+   "h": "Work hormone axes and glucose control as loops.",
+   "t": "For each pituitary and diabetes question, draw the axis and predict every lab before reading the choices. Endocrine is 11 of 23 across both exams, and these two topics are 4 of 13."
+  },
+  {
+   "h": "In every system block, do the physiology first.",
+   "t": "Up-and-down arrow questions, pressure and flow, acid-base. The renal and respiratory blocks are the heaviest physiology still ahead of you."
+  },
+  {
+   "h": "Give obstetrics its own hour.",
+   "t": "Pregnancy and childbirth is 4 of 10 across both exams with nothing fixed between them, and obstetric complications were missed both times."
+  },
+  {
+   "h": "Attach a picture to every pathology card.",
+   "t": "Histology & Cell Biology is your widest gap (48 against 70). Review the slide or gross image each time the disease comes up instead of studying histology separately."
+  },
+  {
+   "h": "Clear the easy misses this week.",
+   "t": "Seven November misses were on questions at least 85% of students get right. One short note each. They are the cheapest points on the exam."
+  },
+  {
+   "h": "Keep finished systems in mixed blocks.",
+   "t": "Cardiovascular and GI fell 13 and 14 points between exams. Some of that is noise, but 10 of the 18 topics that slipped were in those two systems, so do not let a finished block go quiet."
+  },
+  {
+   "h": "Take an NBME self-assessment in mid-January.",
+   "t": "It reports on the same scale as the CBSE. You want to see 70 or more, clear of the 62–68 low-pass range, with a few weeks left to react."
+  }
+ ],
+ "notes": [
+  "Scores are equated percent correct from the NBME performance reports. The comparison group is first-time Step 1 takers from LCME-accredited schools.",
+  "Difficulty, topics and expected scores come from the question-level reports: 194 questions in May and 195 in November, each with the share of Step 1 examinees nationally who answer it right. \"Expected\" is what an average examinee would score on the same questions.",
+  "Points available is the gap to the comparison group times the middle of the share-of-exam range. System shares add up to roughly the whole exam, so those points can be added. Discipline shares overlap, so they cannot.",
+  "A system score rests on about 15 to 25 questions, so it can move 10 points or more by chance. Single topics rest on one to seven questions. Treat them as a list to check, not a verdict.",
+  "The two exams used different questions. A topic counted as fixed or slipped means a different question on the same topic went the other way.",
+  "The low-pass range is read off the chart in the November report. NBME does not print its limits as numbers.",
+  "The reports list each question by topic and result only. They do not show what you chose, so the reasoning section is inferred from which questions you missed. The UWorld notes on the Reasoning tab are direct evidence."
+ ]
+}

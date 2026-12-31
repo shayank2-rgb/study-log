@@ -150,3 +150,17 @@ table.t{width:100%;border-collapse:collapse;font-size:13px}
 .sys{font-weight:600}.sys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:7px;vertical-align:-1px}
 .tips{padding:0 0 20px 22px}.tips li{list-style:disc;margin-bottom:8px;max-width:72ch}
 @media (max-width:700px){.day{grid-template-columns:minmax(0,1fr)}.day .when span{display:inline;margin-left:8px}}
+
+/* CBSE tab */
+.gaps .row{display:grid;grid-template-columns:26px minmax(0,1fr);padding:10px 0}.gaps li:first-child .row{padding-top:2px}.gaps .row .m{max-width:74ch;line-height:1.5}
+.track .mv{height:3px;margin-top:-1.5px;background:var(--edge)}.track .dot.was,.k-dot.was{background:var(--bg);border:2px solid var(--mute)}.track .dot.was{width:9px;height:9px;margin:-4.5px 0 0 -4.5px}.k-dot.was{width:9px;height:9px}
+.dp .l small,.cx .l small,.short.stack small{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.cx{display:grid;grid-template-columns:minmax(150px,220px) minmax(160px,1fr) repeat(5,auto);font-size:15px;min-width:640px}.cx.no-pts{grid-template-columns:minmax(150px,220px) minmax(160px,1fr) repeat(4,auto)}
+.cx>*{padding:7px 0;border-top:1px solid var(--line);display:flex;align-items:center;min-width:0}.cx .h{border-top:0;padding:0 0 4px;font-size:13px;color:var(--mute)}
+.cx .l{padding-right:14px}.cx .v{padding-left:26px;justify-content:flex-end;white-space:nowrap;font-size:14px}.cx .v b{font-weight:600}.cx .u{min-width:132px}
+svg.cb{max-width:560px}svg.cb .lab{font-size:13px;fill:var(--mute)}svg.cb .val{font-family:var(--serif);font-size:19px;fill:var(--ink)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 56px}.cols3 h4{font:500 11px/1.5 inherit;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin:0 0 10px}
+.short.stack li{display:block}.short li>span:last-child:not(:first-child){white-space:nowrap}
+@media (max-width:1000px){.cols3{grid-template-columns:minmax(0,1fr)}.cols3>div+div{margin-top:26px}}
+.dp.b{grid-template-columns:minmax(96px,150px) minmax(90px,1fr) auto}
+@media (max-width:700px){.cx,.cx.no-pts{min-width:0;grid-template-columns:minmax(0,1.3fr) minmax(70px,1fr) auto auto}.cx.no-pts{grid-template-columns:minmax(0,1.3fr) minmax(70px,1fr) auto}.cx .x{display:none}.cx .v{padding-left:14px}}
