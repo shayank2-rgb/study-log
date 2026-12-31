@@ -170,7 +170,7 @@
    "chapters": [
     {
      "book": "Cardiology",
-     "list": "Valvular Disease, Acyanotic Congenital Heart Defects, Cyanotic Congenital Heart Defects, Stable Angina and Atherosclerosis, Myocardial Infarction"
+     "list": "Valvular Disease, Acyanotic Congenital Heart Defects, Cyanotic Congenital Heart Defects, Stable Angina and Atherosclerosis, Myocardial Infarction, Peripheral Venous and Arterial Disease"
     }
    ],
    "questions": 102,
@@ -189,7 +189,7 @@
    "chapters": [
     {
      "book": "Cardiology",
-     "list": "Peripheral Venous and Arterial Disease, Hypertension, Pericardial Disease, Shock"
+     "list": "Hypertension, Pericardial Disease, Shock"
     },
     {
      "book": "Pulmonology",
